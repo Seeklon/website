@@ -15,8 +15,8 @@ make deliberately, and to add here afterwards.
 `app/[locale]/(figma)/layout.tsx` wraps every rebuilt page:
 
 - wrapper: `home` class + font variables + `relative isolate overflow-x-clip`, fallback
-  background `linear-gradient(180deg,#E7F0FE_0%,#D8E6FB_55%,#CFE0FA_100%)`;
-- `<SkyBackground />` (procedural sky, see below), `<HomeNav />`, `<main>`, `<HomeFooter />`.
+  background `linear-gradient(180deg,#D3E2FD_0%,#C9DCFB_55%,#C2D7FA_100%)`;
+- `<SkyBackground />`, `<HomeNav />`, `<main>`, `<HomeFooter />`.
 
 A page provides only its sections and ends with `<ClosingCta />`, which carries
 `data-sky-deep` and the `--deep-full` custom property. Put new rebuilt pages in this group;
@@ -64,25 +64,20 @@ A page provides only its sections and ends with `<ClosingCta />`, which carries
 
 ## Sky
 
-`components/home/SkyBackground.tsx` renders three layers once — the sky (`uLayer` 0), the
-far clouds (1) and the near clouds (2) — and places them in the document. The two cloud
-layers are 128% wide and drift with a CSS `transform` (54s and 96s, alternate), which the
-compositor animates on its own. Rules that matter:
+`components/home/SkyBackground.tsx` serves three prerendered WebP layers from
+`public/sky/` in the initial document. Each layer has mobile and desktop assets.
+The images scroll with the page and preserve their aspect ratios. The two cloud
+layers are 128% wide and drift with a CSS `transform` (54s and 96s, alternate) when
+the reader allows motion.
 
-- **No parallax.** The user rejected clouds moving at a different speed from the text —
-  adding the scroll offset inside the shader is what keeps the sky anchored. Verified by
-  screenshotting the same document band at two scroll positions with motion reduced: the
-  pixels must be identical.
-- **Never animate the sky from JavaScript.** A fixed canvas redrawn per frame was tried:
-  it trails the scroll by a frame, and that lag reads as the background sliding on its
-  own. Movement belongs to the compositor; the render is one-off and budget-capped.
-- The sky deepens with page position (pale hero → bluer, larger cumulus lower down), then
-  blends into `#0E62E6` between `data-sky-deep` and `--deep-full` px below it, and turns
-  transparent past that point: from there the blue is plain CSS on the section and footer,
-  so white copy never depends on WebGL.
-- Cloud alpha is capped over the deep blue so white text keeps ≥4.5:1.
-- Without WebGL (or on software renderers), the CSS gradients stay — never make copy
-  legibility depend on the canvas.
+- The images were generated from the [original shader](https://github.com/Seeklon/website/blob/481add6d1deb349a752195348cb24ce93ba2a2b1/components/home/SkyBackground.tsx)
+  with each cloud layer exported separately, before the blue transition.
+- Use the CSS gradient as the background while images are loading.
+- The closing section and footer tint the clouds with a translucent blue CSS
+  gradient. Keep at least 4.5:1 contrast under white copy, including when a cloud
+  drifts behind it.
+- The blue transition aligns to `data-sky-deep`. The section includes the same
+  gradient for the initial paint and for readers with JavaScript disabled.
 
 ## Components and classes
 

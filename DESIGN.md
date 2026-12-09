@@ -192,7 +192,7 @@ components:
 **Creative North Star : « Le ciel dégagé »**
 
 Le site raconte le calme qui suit la tempête du recrutement. Le fond n'est pas un décor :
-c'est un vrai ciel, calculé une fois pour toute la hauteur de la page, qui s'éclaircit au
+c'est un ciel prérendu, qui s'éclaircit au
 premier écran, se charge de cumulus à mesure qu'on descend, puis bascule dans un bleu
 profond au moment où la page demande une décision. Le contenu flotte dessus sur des
 surfaces blanches translucides, jamais sur des boîtes opaques.
@@ -209,7 +209,7 @@ rejeté), les nuages en grille régulière, et les dégradés de couleur dans le
 dégradé toléré est la bande de lumière qui passe, une fois, sur le mot d'accent.
 
 **Key Characteristics :**
-- Un ciel procédural qui défile avec le contenu, jamais en parallaxe.
+- Un ciel en trois calques qui défile avec le contenu.
 - Des titres très grands, en Host Grotesk Medium, tracking serré.
 - Un seul bleu, réservé à l'action et à l'accent.
 - Des surfaces blanches translucides, des ombres bleutées et diffuses.
@@ -229,8 +229,8 @@ Une palette de ciel : beaucoup de blanc bleuté, un encre presque noir, un seul 
 
 ### Secondary
 - **Bleu de fin** (#0E62E6 → #0C5AD9 → #0A52CC) : le dégradé vertical de la section finale
-  et du pied de page. C'est un fond CSS, pas une image : le texte blanc ne doit jamais
-  dépendre du WebGL.
+  et du pied de page. Un voile CSS laisse apparaître les nuages et assure le contraste
+  du texte blanc.
 - **Brume bleue** (#B4D5FF) : pastilles d'avatar et petites surfaces calmes.
 - **Lavis bleu** (#EEF4FF) : onglet de navigation actif, pastille d'information discrète.
 
@@ -240,8 +240,8 @@ Une palette de ciel : beaucoup de blanc bleuté, un encre presque noir, un seul 
 - **Encre estompée** (#57554F) : légendes, compteurs, indications, 12 à 15px.
 - **Filets** (#DDDBD5 dans les cartes, #D6D8DE dans les panneaux) : séparateurs d'une
   épaisseur de 1px, jamais de bordure colorée épaisse.
-- **Ciel de repli** (#E7F0FE → #D8E6FB → #CFE0FA) : le dégradé CSS affiché tant que l'image
-  du ciel n'est pas prête, ou si le WebGL est indisponible.
+- **Ciel de repli** (#D3E2FD → #C9DCFB → #C2D7FA) : le dégradé CSS visible pendant
+  le chargement des images du ciel.
 
 ### Named Rules
 
@@ -310,15 +310,11 @@ dans `messages/*.json` ; pour les articles, écrits avec des espaces ordinaires,
   reste celui du navigateur. Un canvas redessiné à chaque image a été essayé : il traîne
   d'une frame derrière le texte, et ce retard se voit — c'est ce qui donnait l'impression
   que le fond « lague » et part tout seul.
-- **Le ciel cède avant la page.** Le rendu initial baisse sa résolution au-delà de son
-  budget de pixels ; en mouvement réduit les calques ne dérivent pas ; sans WebGL, le
-  dégradé CSS reste.
-- **Le bleu de fin est du ciel, pas un aplat.** Les nuages continuent dedans, éclaircis
-  au lieu d'être teintés du même bleu (sinon ils deviennent invisibles), et le couloir
-  calme y est renforcé pour que le texte blanc garde ses 4,5:1. Attention au contexte
-  d'empilement : un `view-transition-name` sur `main` suffisait à faire passer le dégradé
-  bleu de la section finale par-dessus le ciel, et les nuages s'arrêtaient net au pied de
-  page.
+- Les trois calques WebP proviennent du shader de la vitrine. Le HTML sélectionne
+  la version mobile ou ordinateur dès le chargement. En mouvement réduit, les
+  calques restent visibles et immobiles.
+- Le bleu de fin se superpose aux calques. Son opacité laisse passer la texture des
+  nuages tout en gardant un contraste d'au moins 4,5:1 sous le texte blanc.
 - **Un cumulus, pas une rangée de bosses.** Quatre lobes posés sur la base, trois empilés
   au-dessus, fondus par un maximum doux (`k = 7.5`) : c'est ce qui donne le volume et la
   base plate. Sept bosses alignées côte à côte, c'est ce qui donnait des nuages larges et
@@ -328,17 +324,11 @@ dans `messages/*.json` ; pour les articles, écrits avec des espaces ordinaires,
   frontières de cellules avec le pixel, ce qui coupait un nuage en plein milieu le long
   d'une ligne droite. Tout ce qui varie avec la profondeur (densité, taille) se lit par
   cellule, jamais au fragment.
-- Le ciel continue dans le bleu profond : les nuages s'y estompent sur 900px au lieu de
-  s'arrêter net, sinon la fin de page est un aplat et plus un ciel.
 - Le couloir calme suit la colonne de contenu, pas le centre de l'écran : les titres de
   section sont alignés à gauche, c'est là qu'il faut de l'air, et la météo garde sa
   dramaturgie dans les marges.
 - L'échelle des nuages suit la largeur du viewport (`uWidth * 0.55`, borné) : à taille
   fixe, un nuage couvrait les deux tiers d'un écran de 390 px et se lisait comme une brume.
-- Le canvas ne s'arrête jamais net. Il s'éteint en fondu sur 160 px après `--deep-full`,
-  sinon le bord d'alpha se ré-échantillonne en trait sombre en travers de la page.
-- Une seule passe de rendu, plafonnée à 2,2 Mpx : au-delà, c'est la résolution qui baisse,
-  pas le ciel qui disparaît.
 
 ## Layout
 

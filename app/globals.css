@@ -299,35 +299,6 @@ body {
     view-transition-name: page;
   }
 
-  /* The deep-blue band under the closing section, measured by SkyBackground and drawn as
-     a sibling of `main`, where a negative z-index really does land behind the sky. The
-     section keeps an identical copy for the no-JS case; exactly one of the two shows. */
-  .home .sky-deep {
-    display: none;
-    position: absolute;
-    left: 0;
-    right: 0;
-    top: var(--deep-top);
-    height: var(--deep-height);
-    z-index: -20;
-    background: linear-gradient(
-      180deg,
-      rgba(14, 98, 230, 0) 0px,
-      rgba(14, 98, 230, 0.22) calc(var(--deep-lead-px) * 0.55),
-      rgba(14, 98, 230, 0.72) calc(var(--deep-lead-px) + var(--deep-full-px) * 0.45),
-      #0e62e6 calc(var(--deep-lead-px) + var(--deep-full-px)),
-      #0c5ad9 100%
-    );
-  }
-
-  .home[data-deep-hoisted] .sky-deep {
-    display: block;
-  }
-
-  .home[data-deep-hoisted] [data-deep-fallback] {
-    display: none;
-  }
-
   ::view-transition-old(root),
   ::view-transition-new(root) {
     animation: none;
@@ -367,6 +338,82 @@ body {
       animation: accent-shine 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
     }
   }
+}
+
+.home {
+  --sky-deep-start: rgba(6, 86, 226, 0.92);
+  --sky-deep-end: rgba(6, 78, 213, 0.92);
+}
+
+.home .sky-stage {
+  position: absolute;
+  inset: 0;
+  z-index: -10;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.home .sky-layer {
+  position: absolute;
+  inset-block: 0;
+}
+
+.home .sky-base {
+  inset-inline: 0;
+}
+
+.home .sky-far,
+.home .sky-near {
+  left: -14%;
+  width: 128%;
+}
+
+.home .sky-layer img {
+  width: 100%;
+  min-height: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: center top;
+}
+
+/* The blue is an overlay so the same clouds continue into the closing section. */
+.home .sky-deep,
+.home .sky-deep-fallback {
+  position: absolute;
+  inset-inline: 0;
+  z-index: -9;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(14, 98, 230, 0) 0px,
+    rgba(14, 98, 230, 0.22) calc(var(--deep-lead) * 0.55),
+    rgba(14, 98, 230, 0.72) calc(var(--deep-lead) + var(--deep-full) * 0.45),
+    var(--sky-deep-start) calc(var(--deep-lead) + var(--deep-full)),
+    var(--sky-deep-end) 100%
+  );
+}
+
+.home .sky-deep {
+  display: none;
+  top: var(--deep-top);
+  height: var(--deep-height);
+}
+
+.home .sky-deep-fallback {
+  top: calc(-1 * var(--deep-lead));
+  bottom: 0;
+}
+
+.home[data-deep-hoisted] .sky-deep {
+  display: block;
+}
+
+.home[data-deep-hoisted] .sky-deep-fallback {
+  display: none;
+}
+
+.home .sky-deep-floor {
+  background: var(--sky-deep-end);
 }
 
 @keyframes gust {
