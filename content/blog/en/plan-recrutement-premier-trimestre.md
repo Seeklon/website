@@ -55,6 +55,6 @@ For every open role, record whether it continues, changes or pauses. Add the rea
 | --- | --- | --- | --- | --- | --- |
 | [Role] | [Date] | [Approved or pending] | [Open, revise or pause] | [Name] | [Action and date] |
 
-Review what took longer than expected, including internal decisions, and adjust your next forecast. For two France-specific searches you can prepare in Q1, read the [September apprenticeship timeline](/blog/calendrier-recrutement-alternance) or the [guide to hiring a manager in a French SME](/blog/recruter-cadre-pme).
+Review what took longer than expected, including internal decisions, and adjust your next forecast. For two France-specific searches you can prepare in Q1, read the [apprenticeship hiring timeline](/blog/calendrier-recrutement-alternance) or the [guide to hiring a manager in a French SME](/blog/recruter-cadre-pme).
 
 If you need a shared place to track active applications, [see how Seeklon organises a hiring pipeline](/product).
