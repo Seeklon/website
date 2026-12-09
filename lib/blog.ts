@@ -17,7 +17,12 @@ export interface Post {
   content: string
   draft?: boolean
   publishDate?: string
+  updatedDate?: string
+  edition?: string
+  previousEditionSlug?: string
 }
+
+type PostFrontMatter = Omit<Post, 'slug' | 'content'>
 
 /**
  * Date utilisée pour la visibilité et l'affichage (publishDate si présent, sinon date).
@@ -65,15 +70,7 @@ export function getAllPosts(locale: string = routing.defaultLocale): Post[] {
       return {
         slug,
         content,
-        ...(data as {
-          title: string
-          date: string
-          excerpt: string
-          coverImage: string
-          category: string
-          draft?: boolean
-          publishDate?: string
-        }),
+        ...(data as PostFrontMatter),
       }
     })
 
@@ -98,15 +95,7 @@ export function getPostBySlug(
     const post: Post = {
       slug,
       content,
-      ...(data as {
-        title: string
-        date: string
-        excerpt: string
-        coverImage: string
-        category: string
-        draft?: boolean
-        publishDate?: string
-      }),
+      ...(data as PostFrontMatter),
     }
 
     if (!shouldPublish(post)) {
@@ -118,11 +107,9 @@ export function getPostBySlug(
   }
 }
 
-/** Does the same slug exist in the other language? Most of them do not: 33 of the 49
- *  posts are published in one language only, and the locale switch used to send readers
- *  of those to a 404. */
+/** Only published posts are valid targets for a language alternate. */
 export function hasPost(slug: string, locale: string): boolean {
-  return fs.existsSync(path.join(getPostsDirectory(locale), `${slug}.md`))
+  return getPostBySlug(slug, locale) !== null
 }
 
 /** Slugs per locale, for the nav's language switch (it runs in the browser and cannot
@@ -137,11 +124,25 @@ export function readingMinutes(content: string): number {
   return Math.max(1, Math.round(words / 200))
 }
 
+function editionYear(post: Post): string {
+  return post.edition ?? getDisplayDate(post).slice(0, 4)
+}
+
+export function getPostEdition(post: Post, posts: Post[]) {
+  const previous = posts.find((candidate) => candidate.slug === post.previousEditionSlug)
+  const next = posts.find((candidate) => candidate.previousEditionSlug === post.slug)
+  if (!post.edition && !next) return null
+
+  const links = [previous, next]
+    .filter((candidate): candidate is Post => candidate !== undefined)
+    .map((candidate) => ({ slug: candidate.slug, year: editionYear(candidate) }))
+
+  return { year: editionYear(post), links }
+}
+
 /** Up to `limit` other posts, same category first, then the most recent. */
-export function getRelatedPosts(slug: string, locale: string, limit = 3): Post[] {
-  const post = getPostBySlug(slug, locale)
-  const others = getAllPosts(locale).filter((p) => p.slug !== slug)
-  if (!post) return others.slice(0, limit)
+export function getRelatedPosts(post: Post, posts: Post[], limit = 3): Post[] {
+  const others = posts.filter((candidate) => candidate.slug !== post.slug)
   const sameCategory = others.filter((p) => p.category === post.category)
   return [...sameCategory, ...others.filter((p) => p.category !== post.category)].slice(0, limit)
 }

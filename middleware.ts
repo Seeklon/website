@@ -4,12 +4,18 @@ import { routing } from './i18n/routing'
 import { publicBusinessCards } from './lib/business-card'
 
 const intlMiddleware = createMiddleware(routing)
+// Blog URLs identify the language and article metadata lists published alternates.
+const blogMiddleware = createMiddleware({ ...routing, localeDetection: false, alternateLinks: false })
 
 export default function middleware(request: NextRequest) {
-  if (publicBusinessCards.some(({ path }) => request.nextUrl.pathname === path)) {
+  const { pathname } = request.nextUrl
+  if (publicBusinessCards.some(({ path }) => pathname === path)) {
     return NextResponse.next()
   }
 
+  if (/^\/(?:(?:en|fr)\/)?blog(?:\/|$)/.test(pathname)) {
+    return blogMiddleware(request)
+  }
   return intlMiddleware(request)
 }
 

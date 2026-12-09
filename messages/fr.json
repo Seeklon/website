@@ -233,6 +233,9 @@
       "cta": "Commencez gratuitement"
     },
     "readingTime": "{minutes} min de lecture",
+    "updatedOn": "Mis à jour le",
+    "edition": "Édition {year}",
+    "readEdition": "Lire l’édition {year}",
     "relatedTitle": "À lire ensuite.",
     "tocTitle": "Dans cet article"
   },

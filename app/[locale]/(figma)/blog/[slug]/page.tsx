@@ -1,4 +1,4 @@
-import { getPostBySlug, getAllPosts, getRelatedPosts, hasPost, readingMinutes } from '@/lib/blog'
+import { getPostBySlug, getAllPosts, getPostEdition, getRelatedPosts, hasPost, readingMinutes } from '@/lib/blog'
 import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import { Link } from '@/i18n/navigation'
@@ -59,6 +59,7 @@ export default async function BlogPostPage({ params }: Props) {
     day: 'numeric',
     month: 'long',
     year: 'numeric',
+    timeZone: 'UTC',
   })
   // The markdown repeats the title as its first heading; the page already carries it as
   // the h1, so it is dropped here rather than hidden in CSS. The straight apostrophes the
@@ -66,7 +67,9 @@ export default async function BlogPostPage({ params }: Props) {
   // no code in this content, so nothing else can be caught by the swap.
   const body = post.content.replace(/^﻿?\s*#\s+[^\n]*\n+/, '').replace(/'/g, '’')
   const article = frenchSpacing(body, locale)
-  const related = getRelatedPosts(slug, locale)
+  const posts = getAllPosts(locale)
+  const edition = getPostEdition(post, posts)
+  const related = getRelatedPosts(post, posts)
   // Two thousand words is a lot of scrolling to find one section. The headings the author
   // already wrote become the way in.
   const headings = (article.match(/^##\s+.+$/gm) ?? []).map((line) => line.replace(/^##\s+/, '').trim())
@@ -84,6 +87,7 @@ export default async function BlogPostPage({ params }: Props) {
     headline: post.title,
     description: post.excerpt,
     datePublished: date,
+    dateModified: post.updatedDate,
     inLanguage: locale,
     mainEntityOfPage: localeUrl(locale, `/blog/${slug}`),
     image: `${SITE_URL}/og/article.png`,
@@ -106,8 +110,23 @@ export default async function BlogPostPage({ params }: Props) {
         </Link>
         <p className="mt-9 flex flex-wrap items-center gap-2 text-sm text-ink-faint">
           <span>{post.category}</span>
+          {edition && (
+            <>
+              <span aria-hidden="true">·</span>
+              <span>{t('edition', { year: edition.year })}</span>
+            </>
+          )}
           <span aria-hidden="true">·</span>
           <time dateTime={date}>{dateFormat.format(new Date(date))}</time>
+          {post.updatedDate && post.updatedDate !== date && (
+            <>
+              <span aria-hidden="true">·</span>
+              <span>
+                {t('updatedOn')}{' '}
+                <time dateTime={post.updatedDate}>{dateFormat.format(new Date(post.updatedDate))}</time>
+              </span>
+            </>
+          )}
           <span aria-hidden="true">·</span>
           <span>{t('readingTime', { minutes: readingMinutes(post.content) })}</span>
         </p>
@@ -117,6 +136,19 @@ export default async function BlogPostPage({ params }: Props) {
         <p className="mt-6 max-w-[38rem] text-base leading-[1.6] text-ink-soft md:text-[19px]">
           {frenchSpacing(post.excerpt, locale)}
         </p>
+        {edition && edition.links.length > 0 && (
+          <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2">
+            {edition.links.map(({ slug: linkedSlug, year }) => (
+              <Link
+                key={linkedSlug}
+                href={`/blog/${linkedSlug}`}
+                className="text-[15px] text-azure-deep underline underline-offset-4"
+              >
+                {t('readEdition', { year })}
+              </Link>
+            ))}
+          </div>
+        )}
       </header>
 
       <div className="mx-auto max-w-[860px] px-6 pt-10 md:pt-14">

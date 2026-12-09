@@ -36,13 +36,14 @@ export function pageMetadata({
 }: Options): Metadata {
   const url = localeUrl(locale, path)
   const alternateLanguages = Object.fromEntries(languages.map((l) => [l, localeUrl(l, path)]))
+  if (alternateLanguages.fr) alternateLanguages['x-default'] = alternateLanguages.fr
 
   return {
     title,
     description,
     alternates: {
       canonical: url,
-      languages: { ...alternateLanguages, 'x-default': localeUrl('fr', path) },
+      languages: alternateLanguages,
     },
     openGraph: {
       type,

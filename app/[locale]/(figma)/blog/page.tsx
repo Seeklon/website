@@ -1,6 +1,6 @@
 import { Link } from '@/i18n/navigation'
 import { pageMetadata } from '@/lib/metadata'
-import { getAllPosts, type Post } from '@/lib/blog'
+import { getAllPosts, getPostEdition, type Post } from '@/lib/blog'
 import { ArrowRight } from 'lucide-react'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 import Reveal from '@/components/home/Reveal'
@@ -32,13 +32,21 @@ export default async function BlogIndexPage({ params }: Props) {
     day: 'numeric',
     month: 'long',
     year: 'numeric',
+    timeZone: 'UTC',
   })
 
   const meta = (post: Post) => {
     const date = post.publishDate ?? post.date
+    const edition = getPostEdition(post, posts)
     return (
       <p className="flex flex-wrap items-center gap-2 text-sm text-ink-faint">
         <span>{post.category}</span>
+        {edition && (
+          <>
+            <span aria-hidden="true">·</span>
+            <span>{t('edition', { year: edition.year })}</span>
+          </>
+        )}
         <span aria-hidden="true">·</span>
         <time dateTime={date}>{dateFormat.format(new Date(date))}</time>
       </p>

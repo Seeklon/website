@@ -53,6 +53,6 @@ Pour chaque poste en cours, prenez une décision en réunion de fin de trimestre
 
 Votre tableau de T2 peut tenir sur une ligne par poste avec le besoin, l’arrivée, le budget, le statut, le responsable et la prochaine action. Retrouvez les [indicateurs de recrutement utiles à une PME](/blog/tableau-bord-recrutement-pme) pour construire une revue qui reste courte.
 
-Pour deux besoins à préparer dès le T1, consultez le [calendrier d’alternance pour septembre 2027](/blog/calendrier-recrutement-alternance) et le [guide du recrutement de cadres en PME](/blog/recruter-cadre-pme).
+Pour deux besoins à préparer dès le T1, consultez le [rétroplanning de recrutement d’un alternant](/blog/calendrier-recrutement-alternance) et le [guide du recrutement de cadres en PME](/blog/recruter-cadre-pme).
 
 Si vous voulez centraliser le suivi des candidatures de plusieurs postes dans le même espace, [voir le parcours de recrutement dans Seeklon](/product).

@@ -163,7 +163,7 @@ website/
 ### Organisation du contenu
 
 - Un dossier par locale : `content/blog/fr/` et `content/blog/en/`.
-- Un article = un fichier `.md` avec le même **slug** dans les deux langues (ex. `entretien-embauche-ia.md`).
+- Un fichier `.md` par version linguistique. Utilisez le même **slug** pour les traductions d’un nouvel article et conservez les slugs des articles existants.
 - Le slug est le nom du fichier sans `.md` et sert d’URL : `/blog/entretien-embauche-ia` ou `/en/blog/entretien-embauche-ia`.
 
 ### Frontmatter (YAML)
@@ -175,6 +175,9 @@ Chaque article doit contenir :
 title: "Titre de l’article"
 date: "2026-02-15"
 publishDate: "2026-02-23"   # optionnel, sinon date utilisée
+updatedDate: "2026-12-09"   # optionnel, date de la dernière révision de fond
+edition: "2027"            # optionnel, année éditoriale de cette version
+previousEditionSlug: "mon-article-2026"   # optionnel, même langue
 category: "Conseils Recrutement"
 excerpt: "Résumé court pour les cartes et SEO."
 coverImage: "/logo.png"
@@ -184,6 +187,8 @@ draft: false
 
 - **En production** : les articles avec `draft: true` ou avec `publishDate` dans le futur ne sont pas listés ni accessibles.
 - **En développement** : tous les articles sont visibles (brouillons et dates futures inclus).
+
+Pour publier une nouvelle édition annuelle, ajoutez un fichier sous un nouveau slug avec `edition` et le slug de l’édition précédente. Chaque version conserve sa propre URL canonique. Le blog indique le millésime et relie les éditions disponibles dans la même langue.
 
 ### API blog (`lib/blog.ts`)
 
@@ -277,7 +282,7 @@ Les textes affichés viennent des namespaces dans `messages/fr.json` et `message
   - Chaque **locale** (fr sans préfixe, en avec préfixe `/en`).
   - Toutes les **pages statiques** (accueil, about, blog, contact, pricing, product, legal, privacy, rgpd).
   - Chaque **article de blog** par locale (`/blog/[slug]` ou `/en/blog/[slug]`).
-- `lastModified` : date du jour pour les pages, `publishDate` ou `date` pour les articles.
+- Pour un article, le sitemap utilise `updatedDate` lorsqu’une révision de fond a été effectuée. La date de publication d’origine reste celle affichée comme date de parution et celle du champ `datePublished`.
 - `changeFrequency` : weekly pour les pages, monthly pour les articles.
 - `priority` : 1 pour l’accueil, 0.8 pour les autres pages, 0.7 pour les articles.
 
