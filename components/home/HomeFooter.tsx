@@ -22,10 +22,8 @@ export default function HomeFooter() {
   // belongs to the page, not to the list of links under it.
   return (
     <footer className="relative text-white">
-      {/* Two grounds. The blue one lies under the sky, as the closing section's does, so the
-          clouds that cross into the footer still have their blue behind them; the navy one
-          lies over the sky and takes over from it. */}
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-20 bg-[#0C5AD9]" />
+      {/* Continue the closing section's blue before blending into navy. */}
+      <div aria-hidden="true" className="sky-deep-floor pointer-events-none absolute inset-0 -z-[9]" />
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -z-[5] bg-[linear-gradient(180deg,rgba(7,24,64,0)_0px,rgba(7,24,64,0.55)_90px,#071840_220px,#05112E_100%)]"
