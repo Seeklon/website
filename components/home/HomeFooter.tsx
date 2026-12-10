@@ -5,6 +5,7 @@ import SeeklonWordmark from './SeeklonWordmark'
 import SignupLink from '@/components/SignupLink'
 import DemoLink from '@/components/DemoLink'
 import LoginLink from '@/components/LoginLink'
+import FranceSaaSBadge from '@/components/FranceSaaSBadge'
 
 const COLUMNS = [
   { title: 'product', links: [['journey', '/#parcours'], ['pricing', '/pricing'], ['demo', '/contact']] },
@@ -77,16 +78,19 @@ export default function HomeFooter() {
           </div>
         </div>
 
-        <div className="mt-16 flex items-start justify-between gap-6 border-t border-white/15 pt-6 text-sm md:mt-24">
+        <div className="mt-16 flex flex-col gap-6 border-t border-white/15 pt-6 text-sm sm:flex-row sm:items-center sm:justify-between md:mt-24">
           <p>{t('copyright', { year: new Date().getFullYear() })}</p>
-          <a
-            href="https://www.linkedin.com/company/seeklon/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="shrink-0 underline-offset-4 hover:underline"
-          >
-            {t('linkedin')}
-          </a>
+          <div className="flex shrink-0 flex-wrap items-center gap-x-4 gap-y-3">
+            <a
+              href="https://www.linkedin.com/company/seeklon/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline-offset-4 hover:underline"
+            >
+              {t('linkedin')}
+            </a>
+            <FranceSaaSBadge />
+          </div>
         </div>
       </div>
     </footer>
