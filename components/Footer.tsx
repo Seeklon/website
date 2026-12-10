@@ -6,6 +6,7 @@ import { useTranslations } from 'next-intl'
 import SignupLink from './SignupLink'
 import LoginLink from './LoginLink'
 import DemoLink from '@/components/DemoLink'
+import FranceSaaSBadge from './FranceSaaSBadge'
 
 export default function Footer() {
   const t = useTranslations('Footer')
@@ -89,8 +90,9 @@ export default function Footer() {
               © {new Date().getFullYear()} Seeklon Inc. {t('copyright')}
             </div>
 
-            <div className="flex items-center gap-6">
+            <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-3">
               <Link href="https://www.linkedin.com/company/seeklon/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">LinkedIn</Link>
+              <FranceSaaSBadge />
             </div>
           </div>
         </div>
