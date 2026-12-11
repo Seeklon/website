@@ -11,7 +11,7 @@ précision ne définit ni les tarifs ultérieurs, ni une facturation automatique
 - Inscription : `https://app.seeklon.com/register`.
 - Connexion : `https://app.seeklon.com/login`.
 - Demande de démonstration via la page Contact, en français ou en anglais.
-- Vidéo disponible depuis le parcours de l'accueil, sur `/product#demo-video` ou `/en/product#demo-video`.
+- Vidéo disponible depuis le parcours de l'accueil, sur `/product#demo-video` ou `/en/product#demo-video`. La page Produit utilise la même navigation et le même pied de page que l’accueil.
 
 Les deux routes de l'application ont répondu HTTP 200 le 9 novembre 2026. Le formulaire
 d'inscription public propose d'abord l'entreprise, puis le compte de son propriétaire.
@@ -83,7 +83,7 @@ Acquisition de trafic, source/support `seeklon_website / website`, dimension sec
   immédiatement.
 - `demo_click` au clic sur « Demandez une démo » (`components/DemoLink.tsx`), avec les
   mêmes `placement` que les boutons d'inscription voisins (`home-hero`, `nav-mobile`,
-  `pricing-beta`, `footer`, `<page>-closing`, `product-cta`, `product-footer`) et
+  `pricing-beta`, `footer`, `<page>-closing`, `product-cta`) et
   `site_locale`. Le lien reste sur le site (page Contact), la navigation n'est donc pas
   retenue. `generate_lead` mesure ensuite les demandes réellement envoyées.
 
