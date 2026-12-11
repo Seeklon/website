@@ -2,6 +2,7 @@ import { MetadataRoute } from 'next'
 import { getAllPosts } from '@/lib/blog'
 import { routing } from '@/i18n/routing'
 import { SITE_URL } from '@/lib/site'
+import { productDemo } from '@/lib/product-demo'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE_URL
@@ -11,7 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/blog',
     '/contact',
     '/pricing',
-    '/product',
+    productDemo.path,
     '/legal',
     '/privacy',
     '/rgpd',

@@ -5,6 +5,8 @@ import { useEffect, useId, useRef, useState, type KeyboardEvent } from 'react'
 import { useTranslations } from 'next-intl'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
 import SignupLink from '@/components/SignupLink'
+import { Link } from '@/i18n/navigation'
+import { productDemo } from '@/lib/product-demo'
 import Reveal from './Reveal'
 import ImageZoom from './ImageZoom'
 import LoopVideo from './LoopVideo'
@@ -445,13 +447,16 @@ export default function Journey() {
               {t('announce', { current: active + 1, total: STEPS.length, name: t(`steps.${STEPS[active].key}.tab`) })}
             </p>
 
-            <div className="mt-8 text-center lg:hidden">
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
               <SignupLink
                 placement="home-journey"
-                className="sheen relative inline-flex h-[52px] items-center overflow-hidden rounded-[10px] bg-azure px-7 text-base font-medium text-white transition-colors duration-150 hover:bg-azure-deep"
+                className="sheen relative inline-flex h-[52px] items-center overflow-hidden rounded-[10px] bg-azure px-7 text-base font-medium text-white transition-colors duration-150 hover:bg-azure-deep lg:hidden"
               >
                 {tClosing('cta')}
               </SignupLink>
+              <Link href={`${productDemo.path}#${productDemo.anchor}`} className="inline-flex min-h-11 items-center text-base text-azure-deep underline underline-offset-4 hover:text-ink">
+                {t('watchDemo')}
+              </Link>
             </div>
           </div>
         </div>

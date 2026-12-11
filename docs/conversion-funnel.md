@@ -10,7 +10,8 @@ précision ne définit ni les tarifs ultérieurs, ni une facturation automatique
 
 - Inscription : `https://app.seeklon.com/register`.
 - Connexion : `https://app.seeklon.com/login`.
-- Démonstration : page Contact de la vitrine, localisée en français ou en anglais.
+- Demande de démonstration via la page Contact, en français ou en anglais.
+- Vidéo disponible depuis le parcours de l'accueil, sur `/product#demo-video` ou `/en/product#demo-video`.
 
 Les deux routes de l'application ont répondu HTTP 200 le 9 novembre 2026. Le formulaire
 d'inscription public propose d'abord l'entreprise, puis le compte de son propriétaire.
@@ -25,7 +26,7 @@ l'action de fin de page conduisent directement à l'inscription. Les liens « Co
 dans la navigation et le pied de page conduisent au compte existant. La page Contact
 propose aussi l'inscription à côté des informations sur la bêta.
 
-Les liens de démonstration ouvrent toujours Contact. Les packs futurs restent reliés à
+Les liens de demande de démonstration ouvrent Contact. Les packs futurs restent reliés à
 la liste d'information sur les tarifs. Le CTA explicite de la page introuvable garde sa
 destination Contact. Les formulaires et les cartes de visite conservent leur parcours.
 

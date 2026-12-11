@@ -82,6 +82,7 @@
       "hintSwipe": "Swipe to move between steps",
       "prev": "Previous step",
       "next": "Next step",
+      "watchDemo": "Watch the video demo",
       "announce": "Step {current} of {total}: {name}",
       "steps": {
         "draft": {
@@ -239,6 +240,14 @@
     "relatedTitle": "Read next.",
     "tocTitle": "In this article"
   },
+  "ProductDemo": {
+    "pageTitle": "Recruitment Software (ATS) – Demo and Features",
+    "title": "Seeklon in action",
+    "description": "See the hiring workflow in Seeklon, from writing a job post to receiving and screening applications and preparing for interviews.",
+    "play": "Watch the demo",
+    "watchOnYouTube": "Open on YouTube",
+    "notice": "Video in French. Playing it loads YouTube."
+  },
   "Product": {
     "titleLine1": "A complete suite to",
     "titleLine2": "run your hiring.",
@@ -267,7 +276,6 @@
     "ctaTitle": "Ready to modernize your hiring?",
     "ctaButton": "Start free Beta",
     "ctaNote": "Free beta until 31 January 2027, no commitment.",
-    "aiActive": "AI Active",
     "aiProfilesTitle": "An AI that understands profiles.",
     "aiProfilesDesc": "Forget keyword search that eliminates good profiles. Our AI analyzes semantics, career path, and potential. It reads the CV like a human expert would, but in a fraction of a second.",
     "aiProfilesBullet1": "Automatic scoring (0 to 5 stars)",
@@ -591,7 +599,7 @@
     "rightsLi2": "Right to rectification: You have the right to ask us to correct any information you believe is inaccurate.",
     "rightsLi3": "Right to erasure: You have the right to ask us to erase your personal data, under certain conditions.",
     "cookiesTitle": "2. Cookies",
-    "cookiesContent": "This site sets no advertising cookies. The language cookie is strictly necessary: it remembers the language you picked and cannot identify you. Google Analytics audience measurement is optional and only enabled after your consent through the cookie banner; it then sets _ga cookies on seeklon.com, shared with the Seeklon app. You can change or withdraw this choice at any time from the cookie management button, and declining does not limit access to the site.",
+    "cookiesContent": "This site sets no advertising cookies. The language cookie is strictly necessary: it remembers the language you picked and cannot identify you. Google Analytics audience measurement is optional and only enabled after your consent through the cookie banner; it then sets _ga cookies on seeklon.com, shared with the Seeklon app. You can change or withdraw this choice at any time from the cookie management button, and declining does not limit access to the site.\n\nThe demo video loads the YouTube player only when you start playback. YouTube may then receive connection information, such as your IP address, and apply its own privacy policy.",
     "dpoTitle": "3. DPO contact",
     "dpoContent": "For any questions regarding the protection of your data or to exercise your rights, you can contact our Data Protection Officer at: contact@seeklon.com"
   },

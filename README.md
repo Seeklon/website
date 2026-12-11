@@ -27,7 +27,7 @@ Documentation du projet **Seeklon Web** : site vitrine et blog multilingue (FR/E
 - **Produit** : Seeklon — ATS (Applicant Tracking System) avec tri des candidatures par IA sémantique.
 - **Site** : landing (accueil, produit, tarifs, contact, à propos, mentions légales, confidentialité, RGPD) + blog d’articles (conseils recrutement, marque employeur, tech RH).
 - **Langues** : français (par défaut) et anglais. Contenu UI et articles de blog gérés par locale.
-- **URL de production** : `https://landing.seeklon.com`.
+- **URL de production** : `https://www.seeklon.com`.
 
 ---
 
@@ -215,7 +215,7 @@ Les pages sous `app/[locale]/blog/` appellent ces fonctions avec la `locale` cou
 | `/blog/[slug]` | Article de blog |
 | `/contact` | Contact / demande de démo |
 | `/pricing` | Tarifs |
-| `/product` | Page produit (fonctionnalités, avantages) |
+| `/product` | Page produit avec la démo vidéo (`#demo-video`) |
 | `/legal` | Mentions légales |
 | `/privacy` | Politique de confidentialité |
 | `/rgpd` | Page RGPD |
@@ -233,9 +233,10 @@ Voir [la documentation de la carte](docs/carte-thomas.md) pour les assets, les v
 
 ### Accès à l'application
 
-Les appels à l'action principaux conduisent à `https://app.seeklon.com/register` ;
-« Connexion » ouvre `https://app.seeklon.com/login`. La démo reste accessible depuis
-Contact. Les destinations et paramètres de provenance sont centralisés dans
+Les appels à l'action principaux conduisent à `https://app.seeklon.com/register`.
+« Connexion » ouvre `https://app.seeklon.com/login`. Les demandes de démo passent par
+Contact. La vidéo est sur la page Produit et accessible depuis le parcours de l'accueil.
+Les destinations et paramètres de provenance sont centralisés dans
 `lib/app-links.ts`. Voir [le parcours de conversion](docs/conversion-funnel.md).
 
 ---
@@ -277,7 +278,7 @@ Les textes affichés viennent des namespaces dans `messages/fr.json` et `message
 
 ### Sitemap (`app/sitemap.ts`)
 
-- **URL** : `https://landing.seeklon.com/sitemap.xml`
+- **URL** : `https://www.seeklon.com/sitemap.xml`
 - Génère des entrées pour :
   - Chaque **locale** (fr sans préfixe, en avec préfixe `/en`).
   - Toutes les **pages statiques** (accueil, about, blog, contact, pricing, product, legal, privacy, rgpd).
@@ -286,13 +287,18 @@ Les textes affichés viennent des namespaces dans `messages/fr.json` et `message
 - `changeFrequency` : weekly pour les pages, monthly pour les articles.
 - `priority` : 1 pour l’accueil, 0.8 pour les autres pages, 0.7 pour les articles.
 
+Le [sitemap vidéo](https://www.seeklon.com/sitemap-video.xml) décrit la démo sur
+`/product` et `/en/product`. Les deux pages et le sitemap utilisent les mêmes textes
+et les mêmes URL de miniature et de lecteur. La publication sur YouTube date du
+11 décembre 2026. La miniature est hébergée sur le site et le lecteur se charge au clic.
+
 ### Robots (`app/robots.ts`)
 
-- **URL** : `https://landing.seeklon.com/robots.txt`
+- **URL** : `https://www.seeklon.com/robots.txt`
 - Contenu :
-  - `host` : `https://landing.seeklon.com`
+  - `host` : `https://www.seeklon.com`
   - `allow: /` pour tout le site
-  - `sitemap` : `https://landing.seeklon.com/sitemap.xml`
+  - `sitemap` comprend `/sitemap.xml` et `/sitemap-video.xml` sur le domaine canonique (`lib/site.ts`).
 
 ---
 
@@ -318,9 +324,7 @@ Aucune variable obligatoire documentée pour le build. Si des services (newslett
 
 1. **Build** : `npm run build`
 2. **Lancer** : `npm run start` (ou déploiement sur Vercel/autre avec la même commande de build/start).
-3. **Domaine** : le site est conçu pour `https://landing.seeklon.com`. Si le domaine change, mettre à jour :
-   - `metadataBase` dans `app/layout.tsx`
-   - `baseUrl` dans `app/sitemap.ts` et `app/robots.ts`
+3. **Domaine** : `https://www.seeklon.com` est défini dans `lib/site.ts`. En cas de changement, renseigner `NEXT_PUBLIC_SITE_URL` avec le nouveau domaine canonique utilisé par les métadonnées, les sitemaps et `robots.txt`.
 
 ---
 
