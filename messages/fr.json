@@ -82,6 +82,7 @@
       "hintSwipe": "Balayez pour passer d’une étape à l’autre",
       "prev": "Étape précédente",
       "next": "Étape suivante",
+      "watchDemo": "Voir la démo en vidéo",
       "announce": "Étape {current} sur {total} : {name}",
       "steps": {
         "draft": {
@@ -239,6 +240,14 @@
     "relatedTitle": "À lire ensuite.",
     "tocTitle": "Dans cet article"
   },
+  "ProductDemo": {
+    "pageTitle": "Logiciel de recrutement ATS – Démo et fonctionnalités",
+    "title": "Seeklon en action",
+    "description": "Suivez un recrutement dans Seeklon, de la rédaction de l’offre à la préparation de l’entretien, en passant par le dépôt et le tri des candidatures.",
+    "play": "Voir la démo",
+    "watchOnYouTube": "Ouvrir sur YouTube",
+    "notice": "La lecture charge le lecteur YouTube."
+  },
   "Product": {
     "titleLine1": "Une suite complète pour",
     "titleLine2": "piloter vos recrutements.",
@@ -267,7 +276,6 @@
     "ctaTitle": "Prêt à moderniser votre recrutement ?",
     "ctaButton": "Démarrez la Bêta Gratuite",
     "ctaNote": "Bêta gratuite jusqu’au 31 janvier 2027, sans engagement.",
-    "aiActive": "IA Active",
     "aiProfilesTitle": "Une IA qui comprend les profils.",
     "aiProfilesDesc": "Oubliez la recherche par mots-clés qui élimine les bons profils. Notre IA analyse la sémantique, le parcours et le potentiel. Elle lit le CV comme un humain expert le ferait, mais en une fraction de seconde.",
     "aiProfilesBullet1": "Scoring automatique (0 à 5 étoiles)",
@@ -591,7 +599,7 @@
     "rightsLi2": "Droit de rectification : Vous avez le droit de nous demander de corriger toute information que vous jugez inexacte.",
     "rightsLi3": "Droit à l'effacement : Vous avez le droit de nous demander d'effacer vos données personnelles, sous certaines conditions.",
     "cookiesTitle": "2. Cookies",
-    "cookiesContent": "Ce site ne dépose aucun cookie publicitaire. Le cookie de langue est strictement nécessaire : il retient la langue que vous avez choisie et ne permet pas de vous identifier. La mesure d’audience Google Analytics est optionnelle et n’est activée qu’après votre accord via le bandeau cookies ; elle dépose alors des cookies _ga sur seeklon.com, partagés avec l’application Seeklon. Vous pouvez modifier ou retirer ce choix à tout moment depuis le bouton de gestion des cookies, et refuser ne limite en rien l’accès au site.",
+    "cookiesContent": "Ce site ne dépose aucun cookie publicitaire. Le cookie de langue est strictement nécessaire : il retient la langue que vous avez choisie et ne permet pas de vous identifier. La mesure d’audience Google Analytics est optionnelle et n’est activée qu’après votre accord via le bandeau cookies ; elle dépose alors des cookies _ga sur seeklon.com, partagés avec l’application Seeklon. Vous pouvez modifier ou retirer ce choix à tout moment depuis le bouton de gestion des cookies, et refuser ne limite en rien l’accès au site.\n\nLa vidéo de démonstration charge le lecteur YouTube uniquement lorsque vous lancez la lecture. YouTube peut alors recevoir des informations de connexion, comme votre adresse IP, et appliquer sa propre politique de confidentialité.",
     "dpoTitle": "3. Contact DPO",
     "dpoContent": "Pour toute question relative à la protection de vos données ou pour exercer vos droits, vous pouvez contacter notre Délégué à la Protection des Données à l'adresse suivante : contact@seeklon.com"
   },

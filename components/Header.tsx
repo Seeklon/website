@@ -30,6 +30,7 @@ export default function Header() {
         const handleScroll = () => {
             setIsScrolled(window.scrollY > 50)
         }
+        handleScroll()
         window.addEventListener('scroll', handleScroll, { passive: true })
         return () => window.removeEventListener('scroll', handleScroll)
     }, [])

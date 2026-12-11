@@ -4,13 +4,16 @@ import { Bot, Share2, MessageSquare, CheckCircle2, XCircle, Star, ArrowRight } f
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { pageMetadata } from '@/lib/metadata'
 import DemoLink from '@/components/DemoLink'
+import ProductDemoPlayer from '@/components/ProductDemoPlayer'
+import { productDemo } from '@/lib/product-demo'
+import { SITE_URL } from '@/lib/site'
 
 type Props = { params: Promise<{ locale: string }> }
 
 export async function generateMetadata({ params }: Props) {
   const { locale } = await params
-  const t = await getTranslations({ locale, namespace: 'Metadata' })
-  return pageMetadata({ locale, path: '/product', title: t('homeTitle'), description: t('homeDescription') })
+  const t = await getTranslations({ locale, namespace: 'ProductDemo' })
+  return pageMetadata({ locale, path: productDemo.path, title: t('pageTitle'), description: t('description') })
 }
 
 export default async function ProductPage({ params }: Props) {
@@ -18,6 +21,18 @@ export default async function ProductPage({ params }: Props) {
   setRequestLocale(locale)
   const t = await getTranslations('Product')
   const conversion = await getTranslations('Conversion')
+  const demo = await getTranslations('ProductDemo')
+  const video = {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: demo('title'),
+    description: demo('description'),
+    thumbnailUrl: `${SITE_URL}${productDemo.thumbnailPath}`,
+    uploadDate: productDemo.publicationDate,
+    duration: `PT${productDemo.durationSeconds}S`,
+    embedUrl: productDemo.embedUrl,
+    inLanguage: 'fr',
+  }
 
   return (
     <div className="bg-background overflow-hidden">
@@ -33,25 +48,21 @@ export default async function ProductPage({ params }: Props) {
             <p className="font-sans text-xl text-text-muted mb-10 leading-relaxed">
               {t('intro')}
             </p>
-            <div className="relative w-full aspect-video bg-slate-900 rounded-2xl shadow-2xl border border-slate-700 overflow-hidden group">
-              {/* 7.3 MB of video used to download on arrival. It now waits for a play,
-                  behind a poster. */}
-              <video
-                src="/prez.webm"
-                poster="/capdshbrdseeklon.png"
-                controls
-                muted
-                loop
-                playsInline
-                preload="none"
-                className="absolute inset-0 w-full h-full object-cover"
-                aria-label={t('aiActive')}
+            <section id={productDemo.anchor} aria-labelledby="demo-video-title" tabIndex={-1} className="w-full scroll-mt-24">
+              <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(video).replace(/</g, '\\u003c') }} />
+              <h2 id="demo-video-title" className="text-balance font-heading text-2xl font-bold text-text-main md:text-3xl">
+                {demo('title')}
+              </h2>
+              <p className="mx-auto mb-6 mt-3 max-w-2xl text-balance leading-relaxed text-text-muted">
+                {demo('description')}
+              </p>
+              <ProductDemoPlayer
+                title={demo('title')}
+                playLabel={demo('play')}
+                watchLabel={demo('watchOnYouTube')}
+                playerNotice={demo('notice')}
               />
-              <div className="absolute bottom-6 right-6 bg-white text-text-main px-4 py-2 rounded-lg font-bold shadow-lg flex items-center gap-2">
-                <Bot className="text-primary" size={20} />
-                <span>{t('aiActive')}</span>
-              </div>
-            </div>
+            </section>
           </div>
         </div>
       </section>
