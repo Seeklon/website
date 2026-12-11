@@ -8,9 +8,11 @@ import DemoLink from '@/components/DemoLink'
 export default function ClosingCta({
   namespace = 'Home.closing',
   href,
+  placement = namespace.toLowerCase().replace('.', '-'),
 }: {
   namespace?: string
   href?: string
+  placement?: string
 }) {
   const t = useTranslations(namespace)
   const conversion = useTranslations('Conversion')
@@ -36,10 +38,10 @@ export default function ClosingCta({
             </Link>
           ) : (
             <>
-              <SignupLink placement={namespace.toLowerCase().replace('.', '-')} className="inline-flex h-[52px] items-center justify-center rounded-[10px] bg-white px-8 text-base text-ink transition-colors duration-150 hover:bg-[#EAF2FF]">
+              <SignupLink placement={placement} className="inline-flex h-[52px] items-center justify-center rounded-[10px] bg-white px-8 text-base text-ink transition-colors duration-150 hover:bg-[#EAF2FF]">
                 {t('cta')}
               </SignupLink>
-              <DemoLink placement={namespace.toLowerCase().replace('.', '-')} className="inline-flex min-h-11 items-center text-base text-white underline underline-offset-4 hover:text-white/90">
+              <DemoLink placement={placement} className="inline-flex min-h-11 items-center text-base text-white underline underline-offset-4 hover:text-white/90">
                 {conversion('demo')}
               </DemoLink>
             </>
