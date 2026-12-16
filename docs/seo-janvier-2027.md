@@ -32,7 +32,7 @@ Le produit gère la préparation des offres, les dossiers déposés via le lien 
 | Sitemap | 18 dates de build présentées comme modifications | Dates éditoriales vérifiées pour les articles, omission sur les autres pages. Robots et sitemap vidéo conservés |
 | Liens | Sélecteur via le préfixe transitoire /fr, suggestions parfois sans lien avec le sujet, UTM de campagne vers l’application | Liens directs, thèmes éditoriaux explicites, navigation Produit, CTA vers les sections, aucun UTM interne |
 | Données structurées | Organization, FAQ tarifaire, VideoObject et Article existaient déjà | Logo de l’organisation, SoftwareApplication, fils d’Ariane et rattachement des articles au même éditeur. Aucun avis, tarif ou résultat enrichi garanti |
-| Inscription | Clic, tentative et succès déjà distincts, provenance réécrite par les UTM | Vues et clics après accord, passage commercial, première saisie et succès de création vérifié dans l’application. Voir [le contrat de mesure](conversion-funnel.md) |
+| Inscription | Clic, tentative et succès déjà distincts, provenance réécrite par les UTM | Vues et clics après accord, passage commercial, aucun UTM interne. L’application n’est pas modifiée. Voir [le contrat de mesure](conversion-funnel.md) |
 
 ## Reproduire les contrôles
 
@@ -85,9 +85,9 @@ La commande affiche les différences sans écrire sur le réseau. Après vérifi
 
 ## Résultat de la recette locale
 
-Les deux builds de production, les types et le lint ciblé de l’application passent. La vitrine dispose désormais d’une configuration ESLint reproductible. La commande initiale ouvrait l’assistant de configuration. Le contrôle final de la vitrine passe avec les deux avertissements d’images indiqués plus haut.
+Le build de production, les types et le lint de la vitrine passent. La vitrine dispose désormais d’une configuration ESLint reproductible. La commande initiale ouvrait l’assistant de configuration. Le contrôle final passe avec les deux avertissements d’images indiqués plus haut.
 
 - 88 URL, 70 articles issus des sources Markdown, 29 paires, 1 995 destinations et ancres comptées par page, 162 variantes de langue. Aucun lien interne cassé ni page orpheline détectés dans ce périmètre.
 - Chromium à 390 et 1440 px, avec et sans JavaScript. Le test interactif couvre le menu, la traduction, la copie, les CTA et le consentement, y compris le retrait suivi d’une navigation et d’une nouvelle acceptation.
-- 150 tests applicatifs ciblés sur cinq fichiers, contre 147 initialement. Les deux tests IndexNow utilisent un transport simulé. Le mode aperçu a identifié exactement quatre chemins entre deux builds ne différant dans leur texte que sur ces pages.
+- Les deux tests IndexNow utilisent un transport simulé. Le mode aperçu a identifié exactement quatre chemins entre deux builds ne différant dans leur texte que sur ces pages.
 - Aucune mise en production, soumission d’URL ni création de compte réel. La vérification des schémas porte sur le JSON et les contrats de contenu locaux. Le rendu Google et les événements reçus par GA4 nécessitent une recette séparée.

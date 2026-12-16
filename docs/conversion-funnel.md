@@ -32,6 +32,8 @@ destination Contact. Les formulaires et les cartes de visite conservent leur par
 
 ## Mesure du parcours au 16 décembre 2026
 
+Périmètre fixé par Thomas le 16 décembre 2026 : le chantier SEO porte uniquement sur la vitrine. Les signaux `register_*` ci-dessous sont ceux qui existent déjà dans l’application, sans modification.
+
 Les deux hôtes utilisent encore des propriétés GA4 distinctes. Les liens de `lib/app-links.ts` ne contiennent plus d’UTM. Un lien interne ne doit pas créer une nouvelle campagne. Les visiteurs peuvent accepter ou refuser séparément sur les deux hôtes.
 
 | Signal | Déclencheur | Lecture |
@@ -40,23 +42,25 @@ Les deux hôtes utilisent encore des propriétés GA4 distinctes. Les liens de `
 | `blog_to_commercial` | Passage depuis le blog à l’accueil, au produit, aux tarifs ou au contact | `source_type` distingue index et article, `destination_page` indique l’arrivée |
 | `signup_click`, `login_click`, `demo_click` | Clic sur le lien correspondant | `placement` et `site_locale`. Une demande de démo mène au contact |
 | `generate_lead` | Retour positif du formulaire de contact | Contact reçu, sans présumer une démo tenue |
-| `register_page_view` | Formulaire visible et accord donné dans l’application | Arrivée mesurable |
-| `register_started` | Première saisie non vide du nom d’entreprise | Aucun contenu du champ transmis. Une seule fois par montage |
+| `register_page_view` | Ouverture du formulaire, si l’accord est déjà donné dans l’application | Sous-estime les arrivées, car un accord donné ensuite ne rattrape pas cette vue |
 | `register_step_completed`, `register_submitted` | Étape validée ou tentative d’envoi | Compter les erreurs séparément |
 | `register_success` | Retour positif de `createCompanyWithOwner` | L’API a créé entreprise et propriétaire dans une transaction. Ne prouve ni validation d’adresse ni activation ni qualification commerciale |
 
 La vitrine charge le tag uniquement après accord. `NEXT_PUBLIC_GA_MEASUREMENT_ID` peut définir un flux de test. Sans ID explicite, seule la production Vercel utilise la configuration vitrine par défaut. Les vues sont manuelles, avec `send_page_view: false`. Un retrait bloque les appels, nettoie les cookies concernés et interrompt l’attribution des navigations non mesurées. Aucun rattrapage des clics ou des saisies antérieurs à l’accord.
 
-Dans l’application, `GA_MEASUREMENT_ID` est lu côté serveur en mode production. Sur `/register`, `entry_site` vaut `website` pour une origine référente www.seeklon.com et `other_or_unknown` autrement. Une politique de référent restrictive peut masquer la provenance. Les événements d’inscription n’envoient ni valeurs saisies ni jeton ni paramètres d’URL. Les événements en attente sont purgés au retrait. Le suivi existant de l’option newsletter reste un booléen.
+Dans l’application, `GA_MEASUREMENT_ID` est lu côté serveur en mode production.
+
+### Complément possible côté application, non réalisé
+
+- Aucun événement ne marque la première saisie. Le premier signal d’avancement est `register_step_completed` avec `step: 1`. Un événement `register_started` à la première saisie non vide du nom d’entreprise, sans transmettre ce contenu, donnerait le vrai début d’inscription.
+- Les événements d’inscription n’ont pas de paramètre dédié à la langue ni à la provenance depuis la vitrine. Deux paramètres, `site_locale` et `entry_site`, combleraient ce manque.
 
 ### Recette GA4 avant toute attribution de bout en bout
 
 1. Sur une préproduction, utiliser le même flux Web de test sur les deux hôtes. Vérifier le domaine du cookie `_ga`, la continuité client/session et l’absence d’auto-référence. Les sous-domaines d’un même domaine peuvent partager le cookie sans décorer les liens. Conserver les deux choix de consentement et tester les quatre combinaisons.
 2. Dans DebugView et les requêtes de collecte, vérifier une seule vue par navigation et désactiver la détection automatique des vues par historique si elle double les vues manuelles. Contrôler aussi les événements automatiques de formulaire, la collecte d’URL et la suppression de données sensibles dans le flux. Tester un refus, un retrait, un retour et un échec d’inscription.
-3. Enregistrer les dimensions d’événement `site_locale`, `placement`, `source_type`, `destination_page` et `entry_site`. Marquer seulement `register_success` comme événement clé d’inscription. Utiliser source/support de session et page de destination, avec filtre Organic Search et pays France. Une acceptation tardive peut faire perdre la première page.
+3. Enregistrer les dimensions d’événement `site_locale`, `placement`, `source_type` et `destination_page`. Marquer seulement `register_success` comme événement clé d’inscription. Utiliser source/support de session et page de destination, avec filtre Organic Search et pays France. Une acceptation tardive peut faire perdre la première page.
 4. Si l’équipe conserve deux propriétés, publier deux entonnoirs distincts. Aucune jointure visiteur fiable ne peut être déduite des totaux. Pour un parcours unique, valider le flux commun et la politique de consentement avant tout changement en production. Une qualification suppose ensuite un critère métier convenu et vérifié dans l’application.
-
-Implémentation liée dans Seeklon/Seeklon, branche `feat/seo-janvier-2027`, commit `61fa1fc7`. Les tests locaux utilisent des doublures sans création de compte réel.
 
 ## Sources
 
