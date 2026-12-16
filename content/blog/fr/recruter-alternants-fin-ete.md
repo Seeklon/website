@@ -10,9 +10,9 @@ draft: false
 
 # Recruter des alternants en fin d’été : calendrier, canaux et pièges à éviter
 
-Recruter un alternant en fin d’été peut donner l’impression d’arriver trop tard. Beaucoup d’écoles ont déjà lancé leurs mises en relation, certains candidats ont signé, et les équipes internes pensent déjà à la rentrée.
+[Recruter un alternant](/blog/calendrier-recrutement-alternance) en fin d’été peut donner l’impression d’arriver trop tard. Beaucoup d’écoles ont déjà lancé leurs mises en relation, certains candidats ont signé, et les équipes internes pensent déjà à la rentrée.
 
-Pourtant, tout n’est pas perdu. Des alternants cherchent encore une entreprise jusqu’en septembre, parfois même après. La différence se joue sur la clarté de l’offre, la rapidité du processus et la capacité à rassurer.
+Pourtant, tout n’est pas perdu. Des alternants cherchent encore une entreprise jusqu’en septembre, parfois même après. La différence se joue sur la [clarté de l’offre](/blog/rediger-offre-emploi-2027), la rapidité du processus et la capacité à rassurer.
 
 ---
 
@@ -45,7 +45,7 @@ Mentionnez clairement le rythme accepté si vous le connaissez. Cela évite beau
 
 ## Activez plusieurs canaux rapidement
 
-En fin d’été, ne vous limitez pas à un seul jobboard. Publiez sur les plateformes classiques, contactez les écoles, mobilisez LinkedIn et demandez à vos collaborateurs de relayer.
+En fin d’été, ne vous limitez pas à un seul jobboard. Publiez sur les [plateformes classiques](/blog/comparatif-sites-emploi-2027), contactez les écoles, mobilisez LinkedIn et demandez à vos collaborateurs de relayer.
 
 Les écoles restent un canal précieux, mais elles sont très sollicitées. Un message clair, court et complet augmente vos chances d’être transmis aux bons étudiants.
 
@@ -97,5 +97,3 @@ Un alternant bien accueilli gagne plus vite en autonomie. Un alternant livré à
 Recruter un alternant en fin d’été est possible si vous êtes clair, rapide et réaliste. L’enjeu n’est pas de trouver le profil parfait, mais le bon potentiel pour votre contexte.
 
 Si vous structurez le besoin et réduisez les délais, vous pouvez encore réussir votre recrutement avant la rentrée.
-
-Vous voulez suivre vos candidatures alternance sans perdre les échanges avec écoles et candidats ? [Découvrez Seeklon](/contact) et centralisez votre processus dans un ATS simple.

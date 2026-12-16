@@ -97,7 +97,7 @@ website/
 │   │   ├── product/
 │   │   └── rgpd/
 │   ├── globals.css
-│   ├── layout.tsx            # Root layout (html, body, fonts)
+│   ├── Document.tsx          # HTML partagé par les layouts [locale] et carte
 │   ├── robots.ts             # Génération de robots.txt
 │   └── sitemap.ts            # Génération du sitemap XML
 ├── components/               # Composants réutilisables
@@ -153,7 +153,7 @@ website/
 ### Middleware
 
 `middleware.ts` utilise `createMiddleware(routing)` de `next-intl` pour :
-- Détecter la locale (préfixe URL, en-têtes, préférence navigateur),
+- Résoudre la langue par URL. Les en-têtes et le cookie ne redirigent jamais une URL explicite. Le sélecteur conserve NEXT_LOCALE pendant un an et les liens suivent la langue affichée,
 - Exclure les chemins statiques (`api`, `_next`, `_vercel`, fichiers avec extension).
 
 ---
@@ -163,7 +163,7 @@ website/
 ### Organisation du contenu
 
 - Un dossier par locale : `content/blog/fr/` et `content/blog/en/`.
-- Un fichier `.md` par version linguistique. Utilisez le même **slug** pour les traductions d’un nouvel article et conservez les slugs des articles existants.
+- Un fichier `.md` par version linguistique. Conservez les slugs des articles existants. Si les slugs diffèrent, ajouter le couple FR → EN dans `lib/article-pairs.json`. Vérifier le millésime et les adaptations locales. Les slugs identiques sont associés automatiquement.
 - Le slug est le nom du fichier sans `.md` et sert d’URL : `/blog/entretien-embauche-ia` ou `/en/blog/entretien-embauche-ia`.
 
 ### Frontmatter (YAML)
@@ -195,7 +195,7 @@ Pour publier une nouvelle édition annuelle, ajoutez un fichier sous un nouveau 
 - `getAllPosts(locale)` : liste des articles publiés pour une locale, triés par date (décroissant).
 - `getPostBySlug(slug, locale)` : un article par slug et locale, ou `null` si absent / non publié.
 
-Les pages sous `app/[locale]/blog/` appellent ces fonctions avec la `locale` courante.
+Les pages sous `app/[locale]/(figma)/blog/` appellent ces fonctions avec la `locale` courante.
 
 ### Ajouter un article
 
@@ -236,7 +236,7 @@ Voir [la documentation de la carte](docs/carte-thomas.md) pour les assets, les v
 Les appels à l'action principaux conduisent à `https://app.seeklon.com/register`.
 « Connexion » ouvre `https://app.seeklon.com/login`. Les demandes de démo passent par
 Contact. La vidéo est sur la page Produit et accessible depuis le parcours de l'accueil.
-Les destinations et paramètres de provenance sont centralisés dans
+Les destinations sans UTM internes sont centralisées dans
 `lib/app-links.ts`. Voir [le parcours de conversion](docs/conversion-funnel.md).
 
 ---
@@ -276,6 +276,8 @@ Les textes affichés viennent des namespaces dans `messages/fr.json` et `message
 
 ## SEO : sitemap et robots
 
+Voir [la recette SEO et les choix éditoriaux](docs/seo-janvier-2027.md) pour les commandes, les contrôles de langue et IndexNow.
+
 ### Sitemap (`app/sitemap.ts`)
 
 - **URL** : `https://www.seeklon.com/sitemap.xml`
@@ -283,7 +285,7 @@ Les textes affichés viennent des namespaces dans `messages/fr.json` et `message
   - Chaque **locale** (fr sans préfixe, en avec préfixe `/en`).
   - Toutes les **pages statiques** (accueil, about, blog, contact, pricing, product, legal, privacy, rgpd).
   - Chaque **article de blog** par locale (`/blog/[slug]` ou `/en/blog/[slug]`).
-- Pour un article, le sitemap utilise `updatedDate` lorsqu’une révision de fond a été effectuée. La date de publication d’origine reste celle affichée comme date de parution et celle du champ `datePublished`.
+- Les pages sans date de modification fiable omettent `lastmod`. Pour un article, le sitemap utilise `updatedDate` lorsqu’une révision de fond a été effectuée. La date de publication d’origine reste celle affichée comme date de parution et celle du champ `datePublished`.
 - `changeFrequency` : weekly pour les pages, monthly pour les articles.
 - `priority` : 1 pour l’accueil, 0.8 pour les autres pages, 0.7 pour les articles.
 
@@ -332,6 +334,6 @@ Aucune variable obligatoire documentée pour le build. Si des services (newslett
 
 - **i18n** : toujours utiliser `@/i18n/navigation` pour les liens et la navigation ; utiliser les namespaces de `messages/*.json` pour les textes.
 - **Blog** : un fichier `.md` par article et par locale dans `content/blog/{locale}/`, avec frontmatter valide ; en prod, `draft` et `publishDate` contrôlent la visibilité.
-- **SEO** : sitemap et robots sont générés dynamiquement et incluent toutes les locales et tous les articles publiés.
+- **SEO** : sitemap et robots sont générés au build et incluent toutes les locales et tous les articles publiés.
 
 Pour toute question sur l’architecture ou l’ajout de fonctionnalités, se référer à cette documentation et au code dans `app/`, `components/`, `i18n/` et `lib/`.

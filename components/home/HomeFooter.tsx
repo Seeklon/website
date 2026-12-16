@@ -8,7 +8,7 @@ import LoginLink from '@/components/LoginLink'
 import FranceSaaSBadge from '@/components/FranceSaaSBadge'
 
 const COLUMNS = [
-  { title: 'product', links: [['journey', '/#parcours'], ['pricing', '/pricing'], ['demo', '/contact']] },
+  { title: 'product', links: [['product', '/product'], ['journey', '/#parcours'], ['pricing', '/pricing'], ['demo', '/contact']] },
   { title: 'company', links: [['about', '/about'], ['blog', '/blog'], ['contact', '/contact']] },
   { title: 'legal', links: [['legalNotice', '/legal'], ['privacy', '/privacy'], ['cookies', '/rgpd']] },
 ] as const

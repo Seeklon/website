@@ -12,7 +12,7 @@ draft: false
 
 Après plusieurs entretiens, il devient difficile de comparer objectivement les candidats. Le dernier rencontré semble plus présent dans votre mémoire. Le plus à l’aise à l’oral paraît plus compétent. Le manager se souvient d’une impression, mais pas toujours des faits.
 
-La scorecard d’entretien sert à éviter ce piège. Elle transforme l’entretien en évaluation structurée, sans le rendre froid ou mécanique.
+La scorecard d’entretien sert à éviter ce piège. Elle transforme l’entretien en [évaluation structurée](/blog/entretien-structure-vs-non-structure), sans le rendre froid ou mécanique.
 
 ---
 
@@ -93,5 +93,3 @@ Le débrief devient plus factuel et moins dépendant du ressenti.
 Une scorecard d’entretien n’a pas besoin d’être complexe. Elle doit simplement aider l’équipe à évaluer les bons critères, de la même façon, pour tous les candidats.
 
 C’est l’un des moyens les plus simples de réduire les biais et d’améliorer la qualité de décision.
-
-Vous voulez structurer vos entretiens et centraliser les évaluations candidat ? [Découvrez Seeklon](/contact) et suivez vos scorecards directement dans votre processus de recrutement.

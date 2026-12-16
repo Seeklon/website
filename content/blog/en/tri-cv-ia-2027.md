@@ -1,15 +1,33 @@
 ---
-title: "AI CV screening in 2027: a recruiter’s guide to shortlisting"
+title: "AI CV screening in 2027 for high-volume applications"
 date: "2026-12-09"
 edition: "2027"
 previousEditionSlug: "ia-revolution-recrutement"
+updatedDate: "2026-12-16"
 category: "HR Technology"
-excerpt: "Use AI to review CVs against job criteria, keep recruiters in control of the shortlist and run a pilot that checks for missed candidates and unreliable results."
+excerpt: "Split 60 applications between two reviewers, check AI summaries against CVs and build a shortlist. Includes a screening worksheet to copy."
 coverImage: "/logo.png"
 draft: false
 ---
 
-AI CV screening can help a recruitment team find relevant experience and spot questions to ask. Give the recruiter access to the full application, the original CV and the reason for each suggestion. Pilot the workflow on one role and look carefully at the candidates it puts near the bottom of the list.
+To screen a large batch of CVs, agree on the job criteria, split the applications and set time aside to revisit uncertain cases. AI can point reviewers towards relevant experience. The recruiter checks the evidence in the CV and decides whom to interview.
+
+## How to split 60 applications between two reviewers
+
+In this fictional example, two reviewers independently read the same four applications for an operations role. One accepts “managed a shared inbox” as evidence of prioritisation. The other wants to know how the applicant handled competing deadlines. They agree to ask for a specific example and revisit their first four assessments.
+
+That leaves **56 applications, or 28 each**. Each reviewer takes two batches of 14. After each batch, reconcile the number received with those reviewed, those that need reopening and those still waiting. Check for duplicates first. A colleague can then pick up where you left off.
+
+```text
+Batch and reviewer:
+Applications received = reviewed + to reopen + waiting:
+Criterion and evidence from the CV:
+Question for the candidate:
+Recruiter decision, reason and next action:
+Next update due:
+```
+
+Keep unreadable files in the queue for review. Ask the applicant for another copy if necessary. To see the route from the list of applicants to an individual CV, [explore CV screening in Seeklon](/product#tri-cv).
 
 ## What AI can find in an application
 
@@ -42,6 +60,6 @@ Track the time spent reviewing and correcting the results, the relevant candidat
 
 For EU hiring, Article 22 of the GDPR addresses decisions based solely on automated processing that produce legal or similarly significant effects, with limited exceptions and safeguards. Review the purpose, lawful basis, candidate information, retention and any impact assessment before submitting real applications. Check what the supplier does with those applications, who can access them and how you can remove or correct records. [GDPR, Article 22](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng) · [CNIL recruitment guide, in French](https://www.cnil.fr/fr/le-guide-du-recrutement)
 
-Annex III of the EU AI Act includes systems intended to analyse and filter job applications or evaluate candidates. Check your intended use against Article 6 and ask the provider for its classification and instructions for human oversight. The Commission’s timeline, updated after the Digital Omnibus, gives 2 December 2027 as the application date for the Annex III high-risk rules. For hiring outside the EU, check the rules in the jurisdiction that governs the recruitment. [EU AI Act, Annex III](https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3) · [Article 6](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6) · [Official timeline](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+Annex III of the EU AI Act includes systems intended to analyse and filter job applications or evaluate candidates. Check your intended use against Article 6 and ask the provider for its classification and instructions for human oversight. Consult the European Commission’s timeline for the rules in effect when your pilot starts. For hiring outside the EU, check the rules in the jurisdiction that governs the recruitment. [EU AI Act, Annex III](https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3) · [Article 6](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6) · [Official timeline](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
 
 A sound pilot gives the team a decision it can defend, based on the CV and the requirements of the job. See how to [choose an ATS for a small business](/blog/ats-for-smes) if the first step is to centralise applications and give reviewers a common place to work.

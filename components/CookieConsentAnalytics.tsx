@@ -8,6 +8,10 @@ import { useEffect, useRef, useState } from 'react'
 import { usePathname } from 'next/navigation'
 import {
   CONSENT_ACCEPTED,
+  CONSENT_STORAGE_KEY,
+  analyticsPath,
+  referralOrigin,
+  reportPageView,
   CONSENT_DECLINED,
   GA_MEASUREMENT_ID,
   deleteWebsiteAnalyticsCookies,
@@ -23,33 +27,62 @@ export default function CookieConsentAnalytics() {
   const [consent, setConsent] = useState<StoredConsent | null>(null)
   const [isManagerOpen, setIsManagerOpen] = useState(false)
   const [isLoaded, setIsLoaded] = useState(false)
-  const [isGaReady, setIsGaReady] = useState(false)
   const managerButtonRef = useRef<HTMLButtonElement>(null)
   const managerPanelRef = useRef<HTMLDivElement>(null)
   // Last page reported, so withdrawing then accepting again on the same page does not
   // count that page twice.
   const lastPageViewRef = useRef<string | null>(null)
+  const currentPath = useRef(pathname)
+  const useDocumentReferrer = useRef(true)
 
   useEffect(() => {
+    const refresh = (event: StorageEvent) => {
+      if (!event.key || event.key === CONSENT_STORAGE_KEY) setConsent(readConsent())
+    }
     setConsent(readConsent())
     setIsLoaded(true)
+    window.addEventListener('storage', refresh)
+    return () => window.removeEventListener('storage', refresh)
   }, [])
 
   useEffect(() => {
-    window[`ga-disable-${GA_MEASUREMENT_ID}`] = consent?.status !== CONSENT_ACCEPTED
-  }, [consent?.status])
+    if (!GA_MEASUREMENT_ID || !isLoaded) return
+    const accepted = consent?.status === CONSENT_ACCEPTED
+    window[`ga-disable-${GA_MEASUREMENT_ID}`] = !accepted
+    if (!accepted) {
+      window.gtag?.('consent', 'update', { analytics_storage: 'denied' })
+      if (consent?.status === CONSENT_DECLINED) deleteWebsiteAnalyticsCookies()
+      return
+    }
+    if (window.gtag) {
+      window.gtag('consent', 'update', { analytics_storage: 'granted' })
+      return
+    }
+
+    // Queue config before page_view, even if the external script loads late.
+    const queue = window.dataLayer ??= []
+    window.gtag = function () { queue.push(arguments) }
+    window.gtag('js', new Date())
+    window.gtag('set', { page_location: window.location.origin + analyticsPath(), page_referrer: useDocumentReferrer.current ? referralOrigin() : '' })
+    window.gtag('config', GA_MEASUREMENT_ID, {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+      send_page_view: false,
+    })
+  }, [consent?.status, isLoaded])
 
   useEffect(() => {
-    if (!isGaReady || consent?.status !== CONSENT_ACCEPTED || !window.gtag) return
-    const pagePath = `${pathname}${window.location.search}`
-    if (lastPageViewRef.current === pagePath) return
-    lastPageViewRef.current = pagePath
-    window.gtag('event', 'page_view', {
-      page_path: pagePath,
-      page_location: window.location.href,
-      page_title: document.title,
-    })
-  }, [consent?.status, isGaReady, pathname])
+    if (pathname !== currentPath.current) {
+      currentPath.current = pathname
+      // An unmeasured navigation breaks attribution, including after a withdrawal.
+      useDocumentReferrer.current = false
+      if (consent?.status !== CONSENT_ACCEPTED) lastPageViewRef.current = null
+    }
+    if (!isLoaded || consent?.status !== CONSENT_ACCEPTED || !window.gtag) return
+    const path = analyticsPath()
+    reportPageView(path, lastPageViewRef.current, useDocumentReferrer.current)
+    lastPageViewRef.current = path
+  }, [consent?.status, isLoaded, pathname])
 
   useEffect(() => {
     if (!isManagerOpen) return
@@ -71,15 +104,6 @@ export default function CookieConsentAnalytics() {
     if (isManagerOpen) {
       window.requestAnimationFrame(() => managerButtonRef.current?.focus())
     }
-
-    if (status === CONSENT_DECLINED) {
-      window[`ga-disable-${GA_MEASUREMENT_ID}`] = true
-      window.gtag?.('consent', 'update', { analytics_storage: 'denied' })
-      deleteWebsiteAnalyticsCookies()
-    } else {
-      window[`ga-disable-${GA_MEASUREMENT_ID}`] = false
-      window.gtag?.('consent', 'update', { analytics_storage: 'granted' })
-    }
   }
 
   // No ID (development without .env.local): nothing to consent to, so no banner either.
@@ -92,28 +116,10 @@ export default function CookieConsentAnalytics() {
   return (
     <>
       {hasAccepted && (
-        <>
-          <Script
-            src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
-            strategy="afterInteractive"
-          />
-          <Script
-            id="google-analytics"
-            strategy="afterInteractive"
-            onReady={() => setIsGaReady(true)}
-          >
-            {`
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', '${GA_MEASUREMENT_ID}', {
-                allow_google_signals: false,
-                allow_ad_personalization_signals: false,
-                send_page_view: false
-              });
-            `}
-          </Script>
-        </>
+        <Script
+          src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
+          strategy="afterInteractive"
+        />
       )}
 
       {(shouldShowBanner || isManagerOpen) && (

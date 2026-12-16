@@ -189,5 +189,3 @@ There's no universally right or wrong answer on what working model to offer. It 
 What matters is being clear, consistent, and delivering what you promise. A candidate who discovers after joining that the "2 days remote" they were promised doesn't exist in practice will become a disengaged employee — and a negative ambassador for your employer brand.
 
 > Flexibility is a competitive advantage. But only if it's genuine and clearly communicated.
-
-Looking to manage applications from across the country for hybrid or remote roles? [Discover Seeklon](/contact) and see how our ATS centralises your recruitment regardless of the working model you're offering.

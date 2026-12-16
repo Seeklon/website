@@ -154,5 +154,3 @@ Si vous ne pouvez pas répondre à ces questions avec des données précises, c'
 Le délai de recrutement est l'un des indicateurs les plus parlants de l'efficacité de votre processus. Il vous dit si vous êtes compétitif sur votre marché, si votre organisation interne est fluide, et si vos outils sont à la hauteur.
 
 En 2026, les PME qui recrutent vite et bien ne le font pas grâce à un budget RH plus important. Elles le font grâce à un processus structuré, des outils adaptés, et une vraie attention portée à l'expérience candidat.
-
-Vous voulez réduire votre délai de recrutement et mesurer précisément votre performance ? [Découvrez Seeklon](/contact) — tableau de bord, pipeline de suivi et multidiffusion automatique pour recruter plus vite, sur tous les canaux.

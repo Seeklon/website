@@ -10,7 +10,7 @@ draft: false
 
 The job interview is the decisive moment in the recruitment process. It's where the fit between the candidate and the role is really assessed—beyond the skills listed on the CV.
 
-Yet too many interviews are conducted without structured preparation, with generic questions that don't allow for a real evaluation of the candidate.
+Yet too many interviews are conducted without [structured preparation](/blog/structured-vs-unstructured-interviews), with generic questions that don't allow for a real evaluation of the candidate.
 
 ## The problem with unprepared interviews
 
@@ -94,8 +94,4 @@ AI prepares, humans decide. The guide helps you ask the right questions, but you
 
 AI doesn't replace the recruiter's intuition. It gives them the tools to run more relevant, fair, and effective interviews.
 
-At Seeklon, the interview guide is generated automatically for every candidate you want to meet. One click, and you're ready.
-
----
-
-*Want better-prepared interviews? [Discover Seeklon](/contact) and its AI-generated interview guides.*
+In Seeklon, generate a guide from the job and CV, then review the proposed questions before the interview.

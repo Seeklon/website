@@ -1,361 +1,257 @@
-﻿---
-title: "Recrutement : 12 templates d'emails prêts à l'emploi pour chaque situation"
+---
+title: "12 modèles d’emails de recrutement à copier"
 date: "2026-05-11"
-publishdate: "2026-05-11"
+publishDate: "2026-05-11"
+updatedDate: "2026-12-16"
 category: "Conseils Recrutement"
-excerpt: "Accusé de réception, refus après entretien, proposition d'embauche... 12 templates d'emails de recrutement personnalisables pour soigner chaque étape de votre processus."
+excerpt: "Copiez un email de recrutement avec son objet pour chaque étape, de l’accusé de réception à l’invitation, au refus après entretien ou à l’embauche."
 coverImage: "/logo.png"
 draft: false
 ---
 
-# Recrutement : 12 templates d'emails prêts à l'emploi pour chaque situation
+Choisissez la situation dans le sommaire et copiez le message avec son objet. Remplacez les champs entre crochets, vérifiez le destinataire et indiquez qui répondra à la prochaine étape.
 
-Dans un processus de recrutement, chaque email compte. Pas parce que les candidats jugent votre entreprise sur la qualité littéraire de vos messages — mais parce que la rapidité, la clarté et la considération que vous leur manifestez disent tout sur la façon dont vous traitez vos collaborateurs.
+## Accusé de réception de candidature
 
-Selon une étude CareerArc 2025, **60 % des candidats partagent leur expérience de recrutement** avec leur entourage, qu'elle soit positive ou négative. Un email de refus bien rédigé peut transformer un candidat non retenu en ambassadeur. Un silence peut transformer un candidat prometteur en détracteur.
+Dès réception, donnez un délai que vous pouvez tenir.
 
-Ces 12 templates couvrent toutes les situations courantes. Personnalisez-les, adaptez le ton à votre culture d'entreprise, et intégrez-les dans votre processus pour plus de cohérence et de professionnalisme.
+```text
+Objet : Candidature reçue pour le poste de [poste] chez [entreprise]
 
----
+Bonjour [prénom],
 
-## Les fondamentaux d'un bon email de recrutement
+Merci de nous avoir envoyé votre candidature pour le poste de [poste]. Nous avons bien reçu votre dossier.
 
-Avant les templates, voici les 4 règles que tous vos emails de recrutement doivent respecter :
-
-- **La rapidité** : répondre dans les 48 à 72h après chaque étape, sauf contrainte exceptionnelle
-- **La personnalisation** : inclure au minimum le prénom du candidat et le titre du poste
-- **La clarté** : dire clairement ce qui se passe et quelle est la prochaine étape
-- **Le respect** : même un refus peut être chaleureux et utile
-
----
-
-## Template 1 — Accusé de réception de candidature
-
-**Quand l'utiliser** : Automatiquement, dès qu'une candidature est reçue.
-
----
-
-**Objet** : Votre candidature au poste de [Titre du poste] – [Nom de l'entreprise]
-
-Bonjour [Prénom],
-
-Nous avons bien reçu votre candidature pour le poste de **[Titre du poste]** et nous vous en remercions.
-
-Notre équipe va l'étudier attentivement dans les prochains jours. Nous reviendrons vers vous sous **[X jours ouvrables]**, qu'une suite soit donnée à votre dossier ou non.
-
-En attendant, n'hésitez pas à consulter notre site [lien] pour en savoir plus sur notre équipe et notre culture.
+Je reviendrai vers vous au plus tard le [date] pour vous dire si nous pouvons vous proposer un entretien. Vous pouvez me répondre ici si vous souhaitez compléter votre dossier.
 
 Bien cordialement,
-[Prénom Nom]
-[Titre] – [Nom de l'entreprise]
+[prénom et nom]
+[fonction] – [entreprise]
+```
 
----
+## Refus après lecture du CV
 
-## Template 2 — Refus après présélection CV (sans entretien)
+Quand vous avez pris la décision après lecture du dossier.
 
-**Quand l'utiliser** : Après le tri des candidatures, pour les profils non retenus pour un entretien.
+```text
+Objet : Suite de votre candidature pour le poste de [poste]
 
----
+Bonjour [prénom],
 
-**Objet** : Suite de votre candidature – [Titre du poste]
+Merci pour le temps que vous avez consacré à votre candidature chez [entreprise]. Après examen de votre dossier pour le poste de [poste], nous avons décidé de ne pas vous proposer d’entretien.
 
-Bonjour [Prénom],
-
-Merci pour l'intérêt que vous portez à [Nom de l'entreprise] et pour le temps que vous avez consacré à votre candidature pour le poste de **[Titre du poste]**.
-
-Après examen de votre dossier, nous ne sommes malheureusement pas en mesure de donner suite à votre candidature pour ce poste. Le niveau de candidatures reçues était élevé, et notre choix a porté sur des profils présentant une adéquation plus directe avec les besoins actuels du poste.
-
-Nous conservons votre candidature dans notre base de données et ne manquerons pas de revenir vers vous si une opportunité correspondant à votre profil se présente.
-
-Merci encore et bonne continuation dans vos recherches.
-
-Cordialement,
-[Prénom Nom]
-[Titre] – [Nom de l'entreprise]
-
----
-
-## Template 3 — Invitation à un premier entretien (téléphone ou visio)
-
-**Quand l'utiliser** : Pour proposer un premier contact de 20 à 30 minutes.
-
----
-
-**Objet** : Votre candidature – [Titre du poste] | Invitation à un échange
-
-Bonjour [Prénom],
-
-Votre candidature pour le poste de **[Titre du poste]** a retenu notre attention. Votre parcours en [domaine clé du candidat] nous semble particulièrement pertinent pour ce que nous recherchons.
-
-Nous aimerions vous proposer un premier échange téléphonique / en visioconférence d'environ 30 minutes pour vous présenter le poste plus en détail et mieux vous connaître.
-
-Seriez-vous disponible à l'un des créneaux suivants ?
-- [Date 1] à [heure]
-- [Date 2] à [heure]
-- [Date 3] à [heure]
-
-Si aucun de ces créneaux ne vous convient, n'hésitez pas à nous proposer une alternative.
-
-Dans l'attente de vous lire,
-
-[Prénom Nom]
-[Titre] – [Nom de l'entreprise]
-
----
-
-## Template 4 — Invitation à un entretien en présentiel
-
-**Quand l'utiliser** : Pour convier un candidat à un entretien physique après un premier filtre.
-
----
-
-**Objet** : Invitation – Entretien pour le poste de [Titre du poste]
-
-Bonjour [Prénom],
-
-Suite à notre échange du [date], nous souhaitons vous inviter à un entretien dans nos locaux.
-
-**Détails de l'entretien :**
-- 📅 Date : [Jour, date]
-- ⏰ Heure : [heure]
-- 📍 Adresse : [adresse complète]
-- 👤 Vous rencontrerez : [Prénom Nom, titre]
-
-L'entretien durera environ [durée]. Il sera l'occasion d'approfondir votre parcours et de vous présenter l'équipe et l'environnement de travail.
-
-Si vous devez nous joindre le jour J : [numéro de téléphone].
-
-En attendant, n'hésitez pas à nous faire part de toute question.
+Je vous souhaite une bonne continuation dans vos recherches.
 
 Bien cordialement,
-[Prénom Nom]
-[Titre] – [Nom de l'entreprise]
+[prénom et nom]
+[fonction] – [entreprise]
+```
 
----
+## Invitation à un premier entretien
 
-## Template 5 — Refus après entretien (sans feedback détaillé)
+Précisez le format, la durée et le fuseau horaire.
 
-**Quand l'utiliser** : Pour les candidats reçus en entretien mais non retenus, quand vous ne souhaitez pas détailler les raisons.
+```text
+Objet : Premier entretien pour le poste de [poste] chez [entreprise]
 
----
+Bonjour [prénom],
 
-**Objet** : Suite de notre entretien – [Titre du poste]
+Votre expérience en [mission] a retenu notre attention. Je vous propose un échange de 30 minutes [par téléphone ou en visio] pour parler de cette mission et répondre à vos questions sur le poste.
 
-Bonjour [Prénom],
+L’un de ces créneaux vous conviendrait-il, à l’heure de [ville] ?
+- [date et heure]
+- [date et heure]
+- [date et heure]
 
-Nous vous remercions d'avoir pris le temps de nous rencontrer pour le poste de **[Titre du poste]** et pour la qualité des échanges que nous avons eus.
-
-Après réflexion, nous avons décidé de retenir un autre profil pour ce poste. Cette décision ne remet pas en question la qualité de votre candidature — elle reflète simplement une adéquation plus étroite avec nos besoins spécifiques au moment du recrutement.
-
-Nous avons apprécié notre échange et conservons votre profil pour de futures opportunités.
-
-Merci encore et tous nos vœux de succès pour la suite.
-
-Cordialement,
-[Prénom Nom]
-[Titre] – [Nom de l'entreprise]
-
----
-
-## Template 6 — Refus après entretien (avec feedback constructif)
-
-**Quand l'utiliser** : Pour les candidats sérieux que vous souhaitez respecter avec un retour utile.
-
----
-
-**Objet** : Suite de notre entretien – [Titre du poste]
-
-Bonjour [Prénom],
-
-Merci pour le temps que vous nous avez accordé lors de notre entretien du [date]. Nos échanges ont été riches et nous avons apprécié votre sincérité et votre enthousiasme.
-
-Après délibération, nous avons choisi de retenir un autre candidat pour ce poste. Voici un retour sincère sur les raisons de ce choix, dans l'espoir qu'il vous soit utile :
-
-**Points forts identifiés :** [ex. solide expérience en gestion de projet, grande aisance relationnelle]
-
-**Ce qui a orienté notre choix vers un autre profil :** [ex. nous avions besoin d'une expertise plus poussée sur [X], ou d'une expérience plus directe sur [secteur/outil]]
-
-Ces éléments sont spécifiques à nos besoins actuels et ne constituent pas une évaluation globale de votre valeur professionnelle.
-
-Nous conservons votre profil avec plaisir et espérons pouvoir collaborer à l'avenir.
+Vous pouvez aussi me proposer un autre horaire. Je vous enverrai la confirmation avec les détails pratiques.
 
 Bien cordialement,
-[Prénom Nom]
-[Titre] – [Nom de l'entreprise]
+[prénom et nom]
+[fonction] – [entreprise]
+```
 
----
+## Invitation à un entretien sur place
 
-## Template 7 — Relance candidat sans réponse
+Après le premier échange, pour préparer la venue sur site.
 
-**Quand l'utiliser** : Quand un candidat ne répond pas à votre invitation ou votre offre sous 3 à 5 jours.
+```text
+Objet : Entretien sur place pour le poste de [poste] le [date]
 
----
+Bonjour [prénom],
 
-**Objet** : Re : [Objet du mail précédent]
+À la suite de notre échange du [date], nous aimerions vous recevoir dans nos locaux.
 
-Bonjour [Prénom],
+- Rendez-vous le [date] à [heure] pour [durée]
+- Adresse et accès : [adresse, bâtiment, étage]
+- Personnes présentes : [noms et fonctions]
+- Programme : [sujets ou exercice à préparer]
+- Contact le jour même : [numéro professionnel]
 
-Je me permets de revenir vers vous concernant le poste de **[Titre du poste]**.
+Pouvez-vous me confirmer votre présence ? Vous pouvez aussi me signaler tout aménagement souhaité pour ce rendez-vous.
 
-Je n'ai pas eu de retour suite à mon message du [date]. Le poste est toujours ouvert et votre profil nous intéresse toujours.
+Bien cordialement,
+[prénom et nom]
+[fonction] – [entreprise]
+```
 
-Êtes-vous toujours disponible et intéressé(e) ? Un simple retour de votre part nous permettrait d'avancer.
+## Refus après entretien
 
-Bien à vous,
-[Prénom Nom]
-[Titre] – [Nom de l'entreprise]
+Pour annoncer une décision sans entrer dans le détail de la comparaison.
 
----
+```text
+Objet : Suite de notre entretien pour le poste de [poste]
 
-## Template 8 — Proposition d'embauche (offre verbale par email)
+Bonjour [prénom],
 
-**Quand l'utiliser** : Après la décision finale, avant l'envoi du contrat formel.
+Merci pour votre temps et pour notre échange autour de [sujet précis] le [date]. Nous avons décidé de poursuivre ce recrutement avec une autre personne.
 
----
+Je tenais à vous prévenir dès que la décision a été prise. Je vous souhaite une bonne continuation.
 
-**Objet** : Offre d'emploi – [Titre du poste] chez [Nom de l'entreprise]
+Bien cordialement,
+[prénom et nom]
+[fonction] – [entreprise]
+```
 
-Bonjour [Prénom],
+## Refus avec retour détaillé
 
-Nous avons le plaisir de vous informer que nous souhaitons vous proposer de rejoindre l'équipe de [Nom de l'entreprise] en tant que **[Titre du poste]**.
+Appuyez chaque observation sur un fait discuté en entretien.
 
-**Voici les éléments de notre proposition :**
-- **Poste** : [Titre exact]
-- **Rémunération** : [X €] brut annuel [+ variable si applicable]
-- **Date de début souhaitée** : [Date ou "à définir selon votre disponibilité"]
-- **Type de contrat** : [CDI / CDD / durée]
-- **Lieu** : [Adresse / hybride X j / remote]
+```text
+Objet : Notre décision après l’entretien pour le poste de [poste]
 
-Nous vous enverrons le contrat formel sous [X jours ouvrables]. En attendant, pouvez-vous nous confirmer votre intérêt et nous indiquer votre disponibilité ?
+Bonjour [prénom],
 
-Nous sommes ravis à l'idée de vous accueillir dans notre équipe.
+Merci pour l’entretien du [date]. Nous avons décidé de retenir une autre candidature.
 
-Cordialement,
-[Prénom Nom]
-[Titre] – [Nom de l'entreprise]
+Nous avons apprécié [exemple précis et point fort observé]. Pour ce poste, nous avons donné la priorité à [critère annoncé]. Lors de [exercice ou échange], nous aurions aimé en savoir davantage sur [action ou résultat attendu].
 
----
+J’espère que ce retour sur notre échange vous sera utile pour la suite.
 
-## Template 9 — Demande de références professionnelles
+Bien cordialement,
+[prénom et nom]
+[fonction] – [entreprise]
+```
 
-**Quand l'utiliser** : Après l'entretien final, avant la proposition d'embauche.
+## Relance après une invitation
 
----
+Si vous attendez une réponse, vérifiez que les créneaux sont encore libres.
 
-**Objet** : Vérification de références – [Titre du poste]
+```text
+Objet : Êtes-vous toujours disponible pour un entretien chez [entreprise] ?
 
-Bonjour [Prénom],
+Bonjour [prénom],
 
-Nous avançons favorablement dans notre processus de recrutement concernant votre candidature pour le poste de **[Titre du poste]**.
+Je reviens vers vous à la suite de mon message du [date] au sujet du poste de [poste]. Le recrutement est toujours ouvert.
 
-Avant de finaliser notre décision, nous souhaitons procéder à une vérification de références professionnelles, comme c'est notre pratique habituelle.
+Souhaitez-vous encore échanger avec nous ? Je peux vous proposer [créneau]. Si vos disponibilités ont changé ou si vous souhaitez arrêter le processus, un simple retour suffit.
 
-Pourriez-vous nous communiquer les coordonnées de **deux personnes** ayant travaillé avec vous dans un cadre professionnel récent (idéalement un ancien manager direct) ?
+Bien cordialement,
+[prénom et nom]
+[fonction] – [entreprise]
+```
 
-Pour chaque référence, nous aurons besoin de :
-- Nom et prénom
-- Poste et entreprise
-- Adresse email ou numéro de téléphone
+## Proposition d’embauche
 
-Ces échanges resteront strictement confidentiels.
+Faites valider les conditions et la portée de l’offre par une personne habilitée avant tout envoi.
 
-Merci par avance.
+```text
+Objet : Proposition d’embauche au poste de [poste] chez [entreprise]
 
-Cordialement,
-[Prénom Nom]
-[Titre] – [Nom de l'entreprise]
+Bonjour [prénom],
 
----
+Nous serions heureux de vous accueillir chez [entreprise] aux conditions suivantes.
 
-## Template 10 — Email de bienvenue avant le premier jour
+- Fonction : [intitulé exact]
+- Type de contrat et durée : [à compléter]
+- Rémunération brute annuelle et éventuel variable : [montants et conditions]
+- Temps et lieu de travail : [horaires, adresse, télétravail]
+- Prise de poste proposée : [date]
+- Conditions éventuelles : [conditions validées]
 
-**Quand l'utiliser** : 3 à 5 jours avant la date d'arrivée du nouveau collaborateur.
+Pouvez-vous nous transmettre votre réponse par [moyen] d’ici au [date] ? Pour toute question, vous pouvez joindre [contact professionnel].
 
----
+Bien cordialement,
+[prénom et nom]
+[fonction] – [entreprise]
+```
 
-**Objet** : Bienvenue chez [Nom de l'entreprise] – Tout ce qu'il faut savoir pour lundi !
+## Demande de références
 
-Bonjour [Prénom],
+Expliquez l’objectif et attendez la confirmation avant de contacter une référence.
 
-Nous sommes ravis de vous accueillir lundi [date] dans l'équipe ! Voici tout ce qu'il faut savoir pour bien démarrer.
+```text
+Objet : Prise de références pour le poste de [poste]
 
-**Votre premier jour :**
-- 🕘 Heure d'arrivée : [heure]
-- 📍 Adresse : [adresse]
-- 👤 Votre contact à l'arrivée : [Prénom, numéro]
+Bonjour [prénom],
 
-**Ce qui vous attend :**
-- Visite des locaux et présentation de l'équipe
-- Installation de votre poste de travail
-- Réunion d'accueil avec [Prénom du manager]
-- [Déjeuner avec l'équipe si prévu]
+Nous souhaitons compléter notre échange sur [mission liée au poste] par une prise de références. Êtes-vous d’accord pour que nous contactions une personne avec qui vous avez travaillé sur ce sujet ?
 
-**Ce qu'il faut apporter :**
-- Pièce d'identité pour finaliser l'administratif
-- [Autres documents si nécessaires]
+Si oui, pouvez-vous lui demander son accord puis nous indiquer son nom, sa fonction, un moyen de contact professionnel et le moment où nous pouvons la joindre ?
 
-N'hésitez pas à nous écrire si vous avez des questions d'ici là. À lundi !
+Bien cordialement,
+[prénom et nom]
+[fonction] – [entreprise]
+```
 
-Chaleureusement,
-[Prénom Nom]
-[Titre] – [Nom de l'entreprise]
+## Bienvenue avant le premier jour
 
----
+Une fois la date d’arrivée confirmée.
 
-## Template 11 — Relance candidat coopté (interne)
+```text
+Objet : Votre première journée chez [entreprise] le [date]
 
-**Quand l'utiliser** : Pour informer un employé que sa recommandation a été reçue.
+Bonjour [prénom],
 
----
+Nous avons hâte de vous accueillir le [date]. Voici les informations pratiques pour votre arrivée.
 
-**Objet** : Merci pour ta recommandation !
+- Heure et lieu du rendez-vous : [heure et adresse]
+- Personne qui vous accueillera : [prénom et numéro professionnel]
+- Au programme : [visite, installation, présentation de l’équipe, premier rendez-vous]
+- À prévoir : [matériel ou documents nécessaires]
 
-Bonjour [Prénom du cooptant],
+Vous pouvez me contacter si vous avez des questions d’ici là. À très bientôt !
 
-Merci d'avoir pensé à recommander [Prénom du candidat] pour le poste de **[Titre du poste]**.
+Bien cordialement,
+[prénom et nom]
+[fonction] – [entreprise]
+```
 
-Nous avons bien reçu son profil et allons l'étudier dans les prochains jours. Je te tiens informé(e) de la suite dès que nous avançons dans le processus.
+## Remerciement pour une cooptation
 
-Encore merci pour ta contribution — ce type de recommandation nous aide vraiment à trouver les bonnes personnes.
+Pour confirmer la réception sans partager les détails du dossier.
+
+```text
+Objet : Merci pour ta recommandation pour le poste de [poste]
+
+Bonjour [prénom],
+
+Merci d’avoir pensé à nous pour ce recrutement. J’ai bien reçu ta recommandation pour le poste de [poste].
+
+Je prends le relais et je contacterai directement la personne concernée pour la suite.
 
 À bientôt,
-[Prénom Nom]
-RH – [Nom de l'entreprise]
+[prénom]
+```
 
----
+## Demande de précisions
 
-## Template 12 — Demande de précisions au candidat
+Pour éclaircir un point du dossier avant de prendre une décision.
 
-**Quand l'utiliser** : Quand une candidature est intéressante mais incomplète ou ambiguë.
+```text
+Objet : Précisions sur votre candidature au poste de [poste]
 
----
+Bonjour [prénom],
 
-**Objet** : Votre candidature – [Titre du poste] | Quelques précisions
+Merci pour votre candidature. Pour préparer la suite, pourriez-vous m’aider à préciser deux points ?
 
-Bonjour [Prénom],
+1. Sur le projet [projet], quelle partie de [mission] avez-vous prise en charge ?
+2. Quelle serait votre date de disponibilité pour ce poste ?
 
-Merci pour votre candidature au poste de **[Titre du poste]** chez [Nom de l'entreprise].
-
-Votre parcours a retenu notre attention. Avant de planifier un entretien, nous aurions quelques questions pour mieux évaluer l'adéquation avec ce poste :
-
-1. [Question spécifique 1 – ex. : Avez-vous une expérience directe sur [outil/secteur] ?]
-2. [Question spécifique 2 – ex. : Quelle est votre disponibilité pour une prise de poste ?]
-3. [Question spécifique 3 – ex. : Vos attentes salariales se situent dans quelle fourchette ?]
-
-Merci de nous répondre à votre convenance, idéalement sous 48h.
+Une réponse en quelques lignes d’ici au [date] suffit. Si ce délai est trop court, dites-moi quand vous pourrez me répondre.
 
 Bien cordialement,
-[Prénom Nom]
-[Titre] – [Nom de l'entreprise]
+[prénom et nom]
+[fonction] – [entreprise]
+```
 
----
-
-## Conclusion : des emails qui reflètent votre marque employeur
-
-Ces 12 templates ne sont pas des formules figées. Ils sont des points de départ à adapter à votre ton, votre culture et votre relation avec chaque candidat.
-
-Ce qui compte, c'est la constance : répondre à tous, dans des délais raisonnables, avec le respect que mérite chaque personne qui a pris le temps de postuler chez vous.
-
-Dans un marché où les candidats ont le choix, votre façon de communiquer pendant le recrutement est votre première vitrine employeur. Soignez-la.
-
-Vous souhaitez automatiser vos réponses et centraliser toutes vos communications candidats en un seul endroit ? [Découvrez Seeklon](/contact) et voyez comment notre messagerie intégrée transforme l'expérience candidat sans alourdir votre quotidien.
+Avant de répondre, vérifiez la dernière étape de la candidature avec votre équipe. Si vous devez encore chercher le bon CV dans vos emails, [voyez comment suivre les candidatures par offre dans Seeklon](/product).

@@ -10,7 +10,7 @@ draft: false
 
 # Comment relancer les candidats dormants dans votre ATS sans paraître opportuniste
 
-Dans beaucoup de PME, l’ATS contient des profils intéressants qui ne sont jamais recontactés. Pas par manque d’intérêt, mais par manque de méthode. Les candidats restent dans une étape passée, puis disparaissent du radar.
+Dans beaucoup de PME, [l’ATS](/blog/ats-pour-pme) contient des profils intéressants qui ne sont jamais recontactés. Pas par manque d’intérêt, mais par manque de méthode. Les candidats restent dans une étape passée, puis disparaissent du radar.
 
 Pourtant, ces profils peuvent être précieux. Ils ont déjà postulé, échangé avec vous ou montré un intérêt pour l’entreprise. Les relancer peut être plus efficace que repartir d’une annonce vide.
 
@@ -90,7 +90,7 @@ La qualité de la relation compte plus que le volume de relances.
 
 ## Mettez à jour les données
 
-Chaque relance doit améliorer votre connaissance du vivier. Si le candidat répond qu’il est disponible en janvier, notez-le. S’il a changé de métier, notez-le. S’il ne souhaite plus être contacté, respectez-le.
+Chaque relance doit améliorer votre [connaissance du vivier](/blog/creer-vivier-candidats-avant-septembre). Si le candidat répond qu’il est disponible en janvier, notez-le. S’il a changé de métier, notez-le. S’il ne souhaite plus être contacté, respectez-le.
 
 Un ATS n’est utile que si l’information reste exploitable.
 
@@ -101,5 +101,3 @@ Un ATS n’est utile que si l’information reste exploitable.
 Relancer des candidats dormants n’est pas opportuniste si vous le faites avec contexte, respect et transparence. Au contraire, beaucoup de candidats apprécient qu’une entreprise se souvienne d’eux pour une opportunité pertinente.
 
 Votre prochain recrutement est peut-être déjà dans votre base.
-
-Vous voulez retrouver et relancer facilement les bons profils ? [Découvrez Seeklon](/contact) et transformez votre ATS en vivier actif.

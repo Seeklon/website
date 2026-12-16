@@ -10,7 +10,7 @@ draft: false
 
 # Employee Referrals: How to Turn Your Team Into Recruiters
 
-There's a recruitment channel most SMEs dramatically underuse. It costs almost nothing, produces more reliable candidates than job boards, and measurably accelerates onboarding. That channel is your own team.
+There's a recruitment channel most SMEs dramatically underuse. It costs almost nothing, produces more reliable candidates than [job boards](/blog/uk-job-boards-2027), and measurably accelerates onboarding. That channel is your own team.
 
 Employee referrals — where staff recommend someone from their personal network — are often seen as an informal practice reserved for large organisations. In reality, SMEs are exactly where referrals work best: teams know each other, the culture is tangible, and every employee is naturally an ambassador for the business.
 
@@ -26,7 +26,7 @@ Why? Because referrals apply natural filtering at multiple levels:
 
 - **The referrer understands the culture** and only recommends people they believe will fit
 - **The candidate knows someone** on the team, which reduces unpleasant surprises once they join
-- **The relationship** accelerates onboarding and strengthens a sense of belonging from day one
+- **The relationship** [accelerates onboarding](/blog/onboarding-abandon-silencieux) and strengthens a sense of belonging from day one
 
 > According to LinkedIn Talent Trends, **48% of hiring managers** consider referrals their top source of quality hires — ahead of job boards, agencies and LinkedIn.
 
@@ -134,7 +134,7 @@ Without tracking, a referral programme becomes opaque, a source of frustration a
 - Hire date (if applicable)
 - Bonus amount and payment date
 
-Tools like Seeklon allow you to integrate referrals directly into the recruitment pipeline alongside job board applications and direct candidates. The referrer can even track the progress of their recommendation via a shared link — without accessing any confidential process data.
+Share the vacancy link with the employee. Keep the bonus record separate and restrict access to application details.
 
 ---
 
@@ -177,5 +177,3 @@ Thanks for being part of this,
 Referrals aren't a lazy shortcut. They're a structured recruitment method built on trust and evidence. In a talent market where strong profiles are scarce and in demand, activating your internal network isn't optional — it's a competitive advantage.
 
 A well-built programme, even a simple one, can fundamentally transform the quality of your hires within 12 months. At a cost well below any other channel.
-
-Want to centralise your referrals alongside other applications and track every recommendation through to the bonus? [Discover Seeklon](/contact) and see how our unified pipeline simplifies management from end to end.

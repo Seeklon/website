@@ -10,7 +10,7 @@ draft: false
 
 # Droit du travail : les 10 erreurs juridiques à éviter pendant le recrutement
 
-Le droit du travail en matière de recrutement fait souvent peur aux dirigeants de PME. "Et si je pose la mauvaise question en entretien ?" "Est-ce que je peux garder les CV ?" "Qu'est-ce qui est légal dans mon offre d'emploi ?"
+Le droit du travail en matière de recrutement fait souvent peur aux dirigeants de PME. "Et si je pose la mauvaise question en entretien ?" "Est-ce que je peux garder les CV ?" "Qu'est-ce qui est légal dans [mon offre d'emploi](/blog/rediger-offre-emploi-2027) ?"
 
 La bonne nouvelle : les règles sont plus simples qu'il n'y paraît. Et respecter l'essentiel ne demande ni juriste dédié ni formation longue. Il suffit de connaître les pièges les plus courants — et de les éviter.
 
@@ -137,7 +137,7 @@ Ces durées peuvent être renouvelées **une fois** si la convention collective 
 
 **Le risque** : si un candidat porte plainte pour discrimination, vous serez dans l'incapacité de démontrer que votre choix était fondé sur des critères objectifs liés au poste.
 
-**La bonne pratique** : conservez les grilles d'évaluation, les notes d'entretien (avec les critères objectifs évalués), et les raisons documentées de chaque décision. Un ATS avec historique des décisions vous protège naturellement.
+**La bonne pratique** : conservez les [grilles d'évaluation](/blog/scorecard-entretien-modele), les notes d'entretien (avec les critères objectifs évalués), et les raisons documentées de chaque décision. Un ATS avec historique des décisions vous protège naturellement.
 
 ---
 
@@ -158,5 +158,3 @@ Ces 10 erreurs peuvent sembler intimidantes. En réalité, la plupart se réduis
 Un processus de recrutement structuré — avec un outil adapté — intègre naturellement ces bonnes pratiques sans effort supplémentaire de votre part.
 
 > La conformité n'est pas une contrainte qui s'oppose au bon recrutement. C'est une discipline qui le renforce.
-
-Vous souhaitez un processus conforme et structuré dès la première offre publiée ? [Découvrez Seeklon](/contact) — RGPD natif, traçabilité des décisions, et guides de recrutement conformes aux obligations légales françaises.

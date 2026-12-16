@@ -1,3 +1,6 @@
+import { cache } from 'react'
+import { nextGuides } from './article-topics'
+import pairs from './article-pairs.json'
 import fs from 'fs'
 import path from 'path'
 import matter from 'gray-matter'
@@ -39,9 +42,8 @@ function getDisplayDate(post: Post): string {
 function shouldPublish(post: Post): boolean {
   const isDev = process.env.NODE_ENV === 'development'
 
-  if (post.draft === true) {
-    return isDev
-  }
+  if (isDev) return true
+  if (post.draft) return false
 
   const displayDate = getDisplayDate(post)
   const today = new Date()
@@ -52,7 +54,8 @@ function shouldPublish(post: Post): boolean {
   return articleDate <= today
 }
 
-export function getAllPosts(locale: string = routing.defaultLocale): Post[] {
+export const getAllPosts = cache((locale: string = routing.defaultLocale): Post[] => {
+  if (!routing.locales.some((l) => l === locale)) return []
   const postsDirectory = getPostsDirectory(locale)
   if (!fs.existsSync(postsDirectory)) {
     return []
@@ -80,42 +83,34 @@ export function getAllPosts(locale: string = routing.defaultLocale): Post[] {
     const dateB = getDisplayDate(b)
     return dateB.localeCompare(dateA)
   })
+})
+
+export function getPostBySlug(slug: string, locale: string = routing.defaultLocale): Post | null {
+  return getAllPosts(locale).find((post) => post.slug === slug) ?? null
 }
 
-export function getPostBySlug(
-  slug: string,
-  locale: string = routing.defaultLocale
-): Post | null {
-  try {
-    const postsDirectory = getPostsDirectory(locale)
-    const fullPath = path.join(postsDirectory, `${slug}.md`)
-    const fileContents = fs.readFileSync(fullPath, 'utf8')
-    const { data, content } = matter(fileContents)
-
-    const post: Post = {
-      slug,
-      content,
-      ...(data as PostFrontMatter),
-    }
-
-    if (!shouldPublish(post)) {
-      return null
-    }
-    return post
-  } catch (e) {
-    return null
+// One published pair per edition, shared by the language picker and metadata.
+// A missing translation never borrows the blog index as its hreflang.
+export const articleTranslations = cache(() => {
+  const en = new Set(getAllPosts('en').map((post) => post.slug))
+  const frToEn: Record<string, string> = {}
+  const enToFr: Record<string, string> = {}
+  const exceptions: Record<string, string> = pairs
+  for (const { slug } of getAllPosts('fr')) {
+    const target = exceptions[slug] ?? slug
+    if (!en.has(target)) continue
+    frToEn[slug] = target
+    enToFr[target] = slug
   }
-}
+  return { fr: frToEn, en: enToFr }
+})
 
-/** Only published posts are valid targets for a language alternate. */
-export function hasPost(slug: string, locale: string): boolean {
-  return getPostBySlug(slug, locale) !== null
-}
-
-/** Slugs per locale, for the nav's language switch (it runs in the browser and cannot
- *  read the content directory). */
-export function getSlugsByLocale(): Record<string, string[]> {
-  return Object.fromEntries(routing.locales.map((locale) => [locale, getAllPosts(locale).map((post) => post.slug)]))
+export function articleLanguagePaths(slug: string, locale: string) {
+  const paths = { [locale]: `/blog/${slug}` }
+  const translations = articleTranslations()
+  const other = locale === 'fr' ? translations.fr[slug] : translations.en[slug]
+  if (other) paths[locale === 'fr' ? 'en' : 'fr'] = `/blog/${other}`
+  return paths
 }
 
 /** Reading time in minutes, from the markdown itself: 200 words per minute, rounded up. */
@@ -140,9 +135,18 @@ export function getPostEdition(post: Post, posts: Post[]) {
   return { year: editionYear(post), links }
 }
 
-/** Up to `limit` other posts, same category first, then the most recent. */
+// Taking the latest posts would send every link to the same three articles. Following the
+// topic order spreads them, and superseded editions only fill the slots left.
 export function getRelatedPosts(post: Post, posts: Post[], limit = 3): Post[] {
-  const others = posts.filter((candidate) => candidate.slug !== post.slug)
-  const sameCategory = others.filter((p) => p.category === post.category)
-  return [...sameCategory, ...others.filter((p) => p.category !== post.category)].slice(0, limit)
+  const { fr } = articleTranslations()
+  const superseded = new Set(posts.map((other) => other.previousEditionSlug))
+  const candidates = nextGuides(post.slug)
+    .map((guide) => posts.find((other) => other.slug === guide) ?? posts.find((other) => other.slug === fr[guide]))
+    .filter((other): other is Post =>
+      other !== undefined && other.slug !== post.previousEditionSlug && other.previousEditionSlug !== post.slug
+    )
+  return [
+    ...candidates.filter(({ slug }) => !superseded.has(slug)),
+    ...candidates.filter(({ slug }) => superseded.has(slug)),
+  ].slice(0, limit)
 }

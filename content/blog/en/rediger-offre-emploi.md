@@ -157,8 +157,4 @@ Before publishing, check:
 
 Writing an effective job posting takes time. That's why Seeklon includes an **AI writing assistant** that helps you structure your posting around these best practices.
 
-In minutes, you get a professional posting, optimized for job boards, and ready to be published on LinkedIn, Indeed, Monster, and all major job sites.
-
----
-
-*Want to write job postings that attract the best profiles? [Try Seeklon for free](/contact) and discover our AI writing assistant.*
+Review the draft with the hiring manager, then adapt it to the fields each job board requires. [Plan how to publish and update the advert](/blog/multidiffusion-offres).

@@ -1,15 +1,14 @@
 ---
-title: "Comment recruter un cadre en PME en 2027"
+title: "Recruter un cadre en PME avec ou sans cabinet"
 date: "2026-12-09"
+updatedDate: "2026-12-16"
 category: "Conseils Recrutement"
-excerpt: "Préparez le brief, choisissez entre Apec, approche directe et cabinet, puis évaluez les candidatures avec un exemple de recrutement de cadre en PME."
+excerpt: "Faut-il publier sur l’Apec, contacter des cadres en direct ou mandater un cabinet ? Exemple de brief, message d’approche et cas pratique pour l’entretien."
 coverImage: "/logo.png"
 draft: false
 ---
 
-Pour recruter un cadre en PME en 2027, clarifiez d’abord le mandat du poste et les décisions que la personne pourra prendre. Pour une recherche ouverte, testez un canal de candidatures et un canal d’approche. Convenez dès le départ de ce qui vous ferait ajuster la recherche ou consulter un cabinet. Le premier signal utile est la qualité des candidatures au regard du mandat.
-
-Ce guide s’adresse à une direction ou à un manager qui recrute un responsable d’équipe ou un spécialiste confirmé. Une recherche de direction confidentielle peut demander d’autres canaux et un circuit de décision plus restreint.
+Pour recruter un cadre en PME, commencez par nommer une décision que vous lui confierez. « Réorganiser les équipes quand une commande prend du retard » précise mieux le mandat que « piloter les opérations ». Si vous pouvez annoncer le poste et joindre des profils pertinents, testez la recherche en direct. Pour un remplacement confidentiel, examinez d’emblée l’option d’un cabinet.
 
 ## Décrire le mandat dans un brief d’une page
 
@@ -38,6 +37,25 @@ Parmi les entreprises privées d’au moins dix salariés interrogées par l’A
 
 Pour une recherche de responsable opérations en région, commencez par une offre précise sur un canal pertinent pour les cadres et par quelques approches ciblées. Donnez le mandat, le lieu et la rémunération disponible avant de demander un entretien. Consultez le [comparatif des sites d’emploi](/blog/linkedin-indeed-welcome-jungle-comparatif) pour choisir une plateforme.
 
+## Exemple de premier message à un cadre
+
+Personnalisez le premier paragraphe avec une expérience professionnelle pertinente. Si vous contactez une personne qui n’a pas postulé, vérifiez les conditions d’utilisation de ses coordonnées et fournissez les informations nécessaires dès la prise de contact.
+
+```text
+Objet : Responsable des opérations à [ville] chez [entreprise]
+
+Bonjour [prénom],
+
+J’ai repéré votre expérience de [mission précise] sur [source]. Nous cherchons une personne pour encadrer une équipe de huit personnes et revoir l’organisation des commandes en retard.
+
+Vous pourrez réorganiser les priorités de production et proposer les investissements à la direction. Le poste prévoit [présence et déplacements] pour [fourchette de rémunération validée].
+
+Seriez-vous disponible pour un premier échange le [date] ? Si vous préférez ne plus être contacté, une réponse à ce message suffit.
+
+[Signature et coordonnées professionnelles]
+[Information sur le traitement des données et les droits]
+```
+
 ## Arbitrer après le premier cycle de recherche
 
 Choisissez une date de revue avant de publier. Vous pouvez tester dix jours ouvrés dans le scénario ci-dessus et revoir directement les candidatures reçues pour comprendre l’écart.
@@ -54,4 +72,4 @@ Préparez les mêmes questions principales et la même étude de cas courte pour
 
 Notez les observations avant d’échanger en comité. Par exemple, « vérifie la capacité et s’accorde avec le service client sur les délais » est une preuve plus exploitable que « bon leadership ». Utilisez une [scorecard d’entretien](/blog/scorecard-entretien-modele) pour garder la trace des critères. Confirmez à chaque étape la prochaine décision et le délai annoncé au candidat.
 
-Pour suivre cette recherche avec votre équipe, [voir le parcours de recrutement dans Seeklon](/product).
+Avant de recevoir les finalistes, [découvrez comment préparer un entretien dans Seeklon](/product#entretien) et reprenez les points du mandat à vérifier avec chacun.

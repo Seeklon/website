@@ -46,7 +46,7 @@ AI doesn't replace human judgement in hiring. It automates low-value tasks — s
 
 SMEs that adopt these tools gain in speed and quality simultaneously. Those that don't see their time-to-hire grow while competitors improve.
 
-> Tools like Seeklon use semantic analysis to identify the most relevant candidates from hundreds of applications — in seconds, and without bias based on CV formatting.
+> Check the original CV before deciding. A parsing error can conceal a relevant skill.
 
 ---
 
@@ -120,5 +120,3 @@ The good news: the tools to adapt exist, are accessible, and don't require you t
 - HR tools that automate low-value tasks
 
 Hiring in 2026 isn't more complicated than in 2020. It's just more demanding — for employers as much as for candidates.
-
-Want to adapt your process to 2026 standards without starting from scratch? [Discover Seeklon](/contact) and see how our ATS embeds current best practices from the very first job you post.

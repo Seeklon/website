@@ -30,7 +30,7 @@ Ce n’est pas une réunion administrative. C’est un outil de performance.
 
 ## Clarifiez le problème business
 
-Avant de parler fiche de poste, demandez pourquoi le recrutement existe.
+Avant de parler [fiche de poste](/blog/rediger-offre-emploi-2027), demandez pourquoi le recrutement existe.
 
 Est-ce un remplacement ? Une création de poste ? Une surcharge temporaire ? Un besoin stratégique ? Une compétence manquante ?
 
@@ -52,7 +52,7 @@ Cette distinction élargit le vivier et évite de rejeter de bons profils pour d
 
 ## Validez la rémunération et les conditions
 
-Beaucoup de recrutements se bloquent tard parce que le salaire, le télétravail ou les horaires n’ont pas été clarifiés.
+Beaucoup de recrutements se bloquent tard parce que [le salaire](/blog/transparence-salariale-offres-emploi-2027), le télétravail ou les horaires n’ont pas été clarifiés.
 
 L’intake meeting doit répondre à ces questions :
 
@@ -91,5 +91,3 @@ Si personne ne sait répondre, l’offre risque d’être faible.
 Un intake meeting bien mené peut économiser plusieurs semaines. Il évite les annonces imprécises, les retours contradictoires et les attentes irréalistes.
 
 Avant de chercher le bon candidat, assurez-vous que l’entreprise sait vraiment ce qu’elle cherche.
-
-Vous voulez structurer vos briefs de poste et suivre les validations manager ? [Découvrez Seeklon](/contact) et pilotez vos recrutements avec un ATS collaboratif.

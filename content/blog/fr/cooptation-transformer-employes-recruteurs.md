@@ -10,7 +10,7 @@ draft: false
 
 # Cooptation : comment transformer vos employés en recruteurs
 
-Il existe un canal de recrutement que la plupart des PME sous-exploitent massivement. Il ne coûte presque rien, produit des candidats plus fiables que les jobboards, et accélère l'intégration de façon mesurable. Ce canal, c'est votre propre équipe.
+Il existe un canal de recrutement que la plupart des PME sous-exploitent massivement. Il ne coûte presque rien, produit des candidats plus fiables que [les jobboards](/blog/comparatif-sites-emploi-2027), et accélère l'intégration de façon mesurable. Ce canal, c'est votre propre équipe.
 
 La cooptation — le fait de recommander un candidat de son réseau personnel — est souvent perçue comme un processus informel réservé aux grandes structures. En réalité, les PME sont exactement le terrain où elle fonctionne le mieux : les équipes se connaissent, la culture est lisible, et chaque employé est naturellement ambassadeur de son entreprise.
 
@@ -26,7 +26,7 @@ Pourquoi ? Parce que la cooptation filtre naturellement à plusieurs niveaux :
 
 - **Le cooptant connaît la culture** de l'entreprise et ne recommande que des personnes compatibles
 - **Le candidat connaît quelqu'un** dans l'équipe, ce qui réduit les mauvaises surprises à l'arrivée
-- **La relation de confiance** accélère l'intégration et renforce le sentiment d'appartenance
+- **La relation de confiance** [accélère l'intégration](/blog/onboarding-abandon-silencieux) et renforce le sentiment d'appartenance
 
 > Selon LinkedIn Talent Trends, **48 % des responsables recrutement** considèrent la cooptation comme leur principale source de qualité — devant les jobboards, les cabinets et LinkedIn.
 
@@ -134,7 +134,7 @@ Sans suivi, un programme de cooptation devient opaque, source de frustrations et
 - Date d'embauche (si applicable)
 - Montant et date de versement de la prime
 
-Des outils comme Seeklon permettent d'intégrer les cooptations directement dans le pipeline de recrutement, aux côtés des candidatures spontanées et des candidats issus des jobboards. Le cooptant peut même suivre l'avancement de sa recommandation via un lien partagé — sans avoir accès aux données confidentielles du processus.
+Transmettez le lien de l’offre au salarié. Tenez le relevé des primes à part et réservez l’accès aux dossiers aux personnes habilitées.
 
 ---
 
@@ -177,5 +177,3 @@ Merci de faire partie de cette aventure,
 La cooptation n'est pas un raccourci paresseux. C'est une méthode de recrutement structurée, fondée sur la confiance et les données. Dans un marché du travail où les bons profils sont rares et sollicités, activer votre réseau interne n'est pas une option — c'est un avantage compétitif.
 
 Un programme bien construit, même simple, peut transformer profondément la qualité de vos recrutements en 12 mois. Le tout pour un coût bien inférieur à n'importe quel autre canal.
-
-Vous voulez centraliser vos cooptations avec vos autres candidatures et suivre chaque recommandation jusqu'à la prime ? [Découvrez Seeklon](/contact) et voyez comment notre pipeline unifié simplifie la gestion de bout en bout.

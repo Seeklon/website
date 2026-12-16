@@ -1,3 +1,5 @@
+import Document from '../Document'
+export { metadata } from '../Document'
 import { NextIntlClientProvider } from 'next-intl'
 import { getMessages, setRequestLocale } from 'next-intl/server'
 import { notFound } from 'next/navigation'
@@ -6,7 +8,7 @@ import CookieConsentAnalytics from '@/components/CookieConsentAnalytics'
 
 type Props = {
   children: React.ReactNode
-  params: Promise<{ locale: string }>
+  params: { locale: string }
 }
 
 export function generateStaticParams() {
@@ -14,7 +16,7 @@ export function generateStaticParams() {
 }
 
 export default async function LocaleLayout({ children, params }: Props) {
-  const { locale } = await params
+  const { locale } = params
   if (!(routing.locales as readonly string[]).includes(locale)) {
     notFound()
   }
@@ -22,9 +24,11 @@ export default async function LocaleLayout({ children, params }: Props) {
   const messages = await getMessages()
 
   return (
-    <NextIntlClientProvider messages={messages}>
-      {children}
-      <CookieConsentAnalytics />
-    </NextIntlClientProvider>
+    <Document locale={locale}>
+      <NextIntlClientProvider locale={locale} messages={messages}>
+        {children}
+        <CookieConsentAnalytics />
+      </NextIntlClientProvider>
+    </Document>
   )
 }

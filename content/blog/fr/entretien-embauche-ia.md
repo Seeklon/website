@@ -10,7 +10,7 @@ draft: false
 
 L'entretien d'embauche est le moment décisif du processus de recrutement. C'est là que se joue l'adéquation entre le candidat et le poste, au-delà des compétences listées sur le CV.
 
-Pourtant, trop d'entretiens sont menés sans préparation structurée, avec des questions génériques qui ne permettent pas d'évaluer réellement le candidat.
+Pourtant, trop d'entretiens sont menés sans [préparation structurée](/blog/entretien-structure-vs-non-structure), avec des questions génériques qui ne permettent pas d'évaluer réellement le candidat.
 
 ## Le problème des entretiens non préparés
 
@@ -84,7 +84,7 @@ Le guide est une base, pas un script. Adaptez les questions à votre style et au
 
 ### Prenez des notes
 
-Utilisez le guide pour structurer vos notes pendant l'entretien. Vous pourrez les comparer objectivement entre candidats.
+Utilisez le guide pour structurer vos notes pendant l'entretien. Vous pourrez les [comparer objectivement](/blog/scorecard-entretien-modele) entre candidats.
 
 ### Gardez l'humain au centre
 
@@ -94,8 +94,4 @@ L'IA prépare, l'humain décide. Le guide vous aide à poser les bonnes question
 
 L'IA ne remplace pas l'intuition du recruteur. Elle lui donne les outils pour mener des entretiens plus pertinents, plus équitables et plus efficaces.
 
-Chez Seeklon, le guide d'entretien est généré automatiquement pour chaque candidat que vous souhaitez rencontrer. Un clic, et vous êtes prêt.
-
----
-
-*Vous voulez des entretiens mieux préparés ? [Découvrez Seeklon](/contact) et ses guides d'entretien générés par IA.*
+Dans Seeklon, générez un guide à partir de l’offre et du CV, puis relisez les questions proposées avant l’entretien.

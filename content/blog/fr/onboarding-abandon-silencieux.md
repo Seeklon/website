@@ -62,7 +62,7 @@ Le désengagement précoce vient rarement d’une seule cause. Le plus souvent, 
 
 ### Promesses non tenues
 
-Mission différente, niveau d’autonomie surestimé, rythme inattendu, environnement moins structuré que prévu : quand la réalité ne correspond pas au discours de recrutement, la déception s’installe vite.
+Mission différente, niveau d’autonomie surestimé, rythme inattendu, environnement moins structuré que prévu : quand la réalité ne correspond pas au [discours de recrutement](/blog/rediger-offre-emploi-2027), la déception s’installe vite.
 
 ### Manque d’accompagnement
 

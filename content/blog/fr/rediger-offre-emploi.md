@@ -157,8 +157,4 @@ Avant de publier votre offre, vérifiez ces points :
 
 Rédiger une offre d'emploi efficace prend du temps. C'est pourquoi Seeklon intègre un **assistant de rédaction IA** qui vous aide à structurer votre offre selon ces bonnes pratiques.
 
-En quelques minutes, vous obtenez une offre professionnelle, optimisée pour les jobboards, et prête à être multidiffusée sur LinkedIn, Indeed, Monster et tous les sites emploi du marché.
-
----
-
-*Vous voulez rédiger des offres d'emploi qui attirent les meilleurs profils ? [Testez Seeklon gratuitement](/contact) et découvrez notre assistant de rédaction IA.*
+Relisez le brouillon avec le responsable du poste puis adaptez-le aux champs demandés par chaque site. [Préparez la diffusion et la mise à jour des annonces](/blog/multidiffusion-offres).

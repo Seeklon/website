@@ -1,15 +1,16 @@
 ---
-title: "2027 recruitment budget template and cost-per-hire example"
+title: "Recruitment budget template for 2027 and cost per hire"
 date: "2026-12-09"
 edition: "2027"
 previousEditionSlug: "budget-recrutement-2026"
+updatedDate: "2026-12-16"
 category: "Recruitment Tips"
-excerpt: "Build a 2027 recruitment budget for your small business in pounds. Calculate cost per hire, compare agency and direct recruitment, and plan Q1 cash outflows."
+excerpt: "Copy a recruitment budget into a spreadsheet. See the cost per hire for five UK roles, compare direct hiring with agency fees and plan Q1 payments."
 coverImage: "/logo.png"
 draft: false
 ---
 
-A recruitment budget covers money paid to suppliers and time spent by your team. Add the two to estimate cost per hire, and keep a monthly schedule of payments to manage cash. A small business can use the same worksheet to decide which roles to recruit directly and which might justify specialist support.
+**Recruitment budget = external spending + the cost of staff time.** In this fictional example, a small UK business budgets £13,500 for five hires, including £10,350 in supplier costs and referral payments. To plan January cash flow, put each payment in the month it falls due.
 
 ## What should a recruitment budget include?
 
@@ -59,4 +60,15 @@ Use one row per planned hire and a separate list of shared costs.
 |---|---|---|---|---|---|---|
 | Sales manager, worked example | 29 March 2027 | £750 | 12 h at £42 | £150 | 15 February 2027 | Interviewing |
 
-Make the final column a decision. Confirm the current budget, revise it with a named owner or pause spending until the role is approved. For the next review, use the [UK time-to-hire guide](/blog/time-to-hire-uk-2027) to check lead times and the [ATS buying checklist for SMEs](/blog/ats-for-smes) to evaluate software costs.
+Paste these tab-separated rows into cell A1. Replace the first four values with your assumptions and keep planned hires above zero.
+
+```text
+Planned hires	External spend (£)	Total hours	Hourly cost (£)	Budget (£)	Cost per hire (£)
+5	10350	75	42	=B2+C2*D2	=E2/A2
+```
+
+If no hires are made, report total spend and leave cost per hire blank. Where hourly rates vary, calculate staff costs for each person and add them together.
+
+Record a decision alongside the status. Confirm the current budget, revise it with a named owner or pause spending until the role is approved. For the next review, use the [UK time-to-hire guide](/blog/time-to-hire-uk-2027) to check lead times and the [ATS buying checklist for SMEs](/blog/ats-for-smes) to evaluate software costs.
+
+For the software line, [check Seeklon’s current plans](/pricing) and budget separately for the time your team will spend learning the tool.

@@ -154,5 +154,3 @@ If you can't answer these questions with precise data, you're probably missing a
 Time-to-hire is one of the most revealing indicators of your process efficiency. It tells you whether you're competitive in your talent market, whether your internal organisation is fluid, and whether your tools are fit for purpose.
 
 In 2026, the SMEs that hire well and hire fast don't do it with bigger HR budgets. They do it with a structured process, the right tools, and genuine attention to the candidate experience.
-
-Want to reduce your time-to-hire and measure your performance precisely? [Discover Seeklon](/contact) — dashboard, tracking pipeline and automatic multi-posting to hire faster, across every channel.

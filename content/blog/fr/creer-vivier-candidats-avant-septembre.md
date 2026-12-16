@@ -62,7 +62,7 @@ Cette note est souvent plus utile qu’un long compte rendu.
 
 ## Demandez le consentement quand c’est nécessaire
 
-Un vivier doit rester propre juridiquement. Si vous conservez des données candidat, indiquez pourquoi et pendant combien de temps. Laissez aussi la possibilité de demander la suppression.
+Un vivier doit rester propre juridiquement. Si vous [conservez des données candidat](/blog/droit-travail-erreurs-recrutement), indiquez pourquoi et pendant combien de temps. Laissez aussi la possibilité de demander la suppression.
 
 Le bon réflexe : prévenir le candidat que vous souhaitez conserver son profil pour de futures opportunités et lui demander s’il est d’accord.
 
@@ -86,7 +86,7 @@ C’est court, humain et précis.
 
 ## Mettez à jour le vivier après chaque échange
 
-Un vivier devient inutile quand il n’est pas maintenu. Après chaque relance, notez la réponse, la disponibilité, les attentes et la prochaine action.
+Un vivier devient inutile quand il n’est pas maintenu. Après [chaque relance](/blog/relancer-candidats-dormants-ats), notez la réponse, la disponibilité, les attentes et la prochaine action.
 
 Si un candidat n’est plus intéressé, archivez-le proprement. Si un profil est à recontacter dans trois mois, programmez un rappel.
 
@@ -99,5 +99,3 @@ La valeur du vivier vient de cette discipline légère mais régulière.
 Créer un vivier avant septembre ne demande pas une grande équipe RH. Il faut surtout arrêter de repartir de zéro à chaque recrutement.
 
 En réactivant les bons profils, en segmentant simplement et en respectant les données candidat, vous gagnez du temps au moment où tout le marché redémarre.
-
-Vous voulez transformer vos anciennes candidatures en vrai vivier exploitable ? [Découvrez Seeklon](/contact) et organisez vos profils candidats dans un ATS pensé pour les PME.

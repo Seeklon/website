@@ -1,7 +1,4 @@
 // GA4 for the website's own property ("Seeklon - Site vitrine"), separate from the app's.
-// Visits sent on to the app are attributed there by the sign-up links' UTM parameters
-// (lib/app-links.ts).
-//
 // Without NEXT_PUBLIC_GA_MEASUREMENT_ID, only the Vercel production deployment measures:
 // preview deployments and local builds (`next dev`, `next build && next start`) send nothing,
 // so tests never reach the real property. VERCEL_ENV is inlined by next.config.js.
@@ -69,10 +66,11 @@ export function writeConsent(status: ConsentStatus): StoredConsent {
     source: 'cookie-banner',
     updatedAt: new Date().toISOString(),
   }
-  sessionConsent = consent
   try {
     window.localStorage.setItem(CONSENT_STORAGE_KEY, JSON.stringify(consent))
+    sessionConsent = undefined
   } catch {
+    sessionConsent = consent
     // Storage blocked: the choice only lasts for this page (see sessionConsent).
   }
   return consent
@@ -110,5 +108,42 @@ export function deleteWebsiteAnalyticsCookies() {
   const otherPropertyCookies = cookieNames().filter((name) => name.startsWith('_ga_'))
   if (otherPropertyCookies.length === 0) {
     candidateDomains.forEach((domain) => deleteCookie('_ga', domain))
+  }
+}
+
+// Limit measurement to published canonical pages. Never send queries, fragments,
+// unconstrained paths from a 404, or the search terms in an external referrer.
+export function analyticsPath(): string {
+  const canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]')
+  const path = window.location.pathname
+  return canonical && new URL(canonical.href).pathname === path ? path : '/404'
+}
+
+export function referralOrigin(): string {
+  if (!document.referrer) return ''
+  return new URL(document.referrer).origin + '/'
+}
+
+export function reportPageView(path: string, previous: string | null, useDocumentReferrer: boolean) {
+  if (!canTrack() || path === previous) return
+  const site_locale = /^\/en(?:\/|$)/.test(path) ? 'en' : 'fr'
+  const origin = window.location.origin
+  const referrer = useDocumentReferrer ? referralOrigin() : ''
+  const context = {
+    page_location: origin + path,
+    page_referrer: previous ? origin + previous : referrer,
+    site_locale,
+  }
+  window.gtag?.('set', context)
+  window.gtag?.('event', 'page_view', { ...context, page_path: path, page_title: document.title })
+
+  // Next navigation keeps the layout. Plain HTML links start a new document.
+  const source = previous ?? (referrer === origin + '/' ? new URL(document.referrer).pathname : '')
+  if (/^\/(?:en\/)?blog(?:\/|$)/.test(source) && /^\/(?:en(?:\/|$))?(?:product|pricing|contact)?$/.test(path)) {
+    window.gtag?.('event', 'blog_to_commercial', {
+      site_locale,
+      source_type: source.endsWith('/blog') ? 'blog_index' : 'article',
+      destination_page: path,
+    })
   }
 }

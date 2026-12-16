@@ -10,7 +10,7 @@ draft: false
 
 # Employment Law: 10 Legal Mistakes to Avoid When Recruiting
 
-Employment law during recruitment often makes SME owners nervous. "What if I ask the wrong question in an interview?" "Can I keep CVs on file?" "What's actually legal in a job ad?"
+Employment law during recruitment often makes SME owners nervous. "What if I ask the wrong question in an interview?" "Can I keep CVs on file?" "What's actually legal in [a job ad](/blog/rediger-offre-emploi-2027)?"
 
 The good news: the rules are simpler than they appear. And getting the essentials right doesn't require a dedicated legal team or lengthy training. You just need to know the most common pitfalls — and how to avoid them.
 
@@ -136,7 +136,7 @@ Common probation lengths in the UK:
 
 **The risk**: if a candidate brings a discrimination claim, you'll be unable to demonstrate that your choice was based on objective, role-related criteria.
 
-**The good practice**: keep completed evaluation rubrics, interview notes (with the objective criteria assessed), and documented reasons for each decision. An ATS with decision history protects you automatically.
+**The good practice**: keep completed [evaluation rubrics](/blog/structured-vs-unstructured-interviews), interview notes (with the objective criteria assessed), and documented reasons for each decision. An ATS with decision history protects you automatically.
 
 ---
 
@@ -159,5 +159,3 @@ These 10 mistakes might seem daunting. In reality, most come down to a few simpl
 A structured recruitment process — with the right tool — naturally incorporates these good practices without extra effort on your part.
 
 > Compliance isn't in tension with good recruitment. It's a discipline that strengthens it.
-
-Want a compliant, structured process from the very first job you post? [Discover Seeklon](/contact) — built-in GDPR compliance, decision traceability, and recruitment guides aligned with legal best practice.

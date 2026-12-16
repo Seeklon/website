@@ -1,11 +1,13 @@
-import { getPostBySlug, getAllPosts, getPostEdition, getRelatedPosts, hasPost, readingMinutes } from '@/lib/blog'
+import { getPostBySlug, getAllPosts, getPostEdition, getRelatedPosts, articleLanguagePaths, readingMinutes } from '@/lib/blog'
 import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import { Link } from '@/i18n/navigation'
 import { ArrowLeft, ArrowRight } from 'lucide-react'
 import { notFound } from 'next/navigation'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
-import { routing } from '@/i18n/routing'
+import { articleTopic } from '@/lib/article-topics'
+import SignupLink from '@/components/SignupLink'
+import CopyTemplate from '@/components/blog/CopyTemplate'
 import ClosingCta from '@/components/home/ClosingCta'
 import GlowGrid from '@/components/home/GlowGrid'
 import ReadingProgress from '@/components/blog/ReadingProgress'
@@ -15,24 +17,14 @@ import { SITE_URL } from '@/lib/site'
 
 type Props = { params: Promise<{ locale: string; slug: string }> }
 
-export async function generateStaticParams() {
-  const params: { locale: string; slug: string }[] = []
-  for (const locale of routing.locales) {
-    const posts = getAllPosts(locale)
-    for (const post of posts) {
-      params.push({ locale, slug: post.slug })
-    }
-  }
-  return params
+export function generateStaticParams({ params }: { params: { locale: string } }) {
+  return getAllPosts(params.locale).map(({ slug }) => ({ slug }))
 }
 
 export async function generateMetadata({ params }: Props) {
   const { locale, slug } = await params
   const post = getPostBySlug(slug, locale)
   if (!post) return {}
-  // Only the languages this article actually exists in: the middleware used to advertise
-  // an English alternate for articles that have none, pointing crawlers at a 404.
-  const languages = routing.locales.filter((l) => hasPost(slug, l))
   return pageMetadata({
     locale,
     path: `/blog/${slug}`,
@@ -40,7 +32,7 @@ export async function generateMetadata({ params }: Props) {
     description: post.excerpt,
     image: 'article',
     type: 'article',
-    languages,
+    languagePaths: articleLanguagePaths(slug, locale),
   })
 }
 
@@ -62,13 +54,12 @@ export default async function BlogPostPage({ params }: Props) {
     timeZone: 'UTC',
   })
   // The markdown repeats the title as its first heading; the page already carries it as
-  // the h1, so it is dropped here rather than hidden in CSS. The straight apostrophes the
-  // articles were written with become the curly one the rest of the site uses — there is
-  // no code in this content, so nothing else can be caught by the swap.
+  // the h1, so it is dropped here rather than hidden in CSS.
   const body = post.content.replace(/^﻿?\s*#\s+[^\n]*\n+/, '').replace(/'/g, '’')
   const article = frenchSpacing(body, locale)
   const posts = getAllPosts(locale)
   const edition = getPostEdition(post, posts)
+  const topic = articleTopic(slug)
   const related = getRelatedPosts(post, posts)
   // Two thousand words is a lot of scrolling to find one section. The headings the author
   // already wrote become the way in.
@@ -81,6 +72,15 @@ export default async function BlogPostPage({ params }: Props) {
       .replace(/[^a-z0-9]+/g, '-')
       .replace(/(^-|-$)/g, '')
 
+  const breadcrumbs = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Seeklon', item: localeUrl(locale) },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: localeUrl(locale, '/blog') },
+      { '@type': 'ListItem', position: 3, name: post.title, item: localeUrl(locale, `/blog/${slug}`) },
+    ],
+  }
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -91,14 +91,14 @@ export default async function BlogPostPage({ params }: Props) {
     inLanguage: locale,
     mainEntityOfPage: localeUrl(locale, `/blog/${slug}`),
     image: `${SITE_URL}/og/article.png`,
-    author: { '@type': 'Organization', name: 'Seeklon', url: SITE_URL },
-    publisher: { '@type': 'Organization', name: 'Seeklon', url: SITE_URL },
+    author: { '@type': 'Organization', '@id': `${SITE_URL}/#organization`, name: 'Seeklon', url: SITE_URL },
+    publisher: { '@type': 'Organization', '@id': `${SITE_URL}/#organization`, name: 'Seeklon', url: SITE_URL },
   }
 
   return (
     <article>
       <ReadingProgress />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([jsonLd, breadcrumbs]).replace(/</g, '\\u003c') }} />
 
       <header className="mx-auto max-w-[860px] px-6 pt-[120px] md:pt-[170px]">
         <Link
@@ -158,7 +158,7 @@ export default async function BlogPostPage({ params }: Props) {
               <h2 id="sommaire" className="text-[15px] text-ink-faint">
                 {t('tocTitle')}
               </h2>
-              <ol className="mt-4 space-y-2.5">
+              <ol className="mt-4 grid gap-x-5 gap-y-2.5 md:grid-cols-2">
                 {headings.map((heading, i) => (
                   <li key={heading} className="flex gap-3 text-base leading-[1.5]">
                     <span aria-hidden="true" className="tabular-nums text-ink-faint">
@@ -173,14 +173,14 @@ export default async function BlogPostPage({ params }: Props) {
             </nav>
           ) : null}
 
-          <div className="prose prose-lg max-w-none">
+          <div className="prose prose-lg max-w-none [overflow-wrap:anywhere]">
             {/* remark-gfm: several articles compare options in a table, which needs room
                 to scroll sideways on a phone rather than push the page out of shape.
-                The link override keeps the 41 in-article CTAs inside the router — and so
-                inside the reader's language. */}
+                Internal links use the reader’s language. */}
             <ReactMarkdown
               remarkPlugins={[remarkGfm]}
               components={{
+                pre: ({ children }) => <CopyTemplate>{children}</CopyTemplate>,
                 table: ({ node, ...props }) => (
                   <div className="not-prose my-8 overflow-x-auto">
                     <table className="w-full min-w-[520px] text-left text-[15px] leading-[1.5]" {...props} />
@@ -206,6 +206,19 @@ export default async function BlogPostPage({ params }: Props) {
               {article}
             </ReactMarkdown>
           </div>
+          {topic && (
+            <aside className="mt-10 rounded-2xl bg-azure-wash p-6">
+              <p className="text-xl leading-snug">{t(`topics.${topic.section}`)}</p>
+              <div className="mt-5 flex flex-wrap items-center gap-5">
+                <Link href={`/product#${topic.section}`} className="text-azure-deep underline underline-offset-4">
+                  {t(`seeProduct.${topic.section}`)}
+                </Link>
+                <SignupLink placement="article-body" className="rounded-lg bg-azure-deep px-5 py-3 text-white">
+                  {t('signup')}
+                </SignupLink>
+              </div>
+            </aside>
+          )}
         </div>
       </div>
 

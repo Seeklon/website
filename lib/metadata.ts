@@ -16,7 +16,7 @@ type Options = {
   /** File in public/og, without extension. */
   image?: string
   /** Locales where this page exists. Articles only exist in one language quite often. */
-  languages?: string[]
+  languagePaths?: Record<string, string>
   type?: 'website' | 'article'
 }
 
@@ -31,11 +31,11 @@ export function pageMetadata({
   title,
   description,
   image = 'home',
-  languages = ['fr', 'en'],
+  languagePaths = { fr: path, en: path },
   type = 'website',
 }: Options): Metadata {
   const url = localeUrl(locale, path)
-  const alternateLanguages = Object.fromEntries(languages.map((l) => [l, localeUrl(l, path)]))
+  const alternateLanguages = Object.fromEntries(Object.entries(languagePaths).map(([l, route]) => [l, localeUrl(l, route)]))
   if (alternateLanguages.fr) alternateLanguages['x-default'] = alternateLanguages.fr
 
   return {

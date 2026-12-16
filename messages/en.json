@@ -62,7 +62,7 @@
       "title": "Hire",
       "accent": "faster.",
       "subtitle": "Even without an HR team.",
-      "body": "A clear job post, organised CVs, prepared interviews. Seeklon guides you, you decide.",
+      "body": "From drafting the job post to choosing interview questions, Seeklon’s AI guides you. You decide.",
       "cta": "Get started for free",
       "shotCandidates": "Seeklon: applications received for the Senior Product Designer role",
       "shotOffer": "Seeklon: creating a job post",
@@ -220,6 +220,24 @@
     }
   },
   "Blog": {
+    "copy": "Copy template",
+    "copied": "Copied",
+    "manual": "Select the text to copy it manually.",
+    "seeProduct": {
+      "candidatures": "See how Seeklon tracks applications",
+      "tri-cv": "See how Seeklon reviews CVs",
+      "entretien": "See how Seeklon prepares interviews",
+      "offre": "See how Seeklon drafts a job post",
+      "demo-video": "Watch the Seeklon demo"
+    },
+    "signup": "Join the beta",
+    "topics": {
+      "candidatures": "How can a colleague pick up an application without searching through your inbox?",
+      "tri-cv": "How do you check the evidence behind a CV score before calling an applicant?",
+      "entretien": "Which questions will help you check what the CV leaves unclear?",
+      "offre": "How do you turn a hiring manager’s brief into a draft you can review together?",
+      "demo-video": "Before you budget for software, see the steps your team will take for each vacancy."
+    },
     "titleBefore": "Advice &",
     "titleAccent": "news",
     "subtitle": "Practical methods to hire calmly, even without an HR team.",
@@ -241,7 +259,6 @@
     "tocTitle": "In this article"
   },
   "ProductDemo": {
-    "pageTitle": "Recruitment Software (ATS) – Demo and Features",
     "title": "Seeklon in action",
     "description": "See the hiring workflow in Seeklon, from writing a job post to receiving and screening applications and preparing for interviews.",
     "play": "Watch the demo",
@@ -249,37 +266,76 @@
     "notice": "Video in French. Playing it loads YouTube."
   },
   "Product": {
-    "titleLine1": "A complete suite to",
-    "titleLine2": "run your hiring.",
-    "intro": "From job posting to final interview, Seeklon automates your most time-consuming tasks.",
-    "whyChange": "Why change?",
-    "traditional": "Traditional recruiting",
-    "t1": "Tedious job posting",
-    "t2": "Manual multi-posting",
-    "t3": "Manual Excel screening",
-    "t4": "Unprepared interviews",
+    "pageTitle": "Recruitment software for small businesses and SMEs",
+    "description": "Keep applications together by role, review CVs with AI and prepare interview questions. Watch Seeklon in action and try the free beta.",
+    "titleLine1": "Recruitment software",
+    "titleLine2": "for small businesses.",
+    "intro": "Do you receive the CVs while a team manager runs the interviews? Seeklon keeps applications in one place so you both know who to call next, even without an HR team.",
+    "cta": "Join the beta",
+    "featuresTitle": "From job post to first interview.",
+    "draft": {
+      "title": "Write the job post",
+      "body": "Hiring an order coordinator? Describe the tasks or upload a job description in PDF format. Review the draft and specify which tools the new hire will need to use from day one.",
+      "guide": "Use the job advert template"
+    },
+    "sort": {
+      "title": "Review CVs",
+      "body": "AI compares each CV with the job criteria. Read the score breakdown, then check the original CV for experience tracking orders from entry to delivery.",
+      "guide": "Check AI screening results"
+    },
+    "prepare": {
+      "title": "Plan the interview",
+      "body": "Generate a guide based on the CV and the role. Ask everyone a common question to compare answers, such as “A supplier says an order will be three days late. How would you tell the customer?”",
+      "guide": "Structure your interviews"
+    },
+    "whyChange": "How does Seeklon compare with Excel and email?",
+    "traditional": "With Excel and email",
     "withSeeklon": "With Seeklon",
-    "s1": "AI-assisted writing",
-    "s2": "One click to post everywhere",
-    "s3": "AI pre-selects the top 10%",
-    "s4": "Interview guide generated automatically",
-    "featuresTitle": "Seeklon features",
-    "aiProfilesTitle": "An AI that understands profiles.",
-    "aiProfilesDesc": "Forget keyword search that eliminates good profiles. Our AI analyzes semantics, career path, and potential. It reads the CV like a human expert would, but in a fraction of a second.",
-    "aiProfilesBullet1": "Automatic scoring (0 to 5 stars)",
-    "aiProfilesBullet2": "Soft skills detection",
-    "diffuseTitle": "Broadcast once, receive everywhere.",
-    "diffuseDesc": "Connect Seeklon to LinkedIn, Indeed, Monster and your social networks. Publish your job from our interface and let the magic happen. All applications funnel into one pipeline.",
-    "diffuseLink": "Ask about integrations",
-    "interviewTitle": "Tailor-made job interview.",
-    "interviewDesc": "AI doesn't stop at sorting. For each selected candidate, Seeklon generates a custom interview guide with questions to ask and points to delve into, based on CV and job offer analysis.",
+    "comparison": [
+      {
+        "task": "Collect CVs",
+        "manual": "You file the email attachments and add a row for each applicant.",
+        "seeklon": "CVs submitted through the application link go straight to the relevant job."
+      },
+      {
+        "task": "Hand over to a colleague",
+        "manual": "You share the spreadsheet and tell your colleague where the CVs are stored.",
+        "seeklon": "Invite your colleague to review applications and find each CV on the candidate’s profile."
+      },
+      {
+        "task": "Decide who to call",
+        "manual": "You filter the spreadsheet by the status you entered for each candidate.",
+        "seeklon": "Move candidates from “To contact” to “First interview” as you call them."
+      }
+    ],
+    "faqTitle": "Before you start.",
+    "faq": [
+      {
+        "q": "Do I need an ATS for a single hire?",
+        "a": "An applicant tracking system (ATS) keeps applications organised. A spreadsheet may be enough if you’re reviewing a handful of CVs on your own. When a manager joins the process, having the CV and current stage together saves you both checking several files."
+      },
+      {
+        "q": "Can I keep using my usual job boards?",
+        "a": "Yes. You publish your advert on the boards you choose. Where a board accepts an external application link, paste the link for your Seeklon job so applicants can submit their CV there."
+      },
+      {
+        "q": "Does AI choose who gets an interview?",
+        "a": "You decide. The score reflects how closely the CV matches the job post. If an applicant lists a different order management system, ask what they used it for before drawing conclusions."
+      },
+      {
+        "q": "How much does the beta cost?",
+        "a": "Free until 31 January 2027, no commitment."
+      }
+    ],
+    "pricing": "See the beta terms",
     "closing": {
       "line1": "Hiring?",
       "line2": "Try Seeklon.",
       "body": "Prepare your next job post and keep applications in one place.",
       "cta": "Create your account",
       "note": "Free beta until 31 January 2027, no commitment."
-    }
+    },
+    "switchGuide": "Move from Excel to an ATS"
   },
   "CTA": {
     "titleBefore": "Ready to recruit ",
@@ -456,7 +512,8 @@
           "q": "Do you have a rate for non-profits?",
           "a": "Yes, on request. Write to us and we'll look at your situation together."
         }
-      ]
+      ],
+      "guide": "Compare the cost of free and paid ATS plans"
     },
     "closing": {
       "line1": "Start now.",
@@ -469,8 +526,8 @@
   "Metadata": {
     "siteTitle": "Seeklon - Smart candidate screening",
     "siteDescription": "Simplify hiring for SMBs with our ATS powered by AI screening.",
-    "homeTitle": "Hiring software for small companies without HR",
-    "homeDescription": "Hire faster, even without an HR team: Seeklon helps you write a clear job post, screen CVs and prepare your interviews. Free demo.",
+    "homeTitle": "Hire without an HR team with help from AI",
+    "homeDescription": "Hiring alongside your day job? Seeklon helps you write a job advert, organise CVs and prepare questions for the first interview.",
     "pricingTitle": "Pricing – Free beta until 31 January 2027",
     "pricingDescription": "Seeklon beta access is free until 31 January 2027. The Breeze, Storm and Cyclone packs are coming, with no commitment.",
     "contactTitle": "Contact – Book a demo",

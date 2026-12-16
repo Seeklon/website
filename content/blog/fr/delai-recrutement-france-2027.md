@@ -1,15 +1,18 @@
 ---
-title: "Délai de recrutement en France en 2027 : repères et calcul"
+title: "Délai de recrutement en France pour 2027 et calcul en jours"
 date: "2026-12-09"
 edition: "2027"
 previousEditionSlug: "benchmark-delai-recrutement-france"
+updatedDate: "2026-12-16"
 category: "Conseils Recrutement"
-excerpt: "Combien de temps prévoir pour recruter en France en 2027 ? Retrouvez le repère Apec pour les cadres, un exemple de recrutement IT et un modèle de calcul pour PME."
+excerpt: "Combien de temps pour recruter un cadre ou un développeur en France ? Repères Apec, calcul en jours, date d’arrivée et modèle de suivi pour une PME."
 coverImage: "/logo.png"
 draft: false
 ---
 
-Pour planifier une embauche en 2027, retenez un ordre de grandeur et mesurez votre propre délai. L’Apec situe **autour de 12 semaines la durée moyenne du dernier recrutement de cadre** dans son enquête publiée en mai 2026, qui porte sur des embauches réalisées en 2025. Elle a interrogé 1 150 entreprises privées d’au moins dix salariés ayant recruté au moins un cadre. Ce point de comparaison est utile pour un poste cadre. Pour un métier ou un bassin d’emploi précis, complétez-le avec vos recrutements comparables et les données locales. [Apec – Pratiques de recrutement de cadres 2026, p. 3](https://corporate.apec.fr/home/nos-etudes/toutes-nos-etudes/pratiques-de-recrutement-de-cadres-2026.html)
+Un poste ouvert le 11 janvier, accepté le 1er février et occupé le 1er mars représente **21 jours pour recruter et 49 jours avant l’arrivée**. Ce calendrier fictif illustre pourquoi une PME doit prévoir le temps de recherche et le délai de disponibilité séparément.
+
+Pour les postes de cadre, l’Apec rapporte **environ 12 semaines en moyenne** pour le dernier recrutement déclaré par 1 150 entreprises privées d’au moins dix salariés ayant recruté un cadre en 2025. Utilisez ce repère pour les cadres, puis affinez votre calendrier avec des postes comparables. [Apec – Pratiques de recrutement de cadres 2026, p. 3](https://corporate.apec.fr/home/nos-etudes/toutes-nos-etudes/pratiques-de-recrutement-de-cadres-2026.html)
 
 ## Quels chiffres utiliser pour fixer un délai ?
 
@@ -69,3 +72,9 @@ Copiez une ligne par poste dans un tableur. Conservez plusieurs lignes lorsque l
 | Développeur backend – exemple | 11/01/2027 | 18/01/2027 | 01/02/2027 | 01/03/2027 | Qualification technique et créneaux d’entretien |
 
 Pour décider si le planning tient, ajoutez la date à laquelle le renfort est attendu et nommez la personne qui peut agir sur le blocage. Lors de la revue de mars, confrontez ces dates au [budget recrutement 2027](/blog/budget-recrutement-2027) et aux [KPI de recrutement pour PME](/blog/tableau-bord-recrutement-pme).
+
+## Que faire si la date d’arrivée change ?
+
+Si le candidat de l’exemple confirme une disponibilité le 15 mars, le délai de recrutement reste de 21 jours. L’équipe doit désormais couvrir **63 jours** après l’ouverture. Décidez quelles tâches confier temporairement à un collègue et actualisez le [plan du premier trimestre](/blog/plan-recrutement-premier-trimestre).
+
+Si le retard vient de la sélection, [repérez dans la démonstration de Seeklon comment suivre les candidatures par étape](/product#demo-video) et identifiez les dossiers qui attendent votre décision.

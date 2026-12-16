@@ -182,23 +182,6 @@ Regional SMEs, operational and support roles, manufacturing, logistics, retail a
 
 ---
 
-## The Real Winning Strategy: A Channel Mix
+## How to compare channels
 
-The perfect platform doesn't exist. The winning strategy in 2026 is **targeted multi-posting**: publishing simultaneously on 4 to 6 relevant platforms, adapting the message slightly if needed.
-
-The advantages:
-- More visibility = more applications = better pool to choose from
-- You reach both active and passive candidates
-- You reduce the risk of depending on a single channel
-
-The challenge: managing multiple postings and multiple separate candidate inboxes is very time-consuming. That's precisely where an ATS with automatic multi-posting changes the game: one job ad written, posted everywhere in a single click, all applications centralised in one place.
-
----
-
-## Conclusion: Diversify, Centralise, Measure
-
-Platform choice is a strategic decision — not just a budget question. One pound invested on the right platform for the right profile is worth ten times more than a pound wasted on an ill-suited channel.
-
-The key: diversify your channels, centralise your applications, and measure what works for your business. The data from your previous hires is your best guide for the next ones.
-
-Want to post to all the right platforms in one click and receive every application in a single space? [Discover Seeklon](/contact) and its intelligent multi-posting across 50+ job boards — to save time and never miss a strong profile.
+Keep a [posting log](/blog/multidiffusion-offres) with the cost, applications and interviews attributed to each channel. Where a board requires its own form, assign someone to monitor that inbox. Compare results for the same role over the same period before renewing a paid advert.

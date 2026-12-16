@@ -112,4 +112,4 @@ A failed onboarding doesn’t always lead to an immediate break. It often leads 
 
 That’s exactly why the first few weeks should be treated as a strategic phase, not just an arrival formality.
 
-Because an employee who disengages quietly often costs more than one who says straight away that something’s wrong.
+Because an employee who disengages quietly often [costs more](/blog/cout-recrutement-rate) than one who says straight away that something’s wrong.

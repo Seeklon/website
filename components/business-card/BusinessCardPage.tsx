@@ -12,7 +12,7 @@ export function businessCardMetadata(card: BusinessCard): Metadata {
     ...pageMetadata({
       locale: 'fr',
       path: new URL(card.publicUrl).pathname,
-      languages: ['fr'],
+      languagePaths: { fr: new URL(card.publicUrl).pathname },
       title: `${name} — ${role}`,
       description: card.description,
     }),
