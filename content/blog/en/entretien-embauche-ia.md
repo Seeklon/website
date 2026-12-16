@@ -10,7 +10,7 @@ draft: false
 
 The job interview is the decisive moment in the recruitment process. It's where the fit between the candidate and the role is really assessed—beyond the skills listed on the CV.
 
-Yet too many interviews are conducted without structured preparation, with generic questions that don't allow for a real evaluation of the candidate.
+Yet too many interviews are conducted without [structured preparation](/blog/structured-vs-unstructured-interviews), with generic questions that don't allow for a real evaluation of the candidate.
 
 ## The problem with unprepared interviews
 

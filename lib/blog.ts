@@ -1,5 +1,5 @@
 import { cache } from 'react'
-import { articleTopic } from './article-topics'
+import { nextGuides } from './article-topics'
 import pairs from './article-pairs.json'
 import fs from 'fs'
 import path from 'path'
@@ -135,12 +135,18 @@ export function getPostEdition(post: Post, posts: Post[]) {
   return { year: editionYear(post), links }
 }
 
-// Never fill remaining slots with unrelated recent posts.
+// Taking the latest posts would send every link to the same three articles. Following the
+// topic order spreads them, and superseded editions only fill the slots left.
 export function getRelatedPosts(post: Post, posts: Post[], limit = 3): Post[] {
-  const topic = articleTopic(post.slug)
-  if (!topic) return []
-  return posts.filter((other) =>
-    other.slug !== post.slug && other.slug !== post.previousEditionSlug &&
-    other.previousEditionSlug !== post.slug && articleTopic(other.slug) === topic
-  ).slice(0, limit)
+  const { fr } = articleTranslations()
+  const superseded = new Set(posts.map((other) => other.previousEditionSlug))
+  const candidates = nextGuides(post.slug)
+    .map((guide) => posts.find((other) => other.slug === guide) ?? posts.find((other) => other.slug === fr[guide]))
+    .filter((other): other is Post =>
+      other !== undefined && other.slug !== post.previousEditionSlug && other.previousEditionSlug !== post.slug
+    )
+  return [
+    ...candidates.filter(({ slug }) => !superseded.has(slug)),
+    ...candidates.filter(({ slug }) => superseded.has(slug)),
+  ].slice(0, limit)
 }

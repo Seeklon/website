@@ -12,13 +12,13 @@ draft: false
 
 Vous pensez qu’un mauvais recrutement coûte un salaire versé pour rien pendant quelques mois ? En réalité, la facture est bien plus lourde.
 
-Entre le temps passé à recruter, la vacance du poste, l’onboarding, la baisse de productivité, les erreurs, la désorganisation de l’équipe et le redémarrage du processus, le coût réel peut vite atteindre plusieurs dizaines de milliers d’euros.
+Entre le temps passé à recruter, la [vacance du poste](/blog/delai-recrutement-france-2027), l’onboarding, la baisse de productivité, les erreurs, la désorganisation de l’équipe et le redémarrage du processus, le coût réel peut vite atteindre plusieurs dizaines de milliers d’euros.
 
 Pour une PME, ce n’est pas un sujet RH secondaire. C’est un risque financier concret.
 
 ## Pourquoi un recrutement raté coûte si cher
 
-Le premier coût est visible : diffusion d’annonce, tri des candidatures, entretiens, temps du manager, parfois cabinet ou prestataire. Ce sont les dépenses classiques du recrutement.
+Le premier coût est visible : diffusion d’annonce, [tri des candidatures](/blog/tri-cv-ia-2027), entretiens, temps du manager, parfois cabinet ou prestataire. Ce sont les dépenses classiques du recrutement.
 
 Le deuxième coût est moins visible : la période pendant laquelle la personne recrutée n’est pas encore pleinement autonome. Même quand le profil semble bon sur le papier, il faut du temps pour monter en puissance. Et si le recrutement n’est pas le bon, cette phase devient une perte sèche.
 

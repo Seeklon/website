@@ -12,7 +12,7 @@ draft: false
 
 Après plusieurs entretiens, il devient difficile de comparer objectivement les candidats. Le dernier rencontré semble plus présent dans votre mémoire. Le plus à l’aise à l’oral paraît plus compétent. Le manager se souvient d’une impression, mais pas toujours des faits.
 
-La scorecard d’entretien sert à éviter ce piège. Elle transforme l’entretien en évaluation structurée, sans le rendre froid ou mécanique.
+La scorecard d’entretien sert à éviter ce piège. Elle transforme l’entretien en [évaluation structurée](/blog/entretien-structure-vs-non-structure), sans le rendre froid ou mécanique.
 
 ---
 

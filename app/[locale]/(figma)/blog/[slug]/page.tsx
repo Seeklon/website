@@ -211,7 +211,7 @@ export default async function BlogPostPage({ params }: Props) {
               <p className="text-xl leading-snug">{t(`topics.${topic.section}`)}</p>
               <div className="mt-5 flex flex-wrap items-center gap-5">
                 <Link href={`/product#${topic.section}`} className="text-azure-deep underline underline-offset-4">
-                  {t('seeProduct')}
+                  {t(`seeProduct.${topic.section}`)}
                 </Link>
                 <SignupLink placement="article-body" className="rounded-lg bg-azure-deep px-5 py-3 text-white">
                   {t('signup')}

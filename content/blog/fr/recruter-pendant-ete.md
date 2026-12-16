@@ -73,13 +73,13 @@ Par exemple :
 
 Ce type de message prend trente secondes, mais il évite beaucoup de pertes de candidats.
 
-Préparez aussi des messages automatiques pour les candidatures entrantes : délai de réponse, période de congés, prochaines étapes. L’important est que le candidat sache à quoi s’attendre.
+Préparez aussi des [messages automatiques pour les candidatures entrantes](/blog/templates-emails-recrutement) : délai de réponse, période de congés, prochaines étapes. L’important est que le candidat sache à quoi s’attendre.
 
 ---
 
 ## Utilisez l’été pour traiter les candidats déjà connus
 
-L’été n’est pas toujours le meilleur moment pour lancer une chasse massive. En revanche, c’est une excellente période pour réactiver les candidats déjà présents dans votre vivier.
+L’été n’est pas toujours le meilleur moment pour lancer une chasse massive. En revanche, c’est une excellente période pour [réactiver les candidats déjà présents](/blog/relancer-candidats-dormants-ats) dans votre vivier.
 
 Regardez :
 
@@ -111,7 +111,7 @@ Ce cadrage protège le recruteur, le candidat et le business.
 
 Même si vous ne signez pas tous vos recrutements pendant l’été, vous pouvez préparer une rentrée beaucoup plus efficace.
 
-L’objectif minimum : arriver début septembre avec des postes clarifiés, des candidatures qualifiées, des relances programmées et des managers déjà alignés.
+L’objectif minimum : [arriver début septembre avec des postes clarifiés](/blog/plan-recrutement-rentree), des candidatures qualifiées, des relances programmées et des managers déjà alignés.
 
 Autrement dit, ne laissez pas septembre devenir le mois où l’on redécouvre les besoins. Faites de l’été le mois où l’on prépare les décisions.
 

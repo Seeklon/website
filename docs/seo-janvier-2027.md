@@ -30,7 +30,7 @@ Le produit gère la préparation des offres, les dossiers déposés via le lien 
 | Canonical et langues | Canoniques déjà présentes, 26 pages sans équivalent déclaré malgré une adaptation | URL propre, alternates réciproques et x-default français. L’index du blog reste un repli de navigation pour un texte isolé, jamais son équivalent SEO |
 | Rendu | La lecture des headers dans le layout racine déclenchait une réponse dynamique `private, no-store`, malgré les paramètres statiques | 88 routes de la vitrine dans le manifeste de prérendu, HTML initial localisé, cache Next confirmé. Les cartes ont leur propre layout français |
 | Sitemap | 18 dates de build présentées comme modifications | Dates éditoriales vérifiées pour les articles, omission sur les autres pages. Robots et sitemap vidéo conservés |
-| Liens | Sélecteur via le préfixe transitoire /fr, suggestions parfois sans lien avec le sujet, UTM de campagne vers l’application | Liens directs, thèmes éditoriaux explicites, navigation Produit, CTA vers les sections, aucun UTM interne |
+| Liens | Sélecteur via le préfixe transitoire /fr, suggestions parfois sans lien avec le sujet, UTM de campagne vers l’application | Liens directs, thèmes éditoriaux explicites, navigation Produit, CTA vers les sections, aucun UTM interne. « À lire ensuite » suit l’ordre du thème et 54 liens ajoutés dans le texte de 22 articles. Chaque article reçoit au moins un lien hors de l’index du blog, trois pour les éditions en cours |
 | Données structurées | Organization, FAQ tarifaire, VideoObject et Article existaient déjà | Logo de l’organisation, SoftwareApplication, fils d’Ariane et rattachement des articles au même éditeur. Aucun avis, tarif ou résultat enrichi garanti |
 | Inscription | Clic, tentative et succès déjà distincts, provenance réécrite par les UTM | Vues et clics après accord, passage commercial, aucun UTM interne. L’application n’est pas modifiée. Voir [le contrat de mesure](conversion-funnel.md) |
 
@@ -57,7 +57,7 @@ Le dernier contrôle nécessite Playwright et Chromium disponibles dans l’envi
 
 Le contrôle HTTP compare les articles publiés au sitemap, inspecte le HTML sans exécuter JavaScript, puis vérifie la navigation depuis l’accueil, les ancres, les CTA, les schémas JSON-LD, les traductions, les statuts et les routes absentes. Les cartes autonomes sont vérifiées séparément. Matrice de six URL, trois en-têtes de langue, trois états du cookie et trois agents dont Googlebot et Bingbot. Les réponses 404 ont le statut attendu et `noindex`. Le message localisé des routes manquantes dépend de l’hydratation Next 14, comme sur la base.
 
-Le choix manuel inscrit `NEXT_LOCALE`. Les liens internes conservent la langue de la page, y compris au rechargement. Un accès ultérieur à `/` sert toujours le français. Les articles programmés nécessitent un nouveau build à la date prévue. Ajouter les nouveaux sujets pertinents dans `lib/article-topics.ts`, les slugs traduits dans `lib/article-pairs.json` et les textes d’interface dans les deux catalogues.
+Le choix manuel inscrit `NEXT_LOCALE`. Les liens internes conservent la langue de la page, y compris au rechargement. Un accès ultérieur à `/` sert toujours le français. Les articles programmés nécessitent un nouveau build à la date prévue. Ajouter les nouveaux sujets pertinents dans `lib/article-topics.ts`, à côté des guides proches car l’ordre détermine les suggestions, les slugs traduits dans `lib/article-pairs.json` et les textes d’interface dans les deux catalogues.
 
 ## Performance et vérifications visuelles
 
@@ -87,7 +87,7 @@ La commande affiche les différences sans écrire sur le réseau. Après vérifi
 
 Le build de production, les types et le lint de la vitrine passent. La vitrine dispose désormais d’une configuration ESLint reproductible. La commande initiale ouvrait l’assistant de configuration. Le contrôle final passe avec les deux avertissements d’images indiqués plus haut.
 
-- 88 URL, 70 articles issus des sources Markdown, 29 paires, 1 995 destinations et ancres comptées par page, 162 variantes de langue. Aucun lien interne cassé ni page orpheline détectés dans ce périmètre.
+- 88 URL, 70 articles issus des sources Markdown, 29 paires, 2 043 destinations et ancres comptées par page, 162 variantes de langue. Aucun lien interne cassé ni page orpheline détectés dans ce périmètre.
 - Chromium à 390 et 1440 px, avec et sans JavaScript. Le test interactif couvre le menu, la traduction, la copie, les CTA et le consentement, y compris le retrait suivi d’une navigation et d’une nouvelle acceptation.
 - Les deux tests IndexNow utilisent un transport simulé. Le mode aperçu a identifié exactement quatre chemins entre deux builds ne différant dans leur texte que sur ces pages.
 - Aucune mise en production, soumission d’URL ni création de compte réel. La vérification des schémas porte sur le JSON et les contrats de contenu locaux. Le rendu Google et les événements reçus par GA4 nécessitent une recette séparée.

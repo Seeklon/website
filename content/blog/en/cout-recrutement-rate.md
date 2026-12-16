@@ -12,13 +12,13 @@ draft: false
 
 You might think a bad hire costs a few months of salary paid for nothing. In reality, the bill is much heavier.
 
-Between time spent recruiting, the vacancy, onboarding, lower productivity, mistakes, team disruption, and restarting the process, the real cost can quickly reach tens of thousands of euros.
+Between time spent recruiting, [the vacancy](/blog/time-to-hire-uk-2027), onboarding, lower productivity, mistakes, team disruption, and restarting the process, the real cost can quickly reach tens of thousands of euros.
 
 For an SME, this isn’t a secondary HR topic. It’s a concrete financial risk.
 
 ## Why a failed hire costs so much
 
-The first cost is visible: job posting, screening, interviews, manager time, sometimes an agency or external provider. These are the usual recruitment expenses.
+The first cost is visible: job posting, [screening](/blog/tri-cv-ia-2027), interviews, manager time, sometimes an agency or external provider. These are the usual recruitment expenses.
 
 The second cost is less visible: the period when the new hire isn’t yet fully up to speed. Even when the profile looks right on paper, it takes time to ramp up. And if the hire wasn’t the right one, that phase becomes a dead loss.
 
@@ -64,7 +64,7 @@ And this calculation doesn’t always include the commercial cost of delay, a lo
 
 Most SMEs don’t have a volume-of-applications problem. They have a decision-quality problem.
 
-That’s where a more structured process changes everything: better qualification of profiles, clearer criteria, more consistent comparison, better-prepared interviews, decisions less driven by intuition alone.
+That’s where a more structured process changes everything: better qualification of profiles, clearer criteria, more consistent comparison, [better-prepared interviews](/blog/structured-vs-unstructured-interviews), decisions less driven by intuition alone.
 
 In short, investing in the right tools isn’t a luxury. It’s a way to reduce a risk that can cost the equivalent of several months, or even a year, of salary.
 

@@ -223,7 +223,13 @@
     "copy": "Copy template",
     "copied": "Copied",
     "manual": "Select the text to copy it manually.",
-    "seeProduct": "See how it works in Seeklon",
+    "seeProduct": {
+      "candidatures": "See how Seeklon tracks applications",
+      "tri-cv": "See how Seeklon reviews CVs",
+      "entretien": "See how Seeklon prepares interviews",
+      "offre": "See how Seeklon drafts a job post",
+      "demo-video": "Watch the Seeklon demo"
+    },
     "signup": "Join the beta",
     "topics": {
       "candidatures": "How can a colleague pick up an application without searching through your inbox?",
@@ -328,7 +334,8 @@
       "body": "Prepare your next job post and keep applications in one place.",
       "cta": "Create your account",
       "note": "Free beta until 31 January 2027, no commitment."
-    }
+    },
+    "switchGuide": "Move from Excel to an ATS"
   },
   "CTA": {
     "titleBefore": "Ready to recruit ",
@@ -505,7 +512,8 @@
           "q": "Do you have a rate for non-profits?",
           "a": "Yes, on request. Write to us and we'll look at your situation together."
         }
-      ]
+      ],
+      "guide": "Compare the cost of free and paid ATS plans"
     },
     "closing": {
       "line1": "Start now.",

@@ -81,7 +81,7 @@ Parfois, une précision sur les missions, l’équipe ou l’organisation suffit
 
 ## Préparez un vrai pré-onboarding
 
-Le pré-onboarding commence avant le premier jour. Envoyez les informations utiles : horaires, lieu, matériel, contacts, programme, documents à préparer.
+Le [pré-onboarding](/blog/onboarding-abandon-silencieux) commence avant le premier jour. Envoyez les informations utiles : horaires, lieu, matériel, contacts, programme, documents à préparer.
 
 Si possible, ajoutez un élément humain : présentation de l’équipe, mot du dirigeant, invitation à un déjeuner ou à un point d’accueil.
 

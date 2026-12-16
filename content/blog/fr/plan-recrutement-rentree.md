@@ -52,13 +52,13 @@ Une offre publiée avant l’été n’est pas forcément encore correcte. Véri
 
 Supprimez les exigences inutiles. Ajoutez les informations qui réduisent les questions répétitives. Clarifiez le processus de recrutement.
 
-Une annonce de rentrée doit donner envie, mais aussi filtrer correctement.
+Une [annonce de rentrée](/blog/rediger-offre-emploi-2027) doit donner envie, mais aussi filtrer correctement.
 
 ---
 
 ## Rebriefez les managers
 
-Organisez un point court avec chaque manager concerné. Revalidez les critères, les délais de feedback, les étapes d’entretien et les personnes impliquées.
+Organisez un [point court avec chaque manager](/blog/intake-meeting-recruteur-manager) concerné. Revalidez les critères, les délais de feedback, les étapes d’entretien et les personnes impliquées.
 
 La rentrée est un moment où les agendas se remplissent vite. Bloquez des créneaux d’entretien à l’avance pour ne pas perdre les premières candidatures qualifiées.
 
@@ -66,7 +66,7 @@ La rentrée est un moment où les agendas se remplissent vite. Bloquez des crén
 
 ## Préparez vos relances candidats
 
-Les candidats aussi reprennent leur rythme. Fin août et début septembre sont de bons moments pour recontacter les profils du vivier.
+Les candidats aussi reprennent leur rythme. Fin août et début septembre sont de bons moments pour [recontacter les profils du vivier](/blog/relancer-candidats-dormants-ats).
 
 Personnalisez les messages. Rappelez le contexte. Expliquez pourquoi vous revenez vers eux maintenant.
 
@@ -76,7 +76,7 @@ Une relance pertinente peut générer des entretiens plus vite qu’une nouvelle
 
 ## Fixez les KPI du mois
 
-Définissez quelques indicateurs simples pour septembre : candidatures qualifiées, délai de réponse manager, entretiens réalisés, offres envoyées, acceptations.
+Définissez [quelques indicateurs simples](/blog/tableau-bord-recrutement-pme) pour septembre : candidatures qualifiées, délai de réponse manager, entretiens réalisés, offres envoyées, acceptations.
 
 Ces chiffres vous aideront à réagir avant octobre si un recrutement bloque.
 

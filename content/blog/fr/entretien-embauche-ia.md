@@ -10,7 +10,7 @@ draft: false
 
 L'entretien d'embauche est le moment décisif du processus de recrutement. C'est là que se joue l'adéquation entre le candidat et le poste, au-delà des compétences listées sur le CV.
 
-Pourtant, trop d'entretiens sont menés sans préparation structurée, avec des questions génériques qui ne permettent pas d'évaluer réellement le candidat.
+Pourtant, trop d'entretiens sont menés sans [préparation structurée](/blog/entretien-structure-vs-non-structure), avec des questions génériques qui ne permettent pas d'évaluer réellement le candidat.
 
 ## Le problème des entretiens non préparés
 
@@ -84,7 +84,7 @@ Le guide est une base, pas un script. Adaptez les questions à votre style et au
 
 ### Prenez des notes
 
-Utilisez le guide pour structurer vos notes pendant l'entretien. Vous pourrez les comparer objectivement entre candidats.
+Utilisez le guide pour structurer vos notes pendant l'entretien. Vous pourrez les [comparer objectivement](/blog/scorecard-entretien-modele) entre candidats.
 
 ### Gardez l'humain au centre
 

@@ -28,7 +28,7 @@ Si le volume est élevé mais la qualité faible, retravaillez le titre, les cri
 
 ## 2. La source des candidatures
 
-Vous devez savoir d’où viennent les bons candidats : jobboards, LinkedIn, cooptation, candidatures spontanées, vivier, cabinet, réseaux locaux.
+Vous devez savoir d’où viennent les bons candidats : jobboards, LinkedIn, [cooptation](/blog/cooptation-transformer-employes-recruteurs), candidatures spontanées, vivier, cabinet, réseaux locaux.
 
 L’objectif n’est pas seulement de compter les candidatures. C’est d’identifier les sources qui produisent des profils qualifiés et des embauches réelles.
 
@@ -40,7 +40,7 @@ Une source qui génère peu de volume mais beaucoup de bons profils mérite souv
 
 Combien de candidats passent de la candidature à l’entretien ? De l’entretien à la shortlist ? De la shortlist à l’offre ? De l’offre à l’acceptation ?
 
-Ces conversions révèlent les blocages. Si beaucoup de candidats quittent le processus après le premier entretien, le problème vient peut-être du cadrage du poste, du discours manager ou du niveau de salaire.
+Ces conversions révèlent les blocages. Si beaucoup de candidats quittent le processus après le premier entretien, le problème vient peut-être du [cadrage du poste](/blog/intake-meeting-recruteur-manager), du discours manager ou du niveau de salaire.
 
 Sans ces chiffres, vous ne voyez que le résultat final. Avec eux, vous voyez où corriger.
 
@@ -48,7 +48,7 @@ Sans ces chiffres, vous ne voyez que le résultat final. Avec eux, vous voyez o�
 
 ## 4. Le délai de recrutement
 
-Le délai global reste un indicateur important, mais il doit être complété par le délai entre les étapes.
+Le [délai global](/blog/delai-recrutement-france-2027) reste un indicateur important, mais il doit être complété par le délai entre les étapes.
 
 Un recrutement peut sembler long pour de bonnes raisons. Mais si les CV attendent cinq jours avant lecture ou si les feedbacks manager prennent une semaine, le problème est interne.
 
@@ -70,13 +70,13 @@ Demandez systématiquement aux candidats pourquoi ils refusent. Même une répon
 
 Un candidat peut se désister avant l’entretien, après l’offre ou avant son premier jour. Chaque moment raconte quelque chose.
 
-Trop de désistements avant entretien ? Votre délai de contact est peut-être trop long. Après offre ? Votre proposition arrive peut-être trop tard ou manque de compétitivité. Avant J1 ? Votre pré-onboarding est probablement insuffisant.
+Trop de [désistements avant entretien](/blog/reduire-desistements-candidats) ? Votre délai de contact est peut-être trop long. Après offre ? Votre proposition arrive peut-être trop tard ou manque de compétitivité. Avant J1 ? Votre pré-onboarding est probablement insuffisant.
 
 ---
 
 ## 7. Le coût par embauche
 
-Le coût par embauche inclut les annonces, les outils, les cabinets, mais aussi le temps passé par les équipes.
+Le [coût par embauche](/blog/budget-recrutement-2027) inclut les annonces, les outils, les cabinets, mais aussi le temps passé par les équipes.
 
 Pour une PME, il n’est pas nécessaire d’obtenir un chiffre parfait au centime près. Une estimation régulière suffit pour comparer les postes, les canaux et les périodes.
 

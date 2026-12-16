@@ -10,7 +10,7 @@ draft: false
 
 # Employee Referrals: How to Turn Your Team Into Recruiters
 
-There's a recruitment channel most SMEs dramatically underuse. It costs almost nothing, produces more reliable candidates than job boards, and measurably accelerates onboarding. That channel is your own team.
+There's a recruitment channel most SMEs dramatically underuse. It costs almost nothing, produces more reliable candidates than [job boards](/blog/uk-job-boards-2027), and measurably accelerates onboarding. That channel is your own team.
 
 Employee referrals — where staff recommend someone from their personal network — are often seen as an informal practice reserved for large organisations. In reality, SMEs are exactly where referrals work best: teams know each other, the culture is tangible, and every employee is naturally an ambassador for the business.
 
@@ -26,7 +26,7 @@ Why? Because referrals apply natural filtering at multiple levels:
 
 - **The referrer understands the culture** and only recommends people they believe will fit
 - **The candidate knows someone** on the team, which reduces unpleasant surprises once they join
-- **The relationship** accelerates onboarding and strengthens a sense of belonging from day one
+- **The relationship** [accelerates onboarding](/blog/onboarding-abandon-silencieux) and strengthens a sense of belonging from day one
 
 > According to LinkedIn Talent Trends, **48% of hiring managers** consider referrals their top source of quality hires — ahead of job boards, agencies and LinkedIn.
 

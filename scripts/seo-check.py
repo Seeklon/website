@@ -49,6 +49,7 @@ class Page(HTMLParser):
         self.schema = {}
         self.title = ""
         self.main = False
+        self.body_links = set()
         self.content = []
         self.active = None
         self.feed(html)
@@ -57,6 +58,8 @@ class Page(HTMLParser):
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         self.tags[tag].append(attrs)
+        if tag == "a" and self.main:
+            self.body_links.add(attrs.get("href", ""))
         if tag == "main":
             self.main = True
         if tag == "script":
@@ -201,6 +204,12 @@ for path, edges in graph.items():
         check(dest in pages or dest in ("/carte/thomas", "/carte/robin"), "link", (path, dest))
         if dest in pages and fragment:
             check(fragment in pages[dest].ids, "anchor", (path, dest, fragment))
+# The blog index lists every post, so it would hide an article that nothing else recommends.
+for article in source:
+    sources = [path for path, page in pages.items()
+               if path not in (article, "/blog", "/en/blog") and locale(path) == locale(article)
+               and article in {urlsplit(href).path for href in page.body_links}]
+    check(sources, "isolated article", article)
 seen, queue = set(), ["/"]
 while queue:
     path = queue.pop()

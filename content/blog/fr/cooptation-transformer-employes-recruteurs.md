@@ -10,7 +10,7 @@ draft: false
 
 # Cooptation : comment transformer vos employés en recruteurs
 
-Il existe un canal de recrutement que la plupart des PME sous-exploitent massivement. Il ne coûte presque rien, produit des candidats plus fiables que les jobboards, et accélère l'intégration de façon mesurable. Ce canal, c'est votre propre équipe.
+Il existe un canal de recrutement que la plupart des PME sous-exploitent massivement. Il ne coûte presque rien, produit des candidats plus fiables que [les jobboards](/blog/comparatif-sites-emploi-2027), et accélère l'intégration de façon mesurable. Ce canal, c'est votre propre équipe.
 
 La cooptation — le fait de recommander un candidat de son réseau personnel — est souvent perçue comme un processus informel réservé aux grandes structures. En réalité, les PME sont exactement le terrain où elle fonctionne le mieux : les équipes se connaissent, la culture est lisible, et chaque employé est naturellement ambassadeur de son entreprise.
 
@@ -26,7 +26,7 @@ Pourquoi ? Parce que la cooptation filtre naturellement à plusieurs niveaux :
 
 - **Le cooptant connaît la culture** de l'entreprise et ne recommande que des personnes compatibles
 - **Le candidat connaît quelqu'un** dans l'équipe, ce qui réduit les mauvaises surprises à l'arrivée
-- **La relation de confiance** accélère l'intégration et renforce le sentiment d'appartenance
+- **La relation de confiance** [accélère l'intégration](/blog/onboarding-abandon-silencieux) et renforce le sentiment d'appartenance
 
 > Selon LinkedIn Talent Trends, **48 % des responsables recrutement** considèrent la cooptation comme leur principale source de qualité — devant les jobboards, les cabinets et LinkedIn.
 

@@ -223,7 +223,13 @@
     "copy": "Copier le modèle",
     "copied": "Copié",
     "manual": "Sélectionnez le texte pour le copier manuellement.",
-    "seeProduct": "Voir cette étape dans Seeklon",
+    "seeProduct": {
+      "candidatures": "Voir le suivi des candidatures dans Seeklon",
+      "tri-cv": "Voir le tri des CV dans Seeklon",
+      "entretien": "Voir la préparation d’entretien dans Seeklon",
+      "offre": "Voir la rédaction d’une offre dans Seeklon",
+      "demo-video": "Voir la démonstration de Seeklon"
+    },
     "signup": "Rejoindre la bêta",
     "topics": {
       "candidatures": "Comment passer le relais sur une candidature sans transférer toute votre boîte mail ?",
@@ -328,7 +334,8 @@
       "body": "Préparez votre prochaine offre et centralisez les candidatures.",
       "cta": "Créez votre compte",
       "note": "Bêta gratuite jusqu’au 31 janvier 2027, sans engagement."
-    }
+    },
+    "switchGuide": "Passer d’Excel à un ATS sans perdre le suivi"
   },
   "CTA": {
     "titleBefore": "Prêt à recruter ",
@@ -505,7 +512,8 @@
           "q": "Proposez-vous un tarif pour les associations ?",
           "a": "Oui, sur demande. Écrivez-nous et nous regardons votre situation ensemble."
         }
-      ]
+      ],
+      "guide": "Calculer le coût d’un ATS gratuit ou payant"
     },
     "closing": {
       "line1": "Commencez maintenant.",

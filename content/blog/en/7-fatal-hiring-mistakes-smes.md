@@ -12,7 +12,7 @@ draft: false
 
 A bad hire doesn't always show up immediately. Sometimes it's a resignation at the end of the probation period. Sometimes it's quiet disengagement for six months before things implode. Sometimes it's simply a role that stays vacant too long while everyone else scrambles to cope.
 
-In every case, the cost is real. According to CIPD and Deloitte research, a failed hire costs between **one and three times the annual salary** of the role — once you factor in employer costs, HR time, lost productivity and team disruption.
+In every case, the cost is real. According to CIPD and Deloitte research, [a failed hire costs](/blog/cout-recrutement-rate) between **one and three times the annual salary** of the role — once you factor in employer costs, HR time, lost productivity and team disruption.
 
 What's striking is that most of these failures were preventable. Not with miracle tools or complex processes — but by avoiding well-documented, endlessly repeated mistakes.
 
@@ -36,7 +36,7 @@ Here are seven of them.
 
 **The classic scenario**: you take last year's job description (or one from a competitor), swap in the company name, and post it. Done in ten minutes.
 
-**What it costs**: a generic job ad attracts generic applications. Worse — it puts off strong candidates, who read it as a signal of disorganisation. According to LinkedIn, **72% of candidates** read the job ad carefully to assess company culture before they apply.
+**What it costs**: a [generic job ad](/blog/rediger-offre-emploi-2027) attracts generic applications. Worse — it puts off strong candidates, who read it as a signal of disorganisation. According to LinkedIn, **72% of candidates** read the job ad carefully to assess company culture before they apply.
 
 **The fix**: write every job ad as a sales argument. Answer the questions a strong candidate is actually asking: why this role exists, what they'll accomplish, how they'll be onboarded, what makes your company different. Thirty minutes well spent on a job ad makes a real difference.
 
@@ -53,7 +53,7 @@ Here are seven of them.
 **The fix**: establish non-negotiable minimum standards:
 - Automatic acknowledgement for every application (your ATS can handle this)
 - Maximum 72-hour response time after each interview
-- A personalised rejection email (even a short one) for every candidate who came in for an interview
+- A [personalised rejection email](/blog/recruitment-email-templates) (even a short one) for every candidate who came in for an interview
 
 These three simple measures put you ahead of 90% of your competitors as an employer.
 
@@ -65,7 +65,7 @@ These three simple measures put you ahead of 90% of your competitors as an emplo
 
 **What it costs**: beyond the cost of a failed hire, this bias creates team homogeneity that undermines resilience and creativity. McKinsey research shows that diverse teams outperform their peers by **35%** over the long term.
 
-**The fix**: define your selection criteria before interviews — not after. List the 3 to 5 non-negotiable competencies and assess every candidate against those criteria, independently of the "general impression." Structured interviews are your best defence against this bias.
+**The fix**: define your selection criteria before interviews — not after. List the 3 to 5 non-negotiable competencies and assess every candidate against those criteria, independently of the "general impression." [Structured interviews](/blog/structured-vs-unstructured-interviews) are your best defence against this bias.
 
 ---
 
@@ -85,7 +85,7 @@ These three simple measures put you ahead of 90% of your competitors as an emplo
 
 **The classic scenario**: the candidate signs. They arrive on Monday, and discover their workstation isn't set up, their manager is travelling, and their first-week plan is summed up in one sentence: "You'll figure it out — we're a friendly bunch here."
 
-**What it costs**: according to BambooHR research, **30% of new hires** leave within the first 90 days. The number one reason cited? Inadequate onboarding. And every departure during probation resets the clock, with a full new hire cost to absorb.
+**What it costs**: according to BambooHR research, **30% of new hires** leave within the first 90 days. The number one reason cited? [Inadequate onboarding](/blog/onboarding-abandon-silencieux). And every departure during probation resets the clock, with a full new hire cost to absorb.
 
 **The fix**: onboarding starts before day one (contract, access, equipment) and runs for a minimum of 90 days. Plan for:
 

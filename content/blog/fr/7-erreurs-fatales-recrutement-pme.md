@@ -12,7 +12,7 @@ draft: false
 
 Un recrutement raté ne se voit pas toujours immédiatement. Parfois, c'est un départ en fin de période d'essai. Parfois, c'est une démission silencieuse pendant 6 mois avant d'exploser au mauvais moment. Parfois, c'est simplement un poste qui reste vacant trop longtemps pendant qu'on se débrouille.
 
-Dans tous les cas, le coût est réel. Selon les études APEC et Deloitte, un recrutement raté coûte entre **une et trois fois le salaire annuel du poste** concerné, une fois que l'on compte les charges, le temps RH, la perte de productivité et la désorganisation.
+Dans tous les cas, le coût est réel. Selon les études APEC et Deloitte, [un recrutement raté coûte](/blog/cout-recrutement-rate) entre **une et trois fois le salaire annuel du poste** concerné, une fois que l'on compte les charges, le temps RH, la perte de productivité et la désorganisation.
 
 Ce qui est frappant, c'est que la plupart de ces recrutements ratés auraient pu être évités. Pas avec des outils miracles ou des processus complexes — mais en évitant des erreurs répétées, documentées, et pourtant très communes.
 
@@ -36,7 +36,7 @@ En voici sept.
 
 **Le scénario classique** : vous prenez la fiche de poste de l'année dernière (ou celle d'un concurrent), vous changez le nom de l'entreprise, et vous publiez. En 10 minutes, c'est fait.
 
-**Ce que ça coûte** : une offre générique attire des candidatures génériques. Et pire — elle repousse les bons profils, qui la perçoivent comme un signal de désorganisation. Selon LinkedIn, **72 % des candidats** lisent attentivement l'offre pour évaluer la culture de l'entreprise avant de postuler.
+**Ce que ça coûte** : une [offre générique](/blog/rediger-offre-emploi-2027) attire des candidatures génériques. Et pire — elle repousse les bons profils, qui la perçoivent comme un signal de désorganisation. Selon LinkedIn, **72 % des candidats** lisent attentivement l'offre pour évaluer la culture de l'entreprise avant de postuler.
 
 **La solution** : rédigez chaque offre comme un argument commercial. Répondez aux questions que le bon candidat se pose : pourquoi ce poste existe, ce qu'il pourra accomplir, comment il sera intégré, ce qui rend votre entreprise différente. 30 minutes bien investies sur une offre font une vraie différence.
 
@@ -48,7 +48,7 @@ En voici sept.
 
 **Le scénario classique** : vous recevez 80 candidatures, vous en lisez 15, vous contactez 5, et les 75 autres n'ont jamais de réponse. Deux semaines passent sans nouvelles pour les candidats convoqués. Les retours après entretien sont vagues ou absents.
 
-**Ce que ça coûte** : 45 % des candidats sans réponse partagent leur expérience négative (Talent Board, 2025). Dans une PME locale ou régionale, votre réputation employeur se construit sur ces micro-interactions. Votre prochain bon candidat a peut-être entendu parler de vous par quelqu'un que vous avez ignoré.
+**Ce que ça coûte** : 45 % des [candidats sans réponse](/blog/experience-candidat) partagent leur expérience négative (Talent Board, 2025). Dans une PME locale ou régionale, votre réputation employeur se construit sur ces micro-interactions. Votre prochain bon candidat a peut-être entendu parler de vous par quelqu'un que vous avez ignoré.
 
 **La solution** : instaurez des standards minimaux non négociables :
 - Accusé de réception automatique à chaque candidature (votre ATS peut le faire)
@@ -85,7 +85,7 @@ Ces 3 mesures simples vous différencient de 90 % de vos concurrents en tant qu'
 
 **Le scénario classique** : le candidat signe, arrive le lundi, et découvre que son poste de travail n'est pas prêt, que son manager est en déplacement, et que son programme pour la première semaine tient en une phrase : "Tu vas te débrouiller, tu verras, on est sympas ici."
 
-**Ce que ça coûte** : selon une étude BambooHR, **30 % des nouvelles recrues** quittent leur emploi dans les 90 premiers jours. La première cause citée ? Un onboarding insuffisant. Et chaque départ en période d'essai vous remet à zéro, avec le coût d'un nouveau recrutement à absorber.
+**Ce que ça coûte** : selon une étude BambooHR, **30 % des nouvelles recrues** quittent leur emploi dans les 90 premiers jours. La première cause citée ? Un [onboarding insuffisant](/blog/onboarding-abandon-silencieux). Et chaque départ en période d'essai vous remet à zéro, avec le coût d'un nouveau recrutement à absorber.
 
 **La solution** : l'onboarding commence avant le premier jour (contrat, accès, matériel) et se prolonge sur 90 jours minimum. Prévoyez :
 
@@ -100,7 +100,7 @@ Un onboarding structuré divise par 2 à 3 le risque de départ précoce. C'est 
 
 ## Erreur #7 : Ne pas mesurer ses recrutements
 
-**Le scénario classique** : vous recrutez, parfois bien, parfois mal. Mais vous ne savez pas précisément d'où viennent vos meilleurs candidats, quel jobboard génère les profils les plus pertinents, quel est votre délai moyen, ni quel est votre taux d'échec sur les périodes d'essai.
+**Le scénario classique** : vous recrutez, parfois bien, parfois mal. Mais vous ne savez pas précisément d'où viennent vos meilleurs candidats, quel jobboard génère les profils les plus pertinents, quel est [votre délai moyen](/blog/tableau-bord-recrutement-pme), ni quel est votre taux d'échec sur les périodes d'essai.
 
 **Ce que ça coûte** : sans données, vous répétez les mêmes erreurs sans le savoir. Vous continuez à payer pour un jobboard qui ne génère que des candidatures non pertinentes. Vous ne détectez pas les schémas d'échec récurrents dans vos entretiens. Vous ne progressez pas.
 

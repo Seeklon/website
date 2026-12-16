@@ -15,6 +15,7 @@ const steps = [
   { key: 'sort', id: 'tri-cv', image: 'candidatures', guide: 'tri-cv-ia-2027' },
   { key: 'prepare', id: 'entretien', image: 'entretien', guide: 'entretien-structure-vs-non-structure' },
 ]
+const atsGuide = 'ats-pour-pme'
 const linkClass = 'inline-flex min-h-11 items-center text-base text-azure-deep underline underline-offset-4 hover:text-ink'
 const sectionClass = 'mx-auto max-w-[1440px] px-6 pt-24 md:px-10 md:pt-[180px] xl:px-20'
 const headingClass = 'text-balance text-[clamp(2.25rem,1.2rem+3.4vw,4rem)] font-medium leading-[1.04] tracking-[-0.04em]'
@@ -66,6 +67,7 @@ export default async function ProductPage({ params }: Props) {
     inLanguage: 'fr',
   }
   const comparison = t.raw('comparison') as { task: string; manual: string; seeklon: string }[]
+  const atsHref = articleLanguagePaths(atsGuide, 'fr')[locale]
   const questions = t.raw('faq') as { q: string; a: string }[]
 
   return (
@@ -169,6 +171,11 @@ export default async function ProductPage({ params }: Props) {
               ))}
             </tbody>
           </table>
+          {atsHref && (
+            <p className="border-t border-[#DDDBD5] py-3">
+              <Link href={atsHref} className={linkClass}>{t('switchGuide')}</Link>
+            </p>
+          )}
         </div>
       </section>
 

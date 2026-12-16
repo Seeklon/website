@@ -10,7 +10,7 @@ draft: false
 
 # Checklist recrutement avant les congés : sécuriser vos postes ouverts en 10 jours
 
-Les congés d’été ne posent pas problème quand les recrutements sont sous contrôle. Ils deviennent dangereux quand tout est flou : postes ouverts sans priorité, candidats sans réponse, managers absents, budgets non validés, entretiens repoussés.
+Les congés d’été ne posent pas problème quand les recrutements sont sous contrôle. Ils deviennent dangereux quand tout est flou : postes ouverts sans priorité, [candidats sans réponse](/blog/experience-candidat), managers absents, budgets non validés, entretiens repoussés.
 
 La bonne nouvelle : il n’est pas nécessaire de tout refaire. En dix jours, vous pouvez sécuriser l’essentiel et éviter que vos recrutements ne se bloquent pendant six semaines.
 
@@ -120,7 +120,7 @@ Ces messages doivent être humains, courts et précis. L’automatisation ne doi
 
 Avant de partir, supprimez les ambiguïtés. Un candidat ne doit pas rester indéfiniment dans une étape « à revoir ».
 
-Pour chaque profil, choisissez une action : avancer, refuser, relancer, mettre en vivier ou attendre une date précise.
+Pour chaque profil, choisissez une action : avancer, refuser, relancer, [mettre en vivier](/blog/creer-vivier-candidats-avant-septembre) ou attendre une date précise.
 
 Cette discipline vous évite de revenir en septembre avec une pile de candidatures impossibles à interpréter.
 
@@ -132,7 +132,7 @@ Notez les actions à lancer dès votre retour : candidats à rappeler, offres à
 
 Cette liste doit être simple et exploitable. Si elle nécessite une heure pour être comprise, elle ne servira à rien.
 
-L’idéal est de programmer les rappels dans votre ATS ou votre outil de gestion pour ne pas dépendre de votre mémoire.
+L’idéal est de programmer les rappels dans [votre ATS](/blog/ats-pour-pme) ou votre outil de gestion pour ne pas dépendre de votre mémoire.
 
 ---
 
