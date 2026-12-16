@@ -187,5 +187,3 @@ Il n'y a pas de bonne ou mauvaise réponse sur le mode de travail à proposer. T
 Ce qui compte, c'est d'être clair, cohérent, et de tenir ce que vous promettez. Un candidat qui découvre après son arrivée que le "2 jours remote" promis n'existe pas en pratique sera un collaborateur désengagé — et un ambassadeur négatif de votre marque employeur.
 
 > La flexibilité est un avantage compétitif. Mais seulement si elle est réelle et bien communiquée.
-
-Vous cherchez à gérer des candidatures de toute la France pour des postes hybrides ou remote ? [Découvrez Seeklon](/contact) et voyez comment notre ATS centralise votre recrutement quel que soit le mode de travail proposé.

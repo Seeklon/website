@@ -97,5 +97,3 @@ Un alternant bien accueilli gagne plus vite en autonomie. Un alternant livré à
 Recruter un alternant en fin d’été est possible si vous êtes clair, rapide et réaliste. L’enjeu n’est pas de trouver le profil parfait, mais le bon potentiel pour votre contexte.
 
 Si vous structurez le besoin et réduisez les délais, vous pouvez encore réussir votre recrutement avant la rentrée.
-
-Vous voulez suivre vos candidatures alternance sans perdre les échanges avec écoles et candidats ? [Découvrez Seeklon](/contact) et centralisez votre processus dans un ATS simple.

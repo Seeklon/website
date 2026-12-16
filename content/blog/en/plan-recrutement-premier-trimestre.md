@@ -1,15 +1,14 @@
 ---
-title: "A Q1 2027 hiring plan for small businesses"
+title: "January 2027 hiring checklist and Q1 recruitment plan"
 date: "2026-12-09"
+updatedDate: "2026-12-16"
 category: "Recruitment Tips"
-excerpt: "Build a Q1 2027 hiring plan with a January approval checklist, a hiring timeline and a March review template for small teams."
+excerpt: "Plan backwards from a March start date. Use a January checklist, a copyable opening decision and a Q1 hiring plan for small teams."
 coverImage: "/logo.png"
 draft: false
 ---
 
-A Q1 hiring plan starts with the roles your team can afford to open, when each person needs to start, and who can make the decision. Use January to approve roles and reserve interview time, February to run the searches you can support, and March to close offers and decide what carries into Q2.
-
-The examples below suit a small employer where the hiring manager still runs day-to-day operations. Treat the dates as planning assumptions you can adjust to local availability and notice periods.
+For a **30 March 2027 start**, begin the brief on **12 January** if preparation, hiring and notice will take eleven weeks. Four extra weeks of notice would move that date to 15 December. Run the calculation for each vacancy before promising the team a start date.
 
 ## January — agree which roles get an opening date
 
@@ -22,6 +21,28 @@ Put every proposed role into one table. Ask each manager what work will remain u
 | Additional sales hire | Q2 2027 | Draft the role and review it in March | Sales lead confirms the pipeline and budget |
 
 A ready-to-open role has a named decision-maker, an approved pay range and clear working arrangements. It also has up to a handful of requirements you can assess in an interview. Use a separate status for roles still awaiting budget so they stay visible in the plan.
+
+## Prepare your first opening in the week of 4 January
+
+In this example, the support lead handles applications as well as running the team. A colleague needs to be able to cover for her if a customer incident takes up the day. Adjust these dates for local holidays.
+
+- **Monday 4 January.** The director ranks vacancies by the work that would go uncovered in March and confirms the [budget for the first hire](/blog/budget-recrutement-2027).
+- **Tuesday 5 January.** The support lead checks shift times, office attendance and skills needed on day one.
+- **Wednesday 6 January.** She books interview and decision slots with her deputy.
+- **Thursday 7 January.** They take a fictional application from receipt to invitation, checking who has access.
+- **Friday 8 January.** The director confirms when the brief can start or sets a date for the missing approval.
+
+Copy this record for each vacancy. If you postpone a role, leave the team with a review date.
+
+```text
+Role and work to cover:
+Target start and temporary cover:
+Budget and pay range approved by:
+Hiring lead and authorised deputy:
+Interview and decision slots:
+Date of first update to applicants:
+Open or defer, reason and next review:
+```
 
 ## Work back from the target start date
 

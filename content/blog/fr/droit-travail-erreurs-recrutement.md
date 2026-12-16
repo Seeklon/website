@@ -158,5 +158,3 @@ Ces 10 erreurs peuvent sembler intimidantes. En réalité, la plupart se réduis
 Un processus de recrutement structuré — avec un outil adapté — intègre naturellement ces bonnes pratiques sans effort supplémentaire de votre part.
 
 > La conformité n'est pas une contrainte qui s'oppose au bon recrutement. C'est une discipline qui le renforce.
-
-Vous souhaitez un processus conforme et structuré dès la première offre publiée ? [Découvrez Seeklon](/contact) — RGPD natif, traçabilité des décisions, et guides de recrutement conformes aux obligations légales françaises.

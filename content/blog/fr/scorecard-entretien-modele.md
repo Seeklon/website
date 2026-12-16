@@ -93,5 +93,3 @@ Le débrief devient plus factuel et moins dépendant du ressenti.
 Une scorecard d’entretien n’a pas besoin d’être complexe. Elle doit simplement aider l’équipe à évaluer les bons critères, de la même façon, pour tous les candidats.
 
 C’est l’un des moyens les plus simples de réduire les biais et d’améliorer la qualité de décision.
-
-Vous voulez structurer vos entretiens et centraliser les évaluations candidat ? [Découvrez Seeklon](/contact) et suivez vos scorecards directement dans votre processus de recrutement.

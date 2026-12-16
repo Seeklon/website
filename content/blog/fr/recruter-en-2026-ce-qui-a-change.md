@@ -46,7 +46,7 @@ L'IA ne remplace pas le jugement humain dans le recrutement. Elle automatise les
 
 Les PME qui adoptent ces outils gagnent en vitesse et en qualité simultanément. Celles qui ne le font pas voient leur délai de recrutement s'allonger pendant que leurs concurrents s'améliorent.
 
-> Des outils comme Seeklon utilisent l'analyse sémantique pour identifier les candidats les plus pertinents parmi des centaines de candidatures — en quelques secondes, et sans biais lié à la mise en forme du CV.
+> Relisez le CV original avant de décider. Une erreur de lecture peut masquer une compétence utile.
 
 ---
 
@@ -120,5 +120,3 @@ La bonne nouvelle : les outils pour s'adapter existent, sont accessibles, et ne 
 - Outils RH qui automatisent les tâches à faible valeur ajoutée
 
 Le recrutement de 2026 n'est pas plus compliqué que celui de 2020. Il est juste plus exigeant — pour les employeurs autant que pour les candidats.
-
-Vous voulez adapter votre processus aux standards de 2026 sans repartir de zéro ? [Découvrez Seeklon](/contact) et voyez comment notre ATS intègre les meilleures pratiques actuelles dès la première offre publiée.

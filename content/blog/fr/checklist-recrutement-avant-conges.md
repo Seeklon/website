@@ -149,5 +149,3 @@ Un recrutement sécurisé est un recrutement dont chacun connaît la prochaine �
 Les dix jours avant les congés sont décisifs. Ils ne servent pas à tout terminer, mais à éviter que les recrutements ne s’arrêtent par manque de clarté.
 
 Si vous clarifiez les priorités, relancez les candidats et bloquez les décisions clés, vous reprenez la main sur votre calendrier.
-
-Vous voulez préparer vos recrutements avant les congés sans multiplier les fichiers et les emails ? [Découvrez Seeklon](/contact) et pilotez vos postes ouverts depuis un seul ATS.

@@ -1,15 +1,18 @@
 ---
-title: "Time to hire in the UK in 2027: benchmarks and a worked example"
+title: "UK time to hire in 2027 and how to calculate it"
 date: "2026-12-09"
 edition: "2027"
 previousEditionSlug: "hiring-time-benchmark-2026"
+updatedDate: "2026-12-16"
 category: "Recruitment Tips"
-excerpt: "Plan 2027 UK hiring using a published time-to-hire benchmark, a worked example and a practical way to measure time to fill by role."
+excerpt: "Compare UK hiring times with your own vacancies. Work out time to hire, time to fill and days until the new starter arrives using one January example."
 coverImage: "/logo.png"
 draft: false
 ---
 
-If you are planning a UK hire for Q1 2027, start with a published comparison point and your own hiring history. **SmartRecruiters reported a median UK time to hire of 40 days in its 2025 benchmark**, which examined 8.9 million UK job applications from the vendor’s recruitment data. Use it as a reference for that sample, then build your delivery plan from comparable roles at your organisation. [SmartRecruiters – United Kingdom Benchmark Recruiting Metrics 2025](https://www.smartrecruiters.com/resources/article/united-kingdom-benchmark-recruiting-metrics/)
+A candidate who applies on 18 January and accepts on 1 February has a **time to hire of 14 calendar days**. If the role opened on 11 January and the person starts on 1 March, the team waits 49 days for cover. Use both measures when planning a UK hire in 2027.
+
+For context, SmartRecruiters reported a median UK time to hire of **40 days** in its 2025 benchmark of 8.9 million applications. Compare the dates and population behind that measure with your own before using it to set a target. [SmartRecruiters – United Kingdom Benchmark Recruiting Metrics 2025](https://www.smartrecruiters.com/resources/article/united-kingdom-benchmark-recruiting-metrics/)
 
 ## Which hiring benchmark should an SME use?
 
@@ -60,3 +63,9 @@ Use one row per eventual hire. Separate hires made from the same advert if their
 | Developer, worked example | 11 Jan 2027 | 18 Jan 2027 | 1 Feb 2027 | 1 Mar 2027 | Technical assessment scheduling |
 
 Add an owner and an action date to every open role. At your March review, use the tracker alongside the [2027 recruitment budget](/blog/budget-recrutement-2027). You can then see whether spending and scheduling address the same hiring bottleneck.
+
+## What if the start date changes?
+
+If the developer in this example can only join on 15 March, time to hire stays at 14 days. The business now needs cover for **63 days** from approval. Assign temporary responsibilities and update the [Q1 hiring plan](/blog/plan-recrutement-premier-trimestre).
+
+If the delay is in selection, [see how Seeklon tracks applications by stage](/product#demo-video) and look for the applications waiting for your decision.

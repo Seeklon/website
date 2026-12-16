@@ -91,5 +91,3 @@ Si personne ne sait répondre, l’offre risque d’être faible.
 Un intake meeting bien mené peut économiser plusieurs semaines. Il évite les annonces imprécises, les retours contradictoires et les attentes irréalistes.
 
 Avant de chercher le bon candidat, assurez-vous que l’entreprise sait vraiment ce qu’elle cherche.
-
-Vous voulez structurer vos briefs de poste et suivre les validations manager ? [Découvrez Seeklon](/contact) et pilotez vos recrutements avec un ATS collaboratif.

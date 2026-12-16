@@ -1,15 +1,16 @@
 ---
-title: "Budget recrutement 2027 pour PME et modèle de coût par embauche"
+title: "Budget recrutement 2027 pour PME avec modèle de calcul"
 date: "2026-12-09"
 edition: "2027"
 previousEditionSlug: "budget-recrutement-2026"
+updatedDate: "2026-12-16"
 category: "Conseils Recrutement"
-excerpt: "Chiffrez votre budget recrutement 2027, poste par poste. Modèle de coût par embauche, exemple PME en euros et calendrier de dépenses pour le premier trimestre."
+excerpt: "Calculez le coût par embauche et la trésorerie à prévoir. Exemple chiffré sur six postes, comparaison avec ou sans cabinet et modèle de budget à copier."
 coverImage: "/logo.png"
 draft: false
 ---
 
-Pour préparer votre budget recrutement 2027, cumulez les dépenses externes et le temps de l’équipe, puis divisez par le nombre d’embauches prévues. Calculez aussi les décaissements par mois pour savoir ce que vous devrez payer au premier trimestre. Le budget d’une recherche en direct et celui d’un mandat en cabinet gagnent à être visibles dès le départ.
+**Budget de recrutement = dépenses externes + coût du temps interne.** Dans l’exemple fictif de cette PME, six embauches représentent 18 460 € de ressources, dont 13 600 € à verser hors temps interne. Pour préparer janvier, inscrivez chaque paiement au mois où il sera dû.
 
 ## Quelles dépenses prévoir par recrutement ?
 
@@ -59,6 +60,17 @@ Pour un recrutement en cours, un canal coûtant 180 € qui a fourni trois candi
 |---|---|---|---|---|---|---|
 | Responsable commercial – exemple | 29/03/2027 | 900 € | 16 h à 45 € | 300 € | 15/02/2027 | En cours |
 
+Voici une ligne de calcul à coller dans la cellule A1 d’un tableur. Les colonnes sont séparées par des tabulations. Remplacez les quatre premières valeurs et gardez un nombre d’embauches supérieur à zéro.
+
+```text
+Embauches prévues	Dépenses hors temps interne (€)	Heures totales	Coût horaire (€)	Budget (€)	Coût par embauche (€)
+6	13600	108	45	=B2+C2*D2	=E2/A2
+```
+
+Si personne n’est embauché, indiquez le total dépensé et laissez le coût par embauche vide. Pour plusieurs coûts horaires, calculez le coût de chaque intervenant séparément puis additionnez-les.
+
 Ajoutez un onglet pour les dépenses partagées et un responsable par ligne. Avant de signer un mandat, comparez le coût total, la capacité de l’équipe à sourcer les candidats et la date de prise de poste attendue.
 
 Pour compléter votre modèle, retrouvez les [critères de choix d’un ATS pour PME](/blog/ats-pour-pme), le [calcul du délai de recrutement](/blog/delai-recrutement-france-2027) et le [comparatif des sites d’emploi](/blog/comparatif-sites-emploi-2027).
+
+Pour chiffrer la ligne logiciel, [consultez les conditions et tarifs de Seeklon](/pricing) et distinguez le coût de l’outil du temps nécessaire pour le prendre en main.

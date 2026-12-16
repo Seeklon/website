@@ -7,6 +7,7 @@ export default function FranceSaaSBadge() {
       title="Profil du SaaS seeklon sur FranceSaaS.fr"
     >
       <img
+        loading="lazy"
         src="https://francesaas.fr/badge-francesaas.svg"
         alt="Badge FranceSaaS"
         width={200}

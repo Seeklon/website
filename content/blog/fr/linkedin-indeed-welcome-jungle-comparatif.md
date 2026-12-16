@@ -184,23 +184,6 @@ Les recrutements de cadres et ingénieurs, en particulier dans les secteurs trad
 
 ---
 
-## La vraie bonne stratégie : le mix de canaux
+## Comment comparer les canaux ?
 
-La plateforme idéale n'existe pas. La stratégie gagnante en 2026, c'est la **multidiffusion ciblée** : publier sur 4 à 6 plateformes pertinentes simultanément, en adaptant légèrement le message si nécessaire.
-
-Les avantages :
-- Plus de visibilité = plus de candidatures = meilleur vivier pour choisir
-- Vous atteignez des candidats actifs ET passifs
-- Vous réduisez le risque de dépendance à un seul canal qui peut tomber en panne
-
-La difficulté : gérer plusieurs publications et plusieurs boîtes de réception de candidatures séparées est très chronophage. C'est précisément pour ça qu'un ATS avec multidiffusion automatique change la donne : une offre rédigée, publiée partout en un clic, toutes les candidatures centralisées en un seul endroit.
-
----
-
-## Conclusion : diversifiez, centralisez, mesurez
-
-Le choix des plateformes est une décision stratégique — pas une question de budget seul. Un euro investi sur la bonne plateforme pour le bon profil vaut dix fois plus qu'un euro gaspillé sur un canal inadapté.
-
-La clé : diversifier vos canaux, centraliser vos candidatures, et mesurer ce qui fonctionne pour votre entreprise. Les données de vos précédents recrutements sont votre meilleur guide pour les suivants.
-
-Vous voulez publier en un clic sur toutes les plateformes et recevoir toutes les candidatures dans un seul espace ? [Découvrez Seeklon](/contact) et sa multidiffusion intelligente sur 50+ jobboards — pour gagner du temps et ne manquer aucun bon profil.
+Tenez un [relevé de diffusion](/blog/multidiffusion-offres) avec le coût, les dossiers reçus et les entretiens attribués à chaque canal. Quand un site impose son formulaire, désignez une personne pour y relever les candidatures. Comparez les résultats sur le même poste et la même période avant de prolonger une annonce payante.

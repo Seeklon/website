@@ -3,33 +3,13 @@ title: "Expérience candidat : le guide ultime pour booster votre marque employe
 date: "2026-02-16"
 publishDate: "2026-02-16"
 category: "Marque Employeur"
-excerpt: "72% des candidats partagent une mauvaise expérience de recrutement en ligne. Découvrez comment transformer chaque candidature en opportunité pour votre marque employeur."
+excerpt: "De l’accusé de réception au retour après entretien, organisez les réponses aux candidats avec des exemples de messages et un plan sur quatre semaines."
 coverImage: "/logo.png"
+updatedDate: "2026-12-16"
 draft: false
 ---
 
-Vous avez probablement déjà vécu cette situation : vous postulez à une offre d'emploi qui vous enthousiasme, vous personnalisez votre candidature, et puis... plus rien. Silence radio. Pas même un email automatique de confirmation.
-
-Ce phénomène a un nom : le **ghosting candidat**. Et il coûte cher aux entreprises qui le pratiquent.
-
-## L'expérience candidat : un enjeu business, pas RH
-
-### Les chiffres qui alertent
-
-Selon le baromètre de l'expérience candidat 2025 (Yaggo x IFOP) :
-
-- **72%** des candidats partagent une mauvaise expérience de recrutement sur les réseaux sociaux ou avec leur entourage
-- **52%** des candidats refuseraient une offre d'une entreprise qui les a mal traités, même avec un salaire supérieur
-- **1 candidat sur 3** est aussi un client ou prospect de l'entreprise
-- Le coût moyen d'une mauvaise réputation employeur : **10% de surcoût sur chaque recrutement**
-
-### Le cercle vertueux de l'expérience candidat
-
-Un candidat bien traité, même refusé, peut devenir :
-- Un **ambassadeur** qui recommande votre entreprise
-- Un **futur candidat** qui repostulera plus tard
-- Un **client** qui choisira vos produits ou services
-- Une **source de cooptation** qui vous enverra des profils qualifiés
+Une personne qui vient de postuler doit pouvoir répondre à deux questions. Qui la recontactera et quand ? Donnez un prochain point de contact même si vous n’avez pas encore de décision.
 
 ## Les 5 piliers d'une expérience candidat réussie
 
@@ -177,17 +157,6 @@ C'est contre-intuitif, mais **automatiser certaines tâches permet d'être plus 
 - Analysez les retours et identifiez les points d'amélioration
 - Itérez sur vos processus
 
-## Seeklon : l'outil qui réconcilie efficacité et humanité
+## Comment préparer le relais dans Seeklon ?
 
-Chez Seeklon, nous croyons que technologie et humanité ne s'opposent pas. Notre ATS a été conçu pour :
-
-- **Accélérer le tri** grâce à l'IA, pour répondre plus vite aux candidats
-- **Centraliser les candidatures** de tous les jobboards dans un seul pipeline
-- **Automatiser les tâches répétitives** pour libérer du temps pour l'humain
-- **Générer des guides d'entretien** pour des échanges plus qualitatifs
-
-Résultat : vous traitez chaque candidature avec l'attention qu'elle mérite, sans y passer des heures.
-
----
-
-*Vous voulez offrir une expérience candidat exceptionnelle tout en gagnant du temps ? [Découvrez Seeklon](/contact) et transformez votre processus de recrutement.*
+[Retrouvez le dossier et son étape dans Seeklon](/product#candidatures). Avant de partir en congé, indiquez à votre collègue les réponses promises. S’il attend encore un avis vendredi, il peut utiliser [un modèle de message](/blog/templates-emails-recrutement) et proposer une date de retour réaliste.

@@ -10,7 +10,7 @@ import LoginLink from '@/components/LoginLink'
 import DemoLink from '@/components/DemoLink'
 
 const LINKS = [
-  { key: 'journey', href: '/#parcours' },
+  { key: 'product', href: '/product' },
   { key: 'pricing', href: '/pricing' },
   { key: 'blog', href: '/blog' },
   { key: 'about', href: '/about' },
@@ -19,10 +19,8 @@ const LINKS = [
 // Language names are written in their own language, whatever the page locale.
 const LANGUAGE_NAMES: Record<string, string> = { fr: 'Français', en: 'English' }
 
-// `postSlugs` comes from the shell: 33 of the 49 articles exist in one language only, and
-// switching language on those used to land on a 404. Without a match, the switch falls
-// back to the other language's blog index.
-export default function HomeNav({ postSlugs }: { postSlugs?: Record<string, string[]> }) {
+export default function HomeNav({ translations }: { translations: Record<string, string> }) {
+  const footer = useTranslations('Home.footer')
   const t = useTranslations('Home.nav')
   const conversion = useTranslations('Conversion')
   const locale = useLocale()
@@ -67,29 +65,33 @@ export default function HomeNav({ postSlugs }: { postSlugs?: Record<string, stri
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
+  const article = pathname.match(/^\/blog\/([^/]+)$/)?.[1]
+  const translatedSlug = article && Object.hasOwn(translations, article) ? translations[article] : null
   const switchHref = (loc: string) => {
-    const article = pathname.match(/^\/blog\/(.+)$/)
-    if (!article) return pathname
-    return postSlugs?.[loc]?.includes(article[1]) ? pathname : '/blog'
+    const path = article && loc !== locale ? (translatedSlug ? `/blog/${translatedSlug}` : '/blog') : pathname
+    return loc === 'en' ? (path === '/' ? '/en' : `/en${path}`) : path
   }
 
   const localeSwitch = (
     <ul className="flex items-center gap-1 text-sm" aria-label={t('language')}>
       {routing.locales.map((loc) => (
         <li key={loc}>
-          <Link
+          <a
             href={switchHref(loc)}
-            locale={loc}
+            data-native-navigation
+            onClick={() => {
+              document.cookie = `NEXT_LOCALE=${loc}; Path=/; Max-Age=31536000; SameSite=Lax`
+            }}
             lang={loc}
             hrefLang={loc}
-            aria-label={LANGUAGE_NAMES[loc]}
+            aria-label={article && !translatedSlug && loc !== locale ? `Blog (${LANGUAGE_NAMES[loc]})` : LANGUAGE_NAMES[loc]}
             aria-current={loc === locale ? 'true' : undefined}
             className={`flex h-9 min-w-9 items-center justify-center rounded-lg px-1.5 uppercase transition-colors duration-150 ${
               loc === locale ? 'text-ink' : 'text-ink-faint hover:text-ink'
             }`}
           >
             {loc}
-          </Link>
+          </a>
         </li>
       ))}
     </ul>
@@ -120,7 +122,7 @@ export default function HomeNav({ postSlugs }: { postSlugs?: Record<string, stri
                       current ? 'bg-[#EEF4FF] text-ink' : 'text-ink hover:bg-azure/[0.07] hover:text-azure-deep'
                     }`}
                   >
-                    {t(key)}
+                    {key === 'product' ? footer('product') : t(key)}
                   </Link>
                 </li>
               )
@@ -179,7 +181,7 @@ export default function HomeNav({ postSlugs }: { postSlugs?: Record<string, stri
                     pathname === href ? 'bg-[#EEF4FF]' : ''
                   }`}
                 >
-                  {t(key)}
+                  {key === 'product' ? footer('product') : t(key)}
                 </Link>
               </li>
             ))}

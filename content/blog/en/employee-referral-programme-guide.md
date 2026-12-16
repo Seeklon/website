@@ -134,7 +134,7 @@ Without tracking, a referral programme becomes opaque, a source of frustration a
 - Hire date (if applicable)
 - Bonus amount and payment date
 
-Tools like Seeklon allow you to integrate referrals directly into the recruitment pipeline alongside job board applications and direct candidates. The referrer can even track the progress of their recommendation via a shared link — without accessing any confidential process data.
+Share the vacancy link with the employee. Keep the bonus record separate and restrict access to application details.
 
 ---
 
@@ -177,5 +177,3 @@ Thanks for being part of this,
 Referrals aren't a lazy shortcut. They're a structured recruitment method built on trust and evidence. In a talent market where strong profiles are scarce and in demand, activating your internal network isn't optional — it's a competitive advantage.
 
 A well-built programme, even a simple one, can fundamentally transform the quality of your hires within 12 months. At a cost well below any other channel.
-
-Want to centralise your referrals alongside other applications and track every recommendation through to the bonus? [Discover Seeklon](/contact) and see how our unified pipeline simplifies management from end to end.

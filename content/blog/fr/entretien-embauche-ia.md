@@ -94,8 +94,4 @@ L'IA prépare, l'humain décide. Le guide vous aide à poser les bonnes question
 
 L'IA ne remplace pas l'intuition du recruteur. Elle lui donne les outils pour mener des entretiens plus pertinents, plus équitables et plus efficaces.
 
-Chez Seeklon, le guide d'entretien est généré automatiquement pour chaque candidat que vous souhaitez rencontrer. Un clic, et vous êtes prêt.
-
----
-
-*Vous voulez des entretiens mieux préparés ? [Découvrez Seeklon](/contact) et ses guides d'entretien générés par IA.*
+Dans Seeklon, générez un guide à partir de l’offre et du CV, puis relisez les questions proposées avant l’entretien.

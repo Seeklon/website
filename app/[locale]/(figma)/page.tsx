@@ -29,9 +29,10 @@ export default async function HomePage({ params }: Props) {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
+    '@id': `${SITE_URL}/#organization`,
     name: 'Seeklon',
     url: SITE_URL,
-    logo: `${SITE_URL}/icon.png`,
+    logo: `${SITE_URL}/logo.png`,
     email: 'contact@seeklon.com',
     sameAs: ['https://www.linkedin.com/company/seeklon/'],
   }

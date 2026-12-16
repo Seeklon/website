@@ -19,7 +19,7 @@ export default function DemoLink({ placement, onClick, ...props }: Props) {
 
   const handleClick = (event: MouseEvent<HTMLAnchorElement>) => {
     onClick?.(event)
-    if (!canTrack()) return
+    if (event.defaultPrevented || !canTrack()) return
     const now = Date.now()
     if (now - lastClickRef.current < REPEAT_CLICK_MS) return
     lastClickRef.current = now

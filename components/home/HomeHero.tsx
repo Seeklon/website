@@ -14,12 +14,10 @@ export default function HomeHero() {
 
   return (
     <section className="px-6 pt-[136px] text-center md:pt-[180px]">
-      <h1>
+      <h1 aria-label={`${t('title')} ${accent}`}>
         <span className="block text-[clamp(4rem,2.6rem+6.1vw,8rem)] font-medium leading-[0.94] tracking-[-0.05em]">
           {t('title')}
-        </span>
-        {/* Read as one phrase; drawn letter by letter so each can arrive at speed. */}
-        <span className="sr-only"> {accent}</span>
+        </span>{' '}
         <span
           aria-hidden="true"
           className="accent-shine accent-rush mt-2.5 block font-genoid text-[clamp(3.5rem,2.3rem+5.6vw,6.5rem)] font-bold leading-none tracking-[0.03em] text-azure"

@@ -94,5 +94,3 @@ Un candidat bien préparé arrive plus serein. Un candidat serein se désiste mo
 Réduire les désistements ne dépend pas d’une clause ou d’un rappel autoritaire. Cela dépend surtout de votre capacité à rester présent, clair et cohérent après l’acceptation.
 
 Le candidat a dit oui. Votre rôle est maintenant de confirmer qu’il a fait le bon choix.
-
-Vous voulez suivre vos candidats jusqu’au premier jour sans perdre le fil ? [Découvrez Seeklon](/contact) et centralisez vos relances, étapes et échanges dans un seul ATS.

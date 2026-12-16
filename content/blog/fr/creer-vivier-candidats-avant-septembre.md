@@ -99,5 +99,3 @@ La valeur du vivier vient de cette discipline légère mais régulière.
 Créer un vivier avant septembre ne demande pas une grande équipe RH. Il faut surtout arrêter de repartir de zéro à chaque recrutement.
 
 En réactivant les bons profils, en segmentant simplement et en respectant les données candidat, vous gagnez du temps au moment où tout le marché redémarre.
-
-Vous voulez transformer vos anciennes candidatures en vrai vivier exploitable ? [Découvrez Seeklon](/contact) et organisez vos profils candidats dans un ATS pensé pour les PME.

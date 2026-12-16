@@ -125,5 +125,3 @@ These seven mistakes share one thing in common: they happen when recruitment is 
 The good news is that none of them require significant resources to fix. A clear method, a few non-negotiable standards, and the right tools are enough to fundamentally transform the quality of your hires.
 
 The real risk isn't "over-investing" in recruitment. The real risk is continuing to absorb failed hires whose cost far exceeds that of any tool or process.
-
-Want to structure your recruitment process and avoid these mistakes systematically? [Discover Seeklon](/contact) — an ATS built for SMEs that want to hire better, without complicating their day-to-day.

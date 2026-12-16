@@ -125,5 +125,3 @@ Ces 7 erreurs ont un point commun : elles surviennent quand le recrutement est t
 La bonne nouvelle, c'est qu'aucune d'entre elles ne demande des ressources considérables pour être évitée. Une méthode claire, quelques standards non négociables, et les bons outils suffisent pour transformer radicalement la qualité de vos recrutements.
 
 Le vrai risque n'est pas de "trop investir" dans le recrutement. Le vrai risque, c'est de continuer à subir des recrutements ratés dont le coût dépasse largement celui de n'importe quel outil ou processus.
-
-Vous voulez structurer votre processus de recrutement et éviter ces erreurs systématiquement ? [Découvrez Seeklon](/contact) — un ATS pensé pour les PME qui veulent recruter mieux, sans complexifier leur quotidien.

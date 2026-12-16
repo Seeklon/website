@@ -7,7 +7,12 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "sync-public-from-main": "node scripts/sync-public-from-main.js"
+    "sync-public-from-main": "node scripts/sync-public-from-main.js",
+    "seo:check": "python3 scripts/seo-check.py",
+    "typecheck": "tsc --noEmit",
+    "seo:indexnow": "node scripts/indexnow.mjs",
+    "seo:test": "node --test scripts/indexnow.test.mjs",
+    "seo:browser": "node scripts/seo-browser.cjs"
   },
   "dependencies": {
     "@tailwindcss/typography": "^0.5.10",

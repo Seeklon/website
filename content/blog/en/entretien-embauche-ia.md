@@ -94,8 +94,4 @@ AI prepares, humans decide. The guide helps you ask the right questions, but you
 
 AI doesn't replace the recruiter's intuition. It gives them the tools to run more relevant, fair, and effective interviews.
 
-At Seeklon, the interview guide is generated automatically for every candidate you want to meet. One click, and you're ready.
-
----
-
-*Want better-prepared interviews? [Discover Seeklon](/contact) and its AI-generated interview guides.*
+In Seeklon, generate a guide from the job and CV, then review the proposed questions before the interview.

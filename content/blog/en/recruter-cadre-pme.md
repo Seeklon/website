@@ -1,13 +1,14 @@
 ---
-title: "How to hire for a cadre role in France as an SME in 2027"
+title: "Hiring for a cadre role in France as a small business"
 date: "2026-12-09"
+updatedDate: "2026-12-16"
 category: "Recruitment Tips"
-excerpt: "Define a cadre role, compare Apec, direct sourcing and agencies, and assess candidates using a worked example for a small business hiring in France."
+excerpt: "Choose between Apec, direct outreach and an agency for a French cadre vacancy. Use an operations manager brief, outreach email and interview exercise."
 coverImage: "/logo.png"
 draft: false
 ---
 
-When hiring for a *cadre* role in France, start by defining what the new person will own and which decisions they can make. This guide focuses on hiring team leads and experienced specialists at small companies in 2027. For an open search, test one channel that can generate applications and one route for directly approaching candidates. Agree on a review date and the circumstances that would justify bringing in an agency.
+When hiring for a *cadre* role in France, first name a decision you will delegate. “Reschedule shifts when a customer order runs late” tells applicants more than “lead operations”. Try an advert and direct outreach if you can share the brief publicly and reach relevant people. Consider a specialist agency early for a confidential replacement.
 
 ## Write a one-page brief for the role
 
@@ -36,6 +37,25 @@ Apec’s 2026 study reported that **84%** of surveyed private-sector companies w
 
 For the example operations role, post a clear advert on a channel relevant to the position and contact a small group of candidates with comparable experience. Explain the decision-making authority, location and compensation range before asking about interview availability.
 
+## A first outreach email for an operations manager
+
+Personalise the opening with relevant professional experience. When contacting someone who has not applied, check how you can use the contact details and provide the required privacy information at first contact.
+
+```text
+Subject: Operations manager in [city] at [company]
+
+Hi [first name],
+
+I saw your work on [specific task] on [source]. We’re looking for someone to lead a team of eight and improve the way we handle delayed orders.
+
+You would set production priorities and propose investments to the director. The role involves [attendance and travel] with a salary range of [approved range].
+
+Would you be open to a call on [date]? If you would prefer no further contact, just let me know by replying here.
+
+[Signature and work contact details]
+[Privacy information and individual rights]
+```
+
 ## Review progress before increasing spend
 
 An initial review after ten working days could work for this example. Set your review date according to the time you can give to sourcing and how soon the role needs to be filled.
@@ -52,4 +72,4 @@ Use the same core questions and a short case study for each candidate. For the o
 
 Have interviewers write their observations before the decision meeting. An observation such as “checks available capacity and agrees delivery dates with the customer team” gives you specific evidence to compare. Tell each candidate when they will hear from you and who will contact them. [Guide to structured interviews](/blog/structured-vs-unstructured-interviews)
 
-If your hiring team needs a shared way to organise applications and prepare interviews, [see the Seeklon recruitment workflow](/product).
+Before meeting the finalists, [see how to prepare an interview in Seeklon](/product#entretien) and check which points in the brief still need evidence.

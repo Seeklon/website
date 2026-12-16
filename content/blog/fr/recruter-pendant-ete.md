@@ -122,5 +122,3 @@ Autrement dit, ne laissez pas septembre devenir le mois où l’on redécouvre l
 Recruter pendant l’été demande plus de discipline, pas plus d’effort. Les PME qui gagnent du temps sont celles qui clarifient les validations, raccourcissent les étapes et communiquent régulièrement avec les candidats.
 
 Le risque n’est pas que les candidats partent en vacances. Le vrai risque est de laisser votre processus partir en vacances avec eux.
-
-Vous voulez garder vos recrutements actifs même pendant les congés ? [Découvrez Seeklon](/contact) et centralisez vos candidatures, relances et validations dans un seul ATS.

@@ -159,5 +159,3 @@ These 10 mistakes might seem daunting. In reality, most come down to a few simpl
 A structured recruitment process — with the right tool — naturally incorporates these good practices without extra effort on your part.
 
 > Compliance isn't in tension with good recruitment. It's a discipline that strengthens it.
-
-Want a compliant, structured process from the very first job you post? [Discover Seeklon](/contact) — built-in GDPR compliance, decision traceability, and recruitment guides aligned with legal best practice.

@@ -93,5 +93,3 @@ Elle renforce aussi la cohérence avec vos discours sur la confiance, l’équit
 En 2026, ne pas afficher de rémunération devient de plus en plus difficile à justifier, surtout pour les postes où le marché est tendu.
 
 La bonne approche n’est pas de publier n’importe quel chiffre. C’est de définir une fourchette honnête, cohérente et utile au candidat.
-
-Vous voulez améliorer la performance de vos offres et suivre les candidatures par canal ? [Découvrez Seeklon](/contact) et pilotez vos recrutements depuis un ATS simple pour PME.

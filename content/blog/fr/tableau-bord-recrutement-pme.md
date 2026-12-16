@@ -99,5 +99,3 @@ Ces retours révèlent souvent des irritants invisibles en interne.
 Un bon tableau de bord recrutement ne doit pas devenir une usine à gaz. Il doit vous aider à voir vite ce qui fonctionne, ce qui bloque et ce qui coûte trop cher.
 
 Commencez avec ces huit KPI, suivez-les chaque mois, et améliorez un point à la fois.
-
-Vous voulez piloter vos recrutements avec des données simples et actionnables ? [Découvrez Seeklon](/contact) et centralisez vos candidatures, étapes et indicateurs dans un seul ATS.

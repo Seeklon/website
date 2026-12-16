@@ -134,7 +134,7 @@ Sans suivi, un programme de cooptation devient opaque, source de frustrations et
 - Date d'embauche (si applicable)
 - Montant et date de versement de la prime
 
-Des outils comme Seeklon permettent d'intégrer les cooptations directement dans le pipeline de recrutement, aux côtés des candidatures spontanées et des candidats issus des jobboards. Le cooptant peut même suivre l'avancement de sa recommandation via un lien partagé — sans avoir accès aux données confidentielles du processus.
+Transmettez le lien de l’offre au salarié. Tenez le relevé des primes à part et réservez l’accès aux dossiers aux personnes habilitées.
 
 ---
 
@@ -177,5 +177,3 @@ Merci de faire partie de cette aventure,
 La cooptation n'est pas un raccourci paresseux. C'est une méthode de recrutement structurée, fondée sur la confiance et les données. Dans un marché du travail où les bons profils sont rares et sollicités, activer votre réseau interne n'est pas une option — c'est un avantage compétitif.
 
 Un programme bien construit, même simple, peut transformer profondément la qualité de vos recrutements en 12 mois. Le tout pour un coût bien inférieur à n'importe quel autre canal.
-
-Vous voulez centraliser vos cooptations avec vos autres candidatures et suivre chaque recommandation jusqu'à la prime ? [Découvrez Seeklon](/contact) et voyez comment notre pipeline unifié simplifie la gestion de bout en bout.

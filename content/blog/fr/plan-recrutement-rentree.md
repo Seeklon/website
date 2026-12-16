@@ -87,5 +87,3 @@ Ces chiffres vous aideront à réagir avant octobre si un recrutement bloque.
 Un bon plan de rentrée ne doit pas être compliqué. Il doit clarifier les priorités, nettoyer l’existant, aligner les managers et relancer les bons candidats.
 
 La rentrée ne se subit pas. Elle se prépare.
-
-Vous voulez transformer septembre en mois de décision plutôt qu’en mois de reprise chaotique ? [Découvrez Seeklon](/contact) et pilotez vos recrutements depuis un seul ATS.

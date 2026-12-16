@@ -30,79 +30,39 @@ Les liens de demande de démonstration ouvrent Contact. Les packs futurs restent
 la liste d'information sur les tarifs. Le CTA explicite de la page introuvable garde sa
 destination Contact. Les formulaires et les cartes de visite conservent leur parcours.
 
-## Provenance
+## Mesure du parcours au 16 décembre 2026
 
-`lib/app-links.ts` centralise les destinations ; `components/SignupLink.tsx` rend un lien
-HTML vers l'application dans le même onglet, sans passer par le routeur de langue.
+Les deux hôtes utilisent encore des propriétés GA4 distinctes. Les liens de `lib/app-links.ts` ne contiennent plus d’UTM. Un lien interne ne doit pas créer une nouvelle campagne. Les visiteurs peuvent accepter ou refuser séparément sur les deux hôtes.
 
-Chaque lien d'inscription porte uniquement ces paramètres publics :
+| Signal | Déclencheur | Lecture |
+| --- | --- | --- |
+| `page_view` | Vitrine, page canonique vue après accord | Chemin sans paramètres ni fragment, titre, `site_locale`, origine du référent externe, chemin précédent interne si mesuré |
+| `blog_to_commercial` | Passage depuis le blog à l’accueil, au produit, aux tarifs ou au contact | `source_type` distingue index et article, `destination_page` indique l’arrivée |
+| `signup_click`, `login_click`, `demo_click` | Clic sur le lien correspondant | `placement` et `site_locale`. Une demande de démo mène au contact |
+| `generate_lead` | Retour positif du formulaire de contact | Contact reçu, sans présumer une démo tenue |
+| `register_page_view` | Formulaire visible et accord donné dans l’application | Arrivée mesurable |
+| `register_started` | Première saisie non vide du nom d’entreprise | Aucun contenu du champ transmis. Une seule fois par montage |
+| `register_step_completed`, `register_submitted` | Étape validée ou tentative d’envoi | Compter les erreurs séparément |
+| `register_success` | Retour positif de `createCompanyWithOwner` | L’API a créé entreprise et propriétaire dans une transaction. Ne prouve ni validation d’adresse ni activation ni qualification commerciale |
 
-| Paramètre | Valeur |
-| --- | --- |
-| `utm_source` | `seeklon_website` |
-| `utm_medium` | `website` |
-| `utm_campaign` | `beta` |
-| `utm_content` | Emplacement fixe et langue, par exemple `home-hero_fr` ou `pricing-beta_en` |
+La vitrine charge le tag uniquement après accord. `NEXT_PUBLIC_GA_MEASUREMENT_ID` peut définir un flux de test. Sans ID explicite, seule la production Vercel utilise la configuration vitrine par défaut. Les vues sont manuelles, avec `send_page_view: false`. Un retrait bloque les appels, nettoie les cookies concernés et interrompt l’attribution des navigations non mesurées. Aucun rattrapage des clics ou des saisies antérieurs à l’accord.
 
-Ces liens ne recopient pas les paramètres de l'URL courante. Ils préparent l'attribution
-des arrivées côté application.
+Dans l’application, `GA_MEASUREMENT_ID` est lu côté serveur en mode production. Sur `/register`, `entry_site` vaut `website` pour une origine référente www.seeklon.com et `other_or_unknown` autrement. Une politique de référent restrictive peut masquer la provenance. Les événements d’inscription n’envoient ni valeurs saisies ni jeton ni paramètres d’URL. Les événements en attente sont purgés au retrait. Le suivi existant de l’option newsletter reste un booléen.
 
-## Mesure d'audience
+### Recette GA4 avant toute attribution de bout en bout
 
-`components/CookieConsentAnalytics.tsx` (repris de la branche
-`agent/website-polish-prospection`) charge GA4 uniquement après acceptation du bandeau.
-Le site a sa propre propriété GA4, « Seeklon - Site vitrine » (`G-269CM30LS9`), distincte
-de celle de l'application, pour garder deux tableaux de bord lisibles. L'ID vient de
-`NEXT_PUBLIC_GA_MEASUREMENT_ID` ; à défaut, `G-269CM30LS9` n'est utilisé que sur le
-déploiement Vercel de production (`VERCEL_ENV=production`, inliné par `next.config.js`).
-Les previews Vercel et les builds locaux ne mesurent rien. Pour tester une preview, donner
-à `NEXT_PUBLIC_GA_MEASUREMENT_ID` (environnement Preview) l'ID d'un flux de la propriété
-« Seeklon - Test ».
+1. Sur une préproduction, utiliser le même flux Web de test sur les deux hôtes. Vérifier le domaine du cookie `_ga`, la continuité client/session et l’absence d’auto-référence. Les sous-domaines d’un même domaine peuvent partager le cookie sans décorer les liens. Conserver les deux choix de consentement et tester les quatre combinaisons.
+2. Dans DebugView et les requêtes de collecte, vérifier une seule vue par navigation et désactiver la détection automatique des vues par historique si elle double les vues manuelles. Contrôler aussi les événements automatiques de formulaire, la collecte d’URL et la suppression de données sensibles dans le flux. Tester un refus, un retrait, un retour et un échec d’inscription.
+3. Enregistrer les dimensions d’événement `site_locale`, `placement`, `source_type`, `destination_page` et `entry_site`. Marquer seulement `register_success` comme événement clé d’inscription. Utiliser source/support de session et page de destination, avec filtre Organic Search et pays France. Une acceptation tardive peut faire perdre la première page.
+4. Si l’équipe conserve deux propriétés, publier deux entonnoirs distincts. Aucune jointure visiteur fiable ne peut être déduite des totaux. Pour un parcours unique, valider le flux commun et la politique de consentement avant tout changement en production. Une qualification suppose ensuite un critère métier convenu et vérifié dans l’application.
 
-Le consentement est lu par `lib/analytics.ts` (`canTrack()`), jamais déduit de la présence
-de `window.gtag`, qui reste défini après un retrait. Si le navigateur bloque le stockage,
-le choix vaut pour la page en cours. Un refus ne supprime que le cookie de session du site
-(`_ga_<id>`) et le `_ga` partagé, seulement si aucune autre propriété (l'app) n'a encore
-de cookie `_ga_*`.
-
-Les arrivées sur l'application depuis le site se lisent dans la propriété de l'app :
-Acquisition de trafic, source/support `seeklon_website / website`, dimension secondaire
-« Contenu de la session manuelle » pour l'emplacement du bouton. Le parcours sur le site
-(articles lus, etc.) n'est pas relié à l'inscription dans un même rapport.
-
-- `page_view` à chaque changement de route (`send_page_view: false` puis envoi manuel).
-  Retirer puis réaccepter sur la même page ne la compte pas deux fois.
-- `generate_lead` après un envoi réussi du formulaire de contact, avec
-  `lead_source: website_contact`.
-- Un double-clic sur un bouton d'inscription, de connexion ou de démo ne compte qu'un clic.
-- `signup_click` et `login_click` au clic sur « Créez votre compte » et « Connexion »
-  (`components/AppLink.tsx`, via `SignupLink` et `LoginLink`), avec `placement` (même nom
-  que dans `utm_content`, par exemple `home-hero`, `nav-mobile`) et `site_locale` (`fr`,
-  `en`). Le clic attend la confirmation de GA, 400 ms au plus, avant de suivre le lien :
-  sans cela, GA4 perd le hit en quittant la page. Sans consentement, le lien part
-  immédiatement.
-- `demo_click` au clic sur « Demandez une démo » (`components/DemoLink.tsx`), avec les
-  mêmes `placement` que les boutons d'inscription voisins (`home-hero`, `nav-mobile`,
-  `pricing-beta`, `footer`, `<page>-closing`, `product-cta`) et
-  `site_locale`. Le lien reste sur le site (page Contact), la navigation n'est donc pas
-  retenue. `generate_lead` mesure ensuite les demandes réellement envoyées.
-
-Pour voir `placement` et `site_locale` dans les rapports, les déclarer comme dimensions
-personnalisées (portée événement) dans la propriété du site.
-- Refus ou retrait : `ga-disable-<ID>`, consentement `denied` et suppression des `_ga`.
-- Signaux Google et personnalisation publicitaire désactivés.
-
-Le code d'inscription de l'application contient déjà les événements
-`register_page_view`, `register_step_completed`, `register_submitted`, `register_success`
-et `register_error`. Leur émission dépend du consentement et de la configuration
-analytique de l'application ; leur collecte et leurs rapports n'ont pas été validés
-dans ce chantier vitrine.
+Implémentation liée dans Seeklon/Seeklon, branche `feat/seo-janvier-2027`, commit `61fa1fc7`. Les tests locaux utilisent des doublures sans création de compte réel.
 
 ## Sources
 
 - [Inscription publique](https://app.seeklon.com/register), consultée le 9 novembre 2026.
 - [Connexion publique](https://app.seeklon.com/login), consultée le 9 novembre 2026.
-- Code produit consulté en lecture seule :
+- Références produit historiques du 9 novembre :
   `apps/frontend/webapp/app/(public)/register/page.tsx`, `lib/gaEvents.ts` et
   `lib/analyticsPrivacy.ts` du dépôt produit Seeklon.
 - Consignes d'entrée : dépôt Agentic, profil Seeklon, procédure `saas-copywriting` ;

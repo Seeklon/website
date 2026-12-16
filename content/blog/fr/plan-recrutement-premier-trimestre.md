@@ -1,15 +1,14 @@
 ---
-title: "Plan de recrutement au T1 2027 pour une PME"
+title: "Recruter en janvier 2027 et planifier le trimestre en PME"
 date: "2026-12-09"
+updatedDate: "2026-12-16"
 category: "Conseils Recrutement"
-excerpt: "Transformez vos besoins d’embauche en un plan de recrutement de janvier à mars 2027, avec un rétroplanning et un tableau des postes à arbitrer."
+excerpt: "Quand publier pour une arrivée en mars ? Plan de recrutement T1 2027 avec checklist de janvier, exemple de rétroplanning et fiche de décision à copier."
 coverImage: "/logo.png"
 draft: false
 ---
 
-Pour bâtir un plan de recrutement au premier trimestre 2027, partez des dates d’arrivée souhaitées et des décisions que votre équipe doit prendre avant de publier. En janvier, approuvez les postes et bloquez les créneaux d’entretien. En février, ouvrez les recherches que l’équipe a la capacité de suivre. En mars, décidez quels recrutements conclure, ajuster ou reporter au T2.
-
-Ce plan convient si la même personne pilote les embauches et une partie de l’activité. Les dates ci-dessous sont celles d’un exemple de PME. Chaque poste garde son propre rétroplanning.
+Pour une arrivée le **30 mars 2027**, commencez le brief le **12 janvier** si vous prévoyez onze semaines de préparation, de sélection et d’attente. En comptant quatre semaines de disponibilité supplémentaires, le même projet devrait démarrer dès le 15 décembre. Faites ce calcul pour chaque poste avant de promettre une date à votre équipe.
 
 ## Janvier — décider quels postes ouvrir
 
@@ -23,13 +22,35 @@ En réunion de début d’année, demandez à chaque responsable ce qui arrivera
 
 Un poste ouvert doit avoir un budget, une personne qui décide, une fourchette de rémunération et des conditions de travail explicites. Le [brief de recrutement avec le manager](/blog/intake-meeting-recruteur-manager) aide à obtenir ces éléments en une réunion.
 
+## Du 4 au 8 janvier 2027, préparer la première ouverture
+
+Dans cet exemple, la responsable du support gère aussi les candidatures. Elle doit pouvoir s’absenter sans qu’un candidat attende une réponse pendant une semaine.
+
+- **Lundi 4.** La direction classe les postes selon le travail qui restera à couvrir en mars. Elle valide le [budget de recrutement](/blog/budget-recrutement-2027) du premier poste.
+- **Mardi 5.** La responsable vérifie les horaires, la présence sur site et les missions qui devront être maîtrisées dès l’arrivée.
+- **Mercredi 6.** Elle réserve des créneaux d’entretien et un moment de décision avec son remplaçant.
+- **Jeudi 7.** Ensemble, ils testent le parcours d’un dossier fictif, de la réception à l’invitation, et vérifient qui peut le consulter.
+- **Vendredi 8.** La direction confirme la date du brief. Si une validation manque, elle fixe une nouvelle échéance avant de publier.
+
+Copiez cette fiche pour chaque besoin. Une décision de report doit laisser une date de reprise.
+
+```text
+Poste et travail à couvrir :
+Arrivée souhaitée et solution transitoire :
+Budget et rémunération validés par :
+Responsable et relais autorisé :
+Créneaux d’entretien et de décision :
+Date de première réponse aux candidats :
+Ouvrir ou reporter, motif et prochaine revue :
+```
+
 ## Calculer une date de lancement à partir de l’arrivée
 
 Comptez la préparation du poste, la recherche jusqu’à l’acceptation, puis le délai entre acceptation et prise de poste. Pour la recherche, utilisez votre propre historique sur des profils proches ou notez une hypothèse à réviser. Vérifiez le délai de disponibilité avec les personnes rencontrées.
 
 **Exemple.** Vous visez une arrivée le 30 mars. Votre scénario prévoit une semaine pour cadrer le poste, cinq pour aller jusqu’à l’acceptation, quatre pour la disponibilité et une de marge. Il faut engager le brief autour du 12 janvier. Si l’arrivée est impérative, préparez une solution transitoire dès janvier pour absorber un préavis plus long.
 
-Pour comparer vos postes, mesurez d’un côté le délai entre la publication et l’acceptation, et de l’autre celui entre l’acceptation et l’arrivée. Dans le budget, séparez les dépenses de diffusion et de prestation du temps interne passé à préparer, sélectionner et décider.
+Pour [comparer vos délais de recrutement](/blog/delai-recrutement-france-2027), distinguez le temps entre la publication et l’acceptation du temps entre l’acceptation et l’arrivée. Dans le budget, séparez les dépenses de diffusion et de prestation du temps interne passé à préparer, sélectionner et décider.
 
 ## Février — conduire les recherches sans saturer les managers
 
@@ -55,4 +76,4 @@ Votre tableau de T2 peut tenir sur une ligne par poste avec le besoin, l’arriv
 
 Pour deux besoins à préparer dès le T1, consultez le [rétroplanning de recrutement d’un alternant](/blog/calendrier-recrutement-alternance) et le [guide du recrutement de cadres en PME](/blog/recruter-cadre-pme).
 
-Si vous voulez centraliser le suivi des candidatures de plusieurs postes dans le même espace, [voir le parcours de recrutement dans Seeklon](/product).
+Vous ouvrez deux postes en parallèle ? [Découvrez comment suivre les candidatures par offre dans Seeklon](/product#demo-video).

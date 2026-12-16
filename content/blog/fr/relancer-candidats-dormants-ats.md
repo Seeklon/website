@@ -101,5 +101,3 @@ Un ATS n’est utile que si l’information reste exploitable.
 Relancer des candidats dormants n’est pas opportuniste si vous le faites avec contexte, respect et transparence. Au contraire, beaucoup de candidats apprécient qu’une entreprise se souvienne d’eux pour une opportunité pertinente.
 
 Votre prochain recrutement est peut-être déjà dans votre base.
-
-Vous voulez retrouver et relancer facilement les bons profils ? [Découvrez Seeklon](/contact) et transformez votre ATS en vivier actif.
