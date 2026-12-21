@@ -1,0 +1,17 @@
+{
+  "name": "seeklon-recruitment",
+  "version": "1.0.0",
+  "description": "Rédiger des offres d’emploi, préparer des entretiens et consulter des fiches métier sourcées pour recruter en France.",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Seeklon Recrutement",
+    "shortDescription": "Offres d’emploi, entretiens et fiches métier sourcées",
+    "brandColor": "#0B5CD5",
+    "logo": "../../public/logo.png",
+    "composerIcon": "../../public/logo.png",
+    "websiteURL": "https://www.seeklon.com",
+    "supportURL": "https://www.seeklon.com/contact",
+    "privacyPolicyURL": "https://www.seeklon.com/privacy",
+    "termsOfServiceURL": "https://www.seeklon.com/legal"
+  }
+}

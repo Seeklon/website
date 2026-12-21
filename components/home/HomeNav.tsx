@@ -68,6 +68,7 @@ export default function HomeNav({ postSlugs }: { postSlugs?: Record<string, stri
   }, [])
 
   const switchHref = (loc: string) => {
+    if (loc === 'en' && /^\/(metiers|outils-recrutement|modeles-offres-emploi|fiches-de-poste|salaires|questions-entretien|modeles-emails-recrutement|mcp|documentation)(\/|$)/.test(pathname)) return '/'
     const article = pathname.match(/^\/blog\/(.+)$/)
     if (!article) return pathname
     return postSlugs?.[loc]?.includes(article[1]) ? pathname : '/blog'

@@ -1,0 +1,661 @@
+{
+  "summary": {
+    "executed": "2026-12-21T15:30:46.551Z",
+    "calls": 80,
+    "success": 80,
+    "latencyMs": {
+      "p50": 8.5,
+      "p95": 65,
+      "max": 257
+    },
+    "responseTokens": {
+      "p50": 534,
+      "p95": 1175,
+      "max": 1219
+    },
+    "toolListTokens": 5108,
+    "notMeasured": "Taux de déclenchement, faux positifs et choix d’outil par ChatGPT/Claude : aucun test réel exécuté dans ces clients."
+  },
+  "rows": [
+    {
+      "id": 1,
+      "kind": "explicit",
+      "tool": "generate_job_description",
+      "ok": true,
+      "ms": 257,
+      "tokens": 659
+    },
+    {
+      "id": 2,
+      "kind": "explicit",
+      "tool": "search_job_roles",
+      "ok": true,
+      "ms": 15.4,
+      "tokens": 388
+    },
+    {
+      "id": 3,
+      "kind": "explicit",
+      "tool": "get_job_role",
+      "ok": true,
+      "ms": 12.9,
+      "tokens": 1152
+    },
+    {
+      "id": 4,
+      "kind": "explicit",
+      "tool": "get_job_description_template",
+      "ok": true,
+      "ms": 78,
+      "tokens": 665
+    },
+    {
+      "id": 5,
+      "kind": "explicit",
+      "tool": "get_job_skills",
+      "ok": true,
+      "ms": 11.9,
+      "tokens": 468
+    },
+    {
+      "id": 6,
+      "kind": "explicit",
+      "tool": "get_salary_benchmark",
+      "ok": true,
+      "ms": 11.1,
+      "tokens": 482
+    },
+    {
+      "id": 7,
+      "kind": "explicit",
+      "tool": "generate_interview_guide",
+      "ok": true,
+      "ms": 12.5,
+      "tokens": 566
+    },
+    {
+      "id": 8,
+      "kind": "explicit",
+      "tool": "generate_recruitment_email",
+      "ok": true,
+      "ms": 8.9,
+      "tokens": 146
+    },
+    {
+      "id": 9,
+      "kind": "explicit",
+      "tool": "generate_screening_criteria",
+      "ok": true,
+      "ms": 12.5,
+      "tokens": 531
+    },
+    {
+      "id": 10,
+      "kind": "explicit",
+      "tool": "get_recruitment_resources",
+      "ok": true,
+      "ms": 45.5,
+      "tokens": 363
+    },
+    {
+      "id": 11,
+      "kind": "explicit",
+      "tool": "compare_job_roles",
+      "ok": true,
+      "ms": 65,
+      "tokens": 741
+    },
+    {
+      "id": 12,
+      "kind": "explicit",
+      "tool": "get_job_requirements",
+      "ok": true,
+      "ms": 8.2,
+      "tokens": 492
+    },
+    {
+      "id": 13,
+      "kind": "explicit",
+      "tool": "generate_job_description",
+      "ok": true,
+      "ms": 8.5,
+      "tokens": 662
+    },
+    {
+      "id": 14,
+      "kind": "explicit",
+      "tool": "search_job_roles",
+      "ok": true,
+      "ms": 35,
+      "tokens": 266
+    },
+    {
+      "id": 15,
+      "kind": "explicit",
+      "tool": "generate_recruitment_email",
+      "ok": true,
+      "ms": 7.1,
+      "tokens": 147
+    },
+    {
+      "id": 16,
+      "kind": "explicit",
+      "tool": "generate_interview_guide",
+      "ok": true,
+      "ms": 8.1,
+      "tokens": 540
+    },
+    {
+      "id": 17,
+      "kind": "explicit",
+      "tool": "generate_job_description",
+      "ok": true,
+      "ms": 6.3,
+      "tokens": 669
+    },
+    {
+      "id": 18,
+      "kind": "explicit",
+      "tool": "get_salary_benchmark",
+      "ok": true,
+      "ms": 14.5,
+      "tokens": 479
+    },
+    {
+      "id": 19,
+      "kind": "explicit",
+      "tool": "compare_job_roles",
+      "ok": true,
+      "ms": 11.5,
+      "tokens": 734
+    },
+    {
+      "id": 20,
+      "kind": "explicit",
+      "tool": "get_job_role",
+      "ok": true,
+      "ms": 7.7,
+      "tokens": 1175
+    },
+    {
+      "id": 21,
+      "kind": "implicit",
+      "tool": "generate_job_description",
+      "ok": true,
+      "ms": 7,
+      "tokens": 670
+    },
+    {
+      "id": 22,
+      "kind": "implicit",
+      "tool": "generate_job_description",
+      "ok": true,
+      "ms": 100,
+      "tokens": 656
+    },
+    {
+      "id": 23,
+      "kind": "implicit",
+      "tool": "generate_job_description",
+      "ok": true,
+      "ms": 5.6,
+      "tokens": 665
+    },
+    {
+      "id": 24,
+      "kind": "implicit",
+      "tool": "generate_job_description",
+      "ok": true,
+      "ms": 6.3,
+      "tokens": 684
+    },
+    {
+      "id": 25,
+      "kind": "implicit",
+      "tool": "generate_job_description",
+      "ok": true,
+      "ms": 5.1,
+      "tokens": 672
+    },
+    {
+      "id": 26,
+      "kind": "implicit",
+      "tool": "generate_job_description",
+      "ok": true,
+      "ms": 5.3,
+      "tokens": 486
+    },
+    {
+      "id": 27,
+      "kind": "implicit",
+      "tool": "generate_job_description",
+      "ok": true,
+      "ms": 6.1,
+      "tokens": 675
+    },
+    {
+      "id": 28,
+      "kind": "implicit",
+      "tool": "generate_job_description",
+      "ok": true,
+      "ms": 30.3,
+      "tokens": 653
+    },
+    {
+      "id": 29,
+      "kind": "implicit",
+      "tool": "generate_job_description",
+      "ok": true,
+      "ms": 5.4,
+      "tokens": 670
+    },
+    {
+      "id": 30,
+      "kind": "implicit",
+      "tool": "generate_job_description",
+      "ok": true,
+      "ms": 5.8,
+      "tokens": 656
+    },
+    {
+      "id": 31,
+      "kind": "implicit",
+      "tool": "generate_job_description",
+      "ok": true,
+      "ms": 5.6,
+      "tokens": 670
+    },
+    {
+      "id": 32,
+      "kind": "implicit",
+      "tool": "generate_job_description",
+      "ok": true,
+      "ms": 6.3,
+      "tokens": 675
+    },
+    {
+      "id": 33,
+      "kind": "implicit",
+      "tool": "generate_job_description",
+      "ok": true,
+      "ms": 33,
+      "tokens": 675
+    },
+    {
+      "id": 34,
+      "kind": "implicit",
+      "tool": "generate_job_description",
+      "ok": true,
+      "ms": 5.7,
+      "tokens": 486
+    },
+    {
+      "id": 35,
+      "kind": "implicit",
+      "tool": "generate_job_description",
+      "ok": true,
+      "ms": 7.4,
+      "tokens": 667
+    },
+    {
+      "id": 36,
+      "kind": "implicit",
+      "tool": "get_job_skills",
+      "ok": true,
+      "ms": 7.1,
+      "tokens": 274
+    },
+    {
+      "id": 37,
+      "kind": "implicit",
+      "tool": "get_job_skills",
+      "ok": true,
+      "ms": 9.4,
+      "tokens": 461
+    },
+    {
+      "id": 38,
+      "kind": "implicit",
+      "tool": "get_job_skills",
+      "ok": true,
+      "ms": 7.5,
+      "tokens": 453
+    },
+    {
+      "id": 39,
+      "kind": "implicit",
+      "tool": "get_job_skills",
+      "ok": true,
+      "ms": 6.7,
+      "tokens": 461
+    },
+    {
+      "id": 40,
+      "kind": "implicit",
+      "tool": "get_job_skills",
+      "ok": true,
+      "ms": 13.9,
+      "tokens": 455
+    },
+    {
+      "id": 41,
+      "kind": "implicit",
+      "tool": "get_job_role",
+      "ok": true,
+      "ms": 11.9,
+      "tokens": 1219
+    },
+    {
+      "id": 42,
+      "kind": "implicit",
+      "tool": "get_job_role",
+      "ok": true,
+      "ms": 14.9,
+      "tokens": 1136
+    },
+    {
+      "id": 43,
+      "kind": "implicit",
+      "tool": "get_job_role",
+      "ok": true,
+      "ms": 10.9,
+      "tokens": 1167
+    },
+    {
+      "id": 44,
+      "kind": "implicit",
+      "tool": "get_job_role",
+      "ok": true,
+      "ms": 13,
+      "tokens": 1191
+    },
+    {
+      "id": 45,
+      "kind": "implicit",
+      "tool": "get_job_role",
+      "ok": true,
+      "ms": 12.4,
+      "tokens": 1180
+    },
+    {
+      "id": 46,
+      "kind": "implicit",
+      "tool": "generate_interview_guide",
+      "ok": true,
+      "ms": 11.1,
+      "tokens": 541
+    },
+    {
+      "id": 47,
+      "kind": "implicit",
+      "tool": "generate_interview_guide",
+      "ok": true,
+      "ms": 15.7,
+      "tokens": 540
+    },
+    {
+      "id": 48,
+      "kind": "implicit",
+      "tool": "generate_interview_guide",
+      "ok": true,
+      "ms": 6.1,
+      "tokens": 364
+    },
+    {
+      "id": 49,
+      "kind": "implicit",
+      "tool": "generate_interview_guide",
+      "ok": true,
+      "ms": 7,
+      "tokens": 534
+    },
+    {
+      "id": 50,
+      "kind": "implicit",
+      "tool": "generate_interview_guide",
+      "ok": true,
+      "ms": 5.8,
+      "tokens": 570
+    },
+    {
+      "id": 51,
+      "kind": "implicit",
+      "tool": "get_salary_benchmark",
+      "ok": true,
+      "ms": 18.1,
+      "tokens": 484
+    },
+    {
+      "id": 52,
+      "kind": "implicit",
+      "tool": "get_salary_benchmark",
+      "ok": true,
+      "ms": 11.1,
+      "tokens": 485
+    },
+    {
+      "id": 53,
+      "kind": "implicit",
+      "tool": "get_salary_benchmark",
+      "ok": true,
+      "ms": 5.6,
+      "tokens": 480
+    },
+    {
+      "id": 54,
+      "kind": "implicit",
+      "tool": "get_salary_benchmark",
+      "ok": true,
+      "ms": 6.1,
+      "tokens": 466
+    },
+    {
+      "id": 55,
+      "kind": "implicit",
+      "tool": "get_salary_benchmark",
+      "ok": true,
+      "ms": 6.1,
+      "tokens": 482
+    },
+    {
+      "id": 56,
+      "kind": "implicit",
+      "tool": "generate_screening_criteria",
+      "ok": true,
+      "ms": 37.6,
+      "tokens": 400
+    },
+    {
+      "id": 57,
+      "kind": "implicit",
+      "tool": "generate_screening_criteria",
+      "ok": true,
+      "ms": 5.5,
+      "tokens": 533
+    },
+    {
+      "id": 58,
+      "kind": "implicit",
+      "tool": "generate_screening_criteria",
+      "ok": true,
+      "ms": 7.6,
+      "tokens": 531
+    },
+    {
+      "id": 59,
+      "kind": "implicit",
+      "tool": "generate_screening_criteria",
+      "ok": true,
+      "ms": 5.3,
+      "tokens": 539
+    },
+    {
+      "id": 60,
+      "kind": "implicit",
+      "tool": "generate_screening_criteria",
+      "ok": true,
+      "ms": 5.3,
+      "tokens": 545
+    },
+    {
+      "id": 61,
+      "kind": "implicit",
+      "tool": "generate_recruitment_email",
+      "ok": true,
+      "ms": 5.1,
+      "tokens": 147
+    },
+    {
+      "id": 62,
+      "kind": "implicit",
+      "tool": "generate_recruitment_email",
+      "ok": true,
+      "ms": 4.7,
+      "tokens": 148
+    },
+    {
+      "id": 63,
+      "kind": "implicit",
+      "tool": "generate_recruitment_email",
+      "ok": true,
+      "ms": 8.1,
+      "tokens": 149
+    },
+    {
+      "id": 64,
+      "kind": "implicit",
+      "tool": "generate_recruitment_email",
+      "ok": true,
+      "ms": 14.7,
+      "tokens": 148
+    },
+    {
+      "id": 65,
+      "kind": "implicit",
+      "tool": "generate_recruitment_email",
+      "ok": true,
+      "ms": 13.1,
+      "tokens": 151
+    },
+    {
+      "id": 66,
+      "kind": "implicit",
+      "tool": "compare_job_roles",
+      "ok": true,
+      "ms": 23.1,
+      "tokens": 734
+    },
+    {
+      "id": 67,
+      "kind": "implicit",
+      "tool": "compare_job_roles",
+      "ok": true,
+      "ms": 9.8,
+      "tokens": 741
+    },
+    {
+      "id": 68,
+      "kind": "implicit",
+      "tool": "compare_job_roles",
+      "ok": true,
+      "ms": 7.2,
+      "tokens": 925
+    },
+    {
+      "id": 69,
+      "kind": "implicit",
+      "tool": "compare_job_roles",
+      "ok": true,
+      "ms": 10.4,
+      "tokens": 919
+    },
+    {
+      "id": 70,
+      "kind": "implicit",
+      "tool": "compare_job_roles",
+      "ok": true,
+      "ms": 36.1,
+      "tokens": 912
+    },
+    {
+      "id": 71,
+      "kind": "implicit",
+      "tool": "get_job_requirements",
+      "ok": true,
+      "ms": 8.5,
+      "tokens": 513
+    },
+    {
+      "id": 72,
+      "kind": "implicit",
+      "tool": "get_job_requirements",
+      "ok": true,
+      "ms": 7,
+      "tokens": 505
+    },
+    {
+      "id": 73,
+      "kind": "implicit",
+      "tool": "get_job_requirements",
+      "ok": true,
+      "ms": 6.1,
+      "tokens": 497
+    },
+    {
+      "id": 74,
+      "kind": "implicit",
+      "tool": "get_job_requirements",
+      "ok": true,
+      "ms": 7.6,
+      "tokens": 337
+    },
+    {
+      "id": 75,
+      "kind": "implicit",
+      "tool": "get_job_requirements",
+      "ok": true,
+      "ms": 30,
+      "tokens": 499
+    },
+    {
+      "id": 76,
+      "kind": "implicit",
+      "tool": "search_job_roles",
+      "ok": true,
+      "ms": 30.2,
+      "tokens": 377
+    },
+    {
+      "id": 77,
+      "kind": "implicit",
+      "tool": "search_job_roles",
+      "ok": true,
+      "ms": 9.6,
+      "tokens": 390
+    },
+    {
+      "id": 78,
+      "kind": "implicit",
+      "tool": "get_recruitment_resources",
+      "ok": true,
+      "ms": 9.8,
+      "tokens": 363
+    },
+    {
+      "id": 79,
+      "kind": "implicit",
+      "tool": "get_recruitment_resources",
+      "ok": true,
+      "ms": 8.2,
+      "tokens": 269
+    },
+    {
+      "id": 80,
+      "kind": "implicit",
+      "tool": "generate_job_description",
+      "ok": true,
+      "ms": 7.1,
+      "tokens": 674
+    }
+  ]
+}

@@ -9,6 +9,15 @@ const blogMiddleware = createMiddleware({ ...routing, localeDetection: false, al
 
 export default function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl
+  if (pathname === '/mcp') {
+    if (request.method === 'GET' && !request.headers.get('accept')?.includes('text/event-stream')) {
+      return NextResponse.rewrite(new URL('/fr/documentation/mcp',request.url))
+    }
+    return NextResponse.next()
+  }
+  if (/^\/(?:(?:en|fr)\/)?(?:metiers|modeles-offres-emploi|questions-entretien|salaires|fiches-de-poste|modeles-emails-recrutement|outils-recrutement|documentation)(?:\/|$)/.test(pathname)) {
+    return blogMiddleware(request)
+  }
   if (publicBusinessCards.some(({ path }) => pathname === path)) {
     return NextResponse.next()
   }

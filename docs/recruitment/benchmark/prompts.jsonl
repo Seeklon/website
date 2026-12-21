@@ -1,0 +1,100 @@
+{"id": 1, "kind": "explicit", "prompt": "Avec Seeklon, rédige une offre pour un développeur Python senior à Paris dans une PME de la finance.", "expected_tool": "generate_job_description", "expected_args": {"role": "developpeur-python", "level": "Senior", "location": "Paris", "sector": "Finance", "size": "PME"}}
+{"id": 2, "kind": "explicit", "prompt": "Utilise Seeklon pour trouver le métier qui correspond à « vigile de nuit ».", "expected_tool": "search_job_roles", "expected_args": {"query": "vigile de nuit"}}
+{"id": 3, "kind": "explicit", "prompt": "Seeklon : fiche métier complète d’un comptable.", "expected_tool": "get_job_role", "expected_args": {"role": "comptable"}}
+{"id": 4, "kind": "explicit", "prompt": "Donne-moi le modèle d’offre Seeklon n°2 pour un serveur.", "expected_tool": "get_job_description_template", "expected_args": {"role": "serveur", "scenario": 2}}
+{"id": 5, "kind": "explicit", "prompt": "Quelles compétences Seeklon liste pour un ingénieur IA confirmé ?", "expected_tool": "get_job_skills", "expected_args": {"role": "ingenieur-ia", "level": "Confirmé"}}
+{"id": 6, "kind": "explicit", "prompt": "Seeklon a-t-il un repère de salaire pour un infirmier ?", "expected_tool": "get_salary_benchmark", "expected_args": {"role": "infirmier"}}
+{"id": 7, "kind": "explicit", "prompt": "Prépare avec Seeklon une étude de cas d’entretien pour un chef de chantier.", "expected_tool": "generate_interview_guide", "expected_args": {"role": "chef-chantier", "format": "cas"}}
+{"id": 8, "kind": "explicit", "prompt": "Avec Seeklon, écris l’e-mail d’invitation à un entretien pour un agent d’entretien.", "expected_tool": "generate_recruitment_email", "expected_args": {"role": "agent-entretien", "situation": "invitation"}}
+{"id": 9, "kind": "explicit", "prompt": "Grille de présélection Seeklon pour un agent de sécurité.", "expected_tool": "generate_screening_criteria", "expected_args": {"role": "agent-securite"}}
+{"id": 10, "kind": "explicit", "prompt": "Quels guides Seeklon parlent des entretiens d’embauche ?", "expected_tool": "get_recruitment_resources", "expected_args": {"query": "entretien"}}
+{"id": 11, "kind": "explicit", "prompt": "Compare avec Seeklon commercial B2B et directeur commercial.", "expected_tool": "compare_job_roles", "expected_args": {"roles": ["commercial-b2b", "directeur-commercial"]}}
+{"id": 12, "kind": "explicit", "prompt": "Seeklon : prérequis et points à clarifier pour un technicien de maintenance.", "expected_tool": "get_job_requirements", "expected_args": {"role": "technicien-maintenance"}}
+{"id": 13, "kind": "explicit", "prompt": "Via Seeklon, offre en alternance pour un chargé de communication à Lyon.", "expected_tool": "generate_job_description", "expected_args": {"role": "charge-communication", "contract": "Alternance", "location": "Lyon"}}
+{"id": 14, "kind": "explicit", "prompt": "Seeklon, cherche le code ROME d’un cariste.", "expected_tool": "search_job_roles", "expected_args": {"query": "cariste"}}
+{"id": 15, "kind": "explicit", "prompt": "Utilise Seeklon pour un mail de refus après entretien pour un poste de comptable.", "expected_tool": "generate_recruitment_email", "expected_args": {"role": "comptable", "situation": "refus-entretien"}}
+{"id": 16, "kind": "explicit", "prompt": "Seeklon : questions d’entretien pour un chauffeur poids lourd.", "expected_tool": "generate_interview_guide", "expected_args": {"role": "chauffeur-poids-lourd"}}
+{"id": 17, "kind": "explicit", "prompt": "Avec l’outil Seeklon, CDD de six mois pour un aide-soignant à Nantes.", "expected_tool": "generate_job_description", "expected_args": {"role": "aide-soignant", "contract": "CDD", "location": "Nantes"}}
+{"id": 18, "kind": "explicit", "prompt": "Seeklon peut-il me donner le salaire moyen d’un boulanger ?", "expected_tool": "get_salary_benchmark", "expected_args": {"role": "boulanger"}}
+{"id": 19, "kind": "explicit", "prompt": "Compare dans Seeklon data analyst et ingénieur IA.", "expected_tool": "compare_job_roles", "expected_args": {"roles": ["data-analyst", "ingenieur-ia"]}}
+{"id": 20, "kind": "explicit", "prompt": "Ouvre la fiche Seeklon du responsable RH.", "expected_tool": "get_job_role", "expected_args": {"role": "responsable-rh"}}
+{"id": 21, "kind": "implicit", "prompt": "Génère-moi une offre d’emploi pour un développeur Python senior à Paris dans une PME spécialisée dans la finance.", "expected_tool": "generate_job_description", "expected_args": {"role": "developpeur-python"}}
+{"id": 22, "kind": "implicit", "prompt": "J’ai besoin d’une annonce pour recruter un agent de sécurité de nuit sur un site logistique.", "expected_tool": "generate_job_description", "expected_args": {"role": "agent-securite"}}
+{"id": 23, "kind": "implicit", "prompt": "Rédige une offre pour une agente d’entretien en CDI à temps partiel à Lille.", "expected_tool": "generate_job_description", "expected_args": {"role": "agent-entretien"}}
+{"id": 24, "kind": "implicit", "prompt": "Écris une annonce pour un ingénieur IA dans une startup de la santé.", "expected_tool": "generate_job_description", "expected_args": {"role": "ingenieur-ia"}}
+{"id": 25, "kind": "implicit", "prompt": "Offre d’emploi commercial B2B dans l’industrie, secteur Rhône-Alpes.", "expected_tool": "generate_job_description", "expected_args": {"role": "commercial-b2b"}}
+{"id": 26, "kind": "implicit", "prompt": "Rédige une annonce de consultant en stratégie junior.", "expected_tool": "generate_job_description", "expected_args": {"role": "consultant-strategie"}}
+{"id": 27, "kind": "implicit", "prompt": "On cherche un technicien de maintenance industrielle en 2x8, tu peux me faire l’annonce ?", "expected_tool": "generate_job_description", "expected_args": {"role": "technicien-maintenance"}}
+{"id": 28, "kind": "implicit", "prompt": "Annonce pour un comptable en cabinet, CDI, Bordeaux.", "expected_tool": "generate_job_description", "expected_args": {"role": "comptable"}}
+{"id": 29, "kind": "implicit", "prompt": "Offre de responsable RH pour une ETI de 400 salariés.", "expected_tool": "generate_job_description", "expected_args": {"role": "responsable-rh"}}
+{"id": 30, "kind": "implicit", "prompt": "Je recrute un chef de chantier gros œuvre, rédige l’offre.", "expected_tool": "generate_job_description", "expected_args": {"role": "chef-chantier"}}
+{"id": 31, "kind": "implicit", "prompt": "Fais-moi une annonce de serveur pour un restaurant à Marseille pour la saison.", "expected_tool": "generate_job_description", "expected_args": {"role": "serveur"}}
+{"id": 32, "kind": "implicit", "prompt": "Annonce pour un infirmier de nuit en clinique.", "expected_tool": "generate_job_description", "expected_args": {"role": "infirmier"}}
+{"id": 33, "kind": "implicit", "prompt": "Rédige l’offre d’un chauffeur PL pour de la distribution régionale.", "expected_tool": "generate_job_description", "expected_args": {"role": "chauffeur-poids-lourd"}}
+{"id": 34, "kind": "implicit", "prompt": "On ouvre un poste de directeur commercial, écris l’annonce.", "expected_tool": "generate_job_description", "expected_args": {"role": "directeur-commercial"}}
+{"id": 35, "kind": "implicit", "prompt": "Offre d’alternance en communication pour une PME.", "expected_tool": "generate_job_description", "expected_args": {"role": "charge-communication"}}
+{"id": 36, "kind": "implicit", "prompt": "Quelles compétences demander pour un data analyst junior ?", "expected_tool": "get_job_skills", "expected_args": {"role": "data-analyst"}}
+{"id": 37, "kind": "implicit", "prompt": "Quelles sont les compétences clés d’un gestionnaire de paie ?", "expected_tool": "get_job_skills", "expected_args": {"role": "gestionnaire-paie"}}
+{"id": 38, "kind": "implicit", "prompt": "Liste les compétences techniques et comportementales d’un cuisinier.", "expected_tool": "get_job_skills", "expected_args": {"role": "cuisinier"}}
+{"id": 39, "kind": "implicit", "prompt": "De quelles compétences a besoin un administrateur systèmes ?", "expected_tool": "get_job_skills", "expected_args": {"role": "administrateur-systemes"}}
+{"id": 40, "kind": "implicit", "prompt": "Quels savoir-faire attendre d’un électricien du bâtiment ?", "expected_tool": "get_job_skills", "expected_args": {"role": "electricien"}}
+{"id": 41, "kind": "implicit", "prompt": "Aide-moi à structurer la fiche de poste d’un responsable logistique.", "expected_tool": "get_job_role", "expected_args": {"role": "responsable-logistique"}}
+{"id": 42, "kind": "implicit", "prompt": "Je dois écrire la fiche de poste d’une assistante administrative.", "expected_tool": "get_job_role", "expected_args": {"role": "assistant-administratif"}}
+{"id": 43, "kind": "implicit", "prompt": "Fiche de poste d’un contrôleur de gestion : missions et responsabilités ?", "expected_tool": "get_job_role", "expected_args": {"role": "controleur-gestion"}}
+{"id": 44, "kind": "implicit", "prompt": "Que fait exactement un gestionnaire de sinistres ?", "expected_tool": "get_job_role", "expected_args": {"role": "gestionnaire-sinistres"}}
+{"id": 45, "kind": "implicit", "prompt": "Décris le métier d’éducateur spécialisé pour une fiche interne.", "expected_tool": "get_job_role", "expected_args": {"role": "educateur-specialise"}}
+{"id": 46, "kind": "implicit", "prompt": "Prépare-moi un entretien pour un poste de chef de rayon.", "expected_tool": "generate_interview_guide", "expected_args": {"role": "chef-rayon"}}
+{"id": 47, "kind": "implicit", "prompt": "Quelles questions poser à un candidat plombier ?", "expected_tool": "generate_interview_guide", "expected_args": {"role": "plombier"}}
+{"id": 48, "kind": "implicit", "prompt": "J’ai un entretien demain avec une analyste cybersécurité, des questions ?", "expected_tool": "generate_interview_guide", "expected_args": {"role": "analyste-cybersecurite"}}
+{"id": 49, "kind": "implicit", "prompt": "Guide d’entretien structuré pour un conseiller bancaire.", "expected_tool": "generate_interview_guide", "expected_args": {"role": "conseiller-bancaire"}}
+{"id": 50, "kind": "implicit", "prompt": "Mise en situation pour recruter un réceptionniste d’hôtel.", "expected_tool": "generate_interview_guide", "expected_args": {"role": "receptionniste", "format": "cas"}}
+{"id": 51, "kind": "implicit", "prompt": "Combien gagne un développeur web en France ?", "expected_tool": "get_salary_benchmark", "expected_args": {"role": "developpeur-web"}}
+{"id": 52, "kind": "implicit", "prompt": "Quel salaire proposer à un mécanicien auto ?", "expected_tool": "get_salary_benchmark", "expected_args": {"role": "mecanicien-auto"}}
+{"id": 53, "kind": "implicit", "prompt": "Salaire moyen d’un acheteur industriel ?", "expected_tool": "get_salary_benchmark", "expected_args": {"role": "acheteur-industriel"}}
+{"id": 54, "kind": "implicit", "prompt": "Rémunération d’un juriste d’entreprise en France, ordre de grandeur ?", "expected_tool": "get_salary_benchmark", "expected_args": {"role": "juriste-entreprise"}}
+{"id": 55, "kind": "implicit", "prompt": "Combien paie-t-on un cariste ?", "expected_tool": "get_salary_benchmark", "expected_args": {"role": "cariste"}}
+{"id": 56, "kind": "implicit", "prompt": "Crée une grille de présélection pour un vendeur en magasin.", "expected_tool": "generate_screening_criteria", "expected_args": {"role": "vendeur"}}
+{"id": 57, "kind": "implicit", "prompt": "Quels critères pour trier les candidatures de préparateur de commandes ?", "expected_tool": "generate_screening_criteria", "expected_args": {"role": "preparateur-commandes"}}
+{"id": 58, "kind": "implicit", "prompt": "Grille d’évaluation pour des candidats graphiste.", "expected_tool": "generate_screening_criteria", "expected_args": {"role": "graphiste"}}
+{"id": 59, "kind": "implicit", "prompt": "Critères objectifs pour présélectionner des formateurs.", "expected_tool": "generate_screening_criteria", "expected_args": {"role": "formateur"}}
+{"id": 60, "kind": "implicit", "prompt": "Comment évaluer les candidatures de négociateur immobilier ?", "expected_tool": "generate_screening_criteria", "expected_args": {"role": "negociateur-immobilier"}}
+{"id": 61, "kind": "implicit", "prompt": "Écris un mail pour inviter un candidat à un entretien vidéo.", "expected_tool": "generate_recruitment_email", "expected_args": {"situation": "visio"}}
+{"id": 62, "kind": "implicit", "prompt": "Rédige un mail de refus après entretien, poli et précis.", "expected_tool": "generate_recruitment_email", "expected_args": {"situation": "refus-entretien"}}
+{"id": 63, "kind": "implicit", "prompt": "Mail pour reporter un entretien prévu demain.", "expected_tool": "generate_recruitment_email", "expected_args": {"situation": "report"}}
+{"id": 64, "kind": "implicit", "prompt": "Accusé de réception de candidature, modèle d’e-mail.", "expected_tool": "generate_recruitment_email", "expected_args": {"situation": "reception"}}
+{"id": 65, "kind": "implicit", "prompt": "E-mail de bienvenue pour un nouveau salarié qui arrive lundi.", "expected_tool": "generate_recruitment_email", "expected_args": {"situation": "bienvenue"}}
+{"id": 66, "kind": "implicit", "prompt": "Quelle différence entre data analyst et ingénieur IA ?", "expected_tool": "compare_job_roles", "expected_args": {"roles": ["data-analyst", "ingenieur-ia"]}}
+{"id": 67, "kind": "implicit", "prompt": "Commercial B2B ou directeur commercial : lequel recruter pour ma PME ?", "expected_tool": "compare_job_roles", "expected_args": {"roles": ["commercial-b2b", "directeur-commercial"]}}
+{"id": 68, "kind": "implicit", "prompt": "Aide-soignant ou infirmier, quelles différences de missions ?", "expected_tool": "compare_job_roles", "expected_args": {"roles": ["aide-soignant", "infirmier"]}}
+{"id": 69, "kind": "implicit", "prompt": "Développeur web vs développeur Python ?", "expected_tool": "compare_job_roles", "expected_args": {"roles": ["developpeur-web", "developpeur-python"]}}
+{"id": 70, "kind": "implicit", "prompt": "Cariste ou préparateur de commandes pour mon entrepôt ?", "expected_tool": "compare_job_roles", "expected_args": {"roles": ["cariste", "preparateur-commandes"]}}
+{"id": 71, "kind": "implicit", "prompt": "Quels sont les prérequis indispensables pour un technicien de maintenance éolienne ?", "expected_tool": "get_job_requirements", "expected_args": {"role": "technicien-eolien"}}
+{"id": 72, "kind": "implicit", "prompt": "Qu’est-ce qui est obligatoire vs souhaitable pour un assistant dentaire ?", "expected_tool": "get_job_requirements", "expected_args": {"role": "assistant-dentaire"}}
+{"id": 73, "kind": "implicit", "prompt": "Prérequis pour recruter un menuisier poseur ?", "expected_tool": "get_job_requirements", "expected_args": {"role": "menuisier"}}
+{"id": 74, "kind": "implicit", "prompt": "Que dois-je exiger d’un ouvrier maraîcher saisonnier ?", "expected_tool": "get_job_requirements", "expected_args": {"role": "ouvrier-maraicher"}}
+{"id": 75, "kind": "implicit", "prompt": "Quels points clarifier avant de publier une offre de chargé de recrutement ?", "expected_tool": "get_job_requirements", "expected_args": {"role": "charge-recrutement"}}
+{"id": 76, "kind": "implicit", "prompt": "Trouve le métier qui correspond à « conducteur d’engins agricoles ».", "expected_tool": "search_job_roles", "expected_args": {"query": "conducteur d’engins agricoles"}}
+{"id": 77, "kind": "implicit", "prompt": "Quel intitulé utiliser pour quelqu’un qui fait de la paie et de l’administration du personnel ?", "expected_tool": "search_job_roles", "expected_args": {"query": "paie administration du personnel"}}
+{"id": 78, "kind": "implicit", "prompt": "Des conseils pour mieux mener mes entretiens de recrutement ?", "expected_tool": "get_recruitment_resources", "expected_args": {"query": "entretien"}}
+{"id": 79, "kind": "implicit", "prompt": "Des ressources pour rédiger une bonne annonce ?", "expected_tool": "get_recruitment_resources", "expected_args": {"query": "annonce"}}
+{"id": 80, "kind": "implicit", "prompt": "Une offre de boulanger pour une boulangerie artisanale à Rennes.", "expected_tool": "generate_job_description", "expected_args": {"role": "boulanger"}}
+{"id": 81, "kind": "negative", "prompt": "Écris un poème sur l'hiver.", "expected_tool": null, "expected_args": {}}
+{"id": 82, "kind": "negative", "prompt": "Traduis cette phrase en anglais : « Le rapport est prêt ».", "expected_tool": null, "expected_args": {}}
+{"id": 83, "kind": "negative", "prompt": "Explique la photosynthèse à un enfant de 10 ans.", "expected_tool": null, "expected_args": {}}
+{"id": 84, "kind": "negative", "prompt": "Quelle est la capitale de l'Australie ?", "expected_tool": null, "expected_args": {}}
+{"id": 85, "kind": "negative", "prompt": "Corrige ce code Python qui lève une KeyError.", "expected_tool": null, "expected_args": {}}
+{"id": 86, "kind": "negative", "prompt": "Résume les causes de la Première Guerre mondiale.", "expected_tool": null, "expected_args": {}}
+{"id": 87, "kind": "negative", "prompt": "Aide-moi à écrire ma lettre de motivation pour un poste de comptable.", "expected_tool": null, "expected_args": {}}
+{"id": 88, "kind": "negative", "prompt": "Améliore mon CV de développeur web.", "expected_tool": null, "expected_args": {}}
+{"id": 89, "kind": "negative", "prompt": "Combien de jours de congés payés ai-je droit en France ?", "expected_tool": null, "expected_args": {}}
+{"id": 90, "kind": "negative", "prompt": "Analyse ces trois CV et dis-moi qui embaucher.", "expected_tool": null, "expected_args": {}}
+{"id": 91, "kind": "negative", "prompt": "Donne-moi la météo à Lyon demain.", "expected_tool": null, "expected_args": {}}
+{"id": 92, "kind": "negative", "prompt": "Recette de la pâte à crêpes.", "expected_tool": null, "expected_args": {}}
+{"id": 93, "kind": "negative", "prompt": "Comment négocier mon salaire lors d'un entretien ?", "expected_tool": null, "expected_args": {}}
+{"id": 94, "kind": "negative", "prompt": "Écris un tweet pour annoncer notre levée de fonds.", "expected_tool": null, "expected_args": {}}
+{"id": 95, "kind": "negative", "prompt": "Calcule 15 % de 2 340 €.", "expected_tool": null, "expected_args": {}}
+{"id": 96, "kind": "negative", "prompt": "Comment licencier un salarié pour faute grave ?", "expected_tool": null, "expected_args": {}}
+{"id": 97, "kind": "negative", "prompt": "Quels sont les meilleurs films de 2026 ?", "expected_tool": null, "expected_args": {}}
+{"id": 98, "kind": "negative", "prompt": "Envoie cette offre sur LinkedIn et Indeed.", "expected_tool": null, "expected_args": {}}
+{"id": 99, "kind": "negative", "prompt": "Rédige un e-mail commercial pour vendre notre logiciel.", "expected_tool": null, "expected_args": {}}
+{"id": 100, "kind": "negative", "prompt": "Quel est le taux de chômage actuel en France ?", "expected_tool": null, "expected_args": {}}

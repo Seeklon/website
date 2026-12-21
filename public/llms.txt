@@ -1,0 +1,25 @@
+# Seeklon
+
+> Seeklon est un logiciel de recrutement (ATS) pour les PME françaises. Le site publie aussi une base ouverte de fiches métier, de modèles d’offres d’emploi, de guides d’entretien et d’e-mails RH, consultable sans compte par les personnes et par les assistants IA.
+
+Les modèles d’offres sont des exemples à adapter. Ils ne correspondent à aucun poste ouvert. Les définitions de métiers citent le ROME 4.0 de France Travail et les repères de salaire citent l’Insee, avec licence et date.
+
+## Assistants IA
+
+- [Serveur MCP public](https://www.seeklon.com/documentation/mcp): adresse https://www.seeklon.com/mcp, Streamable HTTP, lecture seule, sans authentification. 12 outils : recherche de métier, fiche, offre personnalisée, modèle d’offre, compétences, salaire, guide d’entretien, e-mail RH, grille de présélection, ressources, comparaison, prérequis.
+- [API REST et OpenAPI](https://www.seeklon.com/openapi.json): recherche et fiche complète par métier.
+
+## Ressources de recrutement
+
+- [Générateur d’offre d’emploi](https://www.seeklon.com/outils-recrutement): gratuit, sans inscription.
+- [Fiches métiers](https://www.seeklon.com/metiers)
+- [Modèles d’offres d’emploi](https://www.seeklon.com/modeles-offres-emploi)
+- [Questions d’entretien](https://www.seeklon.com/questions-entretien)
+- [Repères de salaire](https://www.seeklon.com/salaires)
+- [Modèles d’e-mails de recrutement](https://www.seeklon.com/modeles-emails-recrutement)
+- [Rédiger une fiche de poste](https://www.seeklon.com/fiches-de-poste)
+
+## Produit
+
+- [Seeklon](https://www.seeklon.com/): centraliser les candidatures, analyser les CV, comparer les candidats selon des critères explicables.
+- [Blog](https://www.seeklon.com/blog)
