@@ -1,28 +1,28 @@
 ---
-title: "Délai de recrutement en France en 2027 : repères et calcul"
+title: "Délai de recrutement en France pour 2027 et calcul en jours"
 date: "2026-12-09"
 edition: "2027"
 previousEditionSlug: "benchmark-delai-recrutement-france"
+updatedDate: "2026-12-21"
 category: "Conseils Recrutement"
-excerpt: "Combien de temps prévoir pour recruter en France en 2027 ? Retrouvez le repère Apec pour les cadres, un exemple de recrutement IT et un modèle de calcul pour PME."
+excerpt: "Combien de temps pour recruter un cadre ou un développeur en France ? Repères Apec, calcul en jours, date d’arrivée et modèle de suivi pour une PME."
 coverImage: "/logo.png"
 draft: false
 ---
 
-Pour planifier une embauche en 2027, retenez un ordre de grandeur et mesurez votre propre délai. L’Apec situe **autour de 12 semaines la durée moyenne du dernier recrutement de cadre** dans son enquête publiée en mai 2026, qui porte sur des embauches réalisées en 2025. Elle a interrogé 1 150 entreprises privées d’au moins dix salariés ayant recruté au moins un cadre. Ce point de comparaison est utile pour un poste cadre. Pour un métier ou un bassin d’emploi précis, complétez-le avec vos recrutements comparables et les données locales. [Apec – Pratiques de recrutement de cadres 2026, p. 3](https://corporate.apec.fr/home/nos-etudes/toutes-nos-etudes/pratiques-de-recrutement-de-cadres-2026.html)
+Un poste ouvert le 11 janvier, accepté le 1er février et occupé le 1er mars représente **21 jours pour recruter et 49 jours avant l’arrivée**. Ce calendrier fictif illustre pourquoi une PME doit prévoir le temps de recherche et le délai de disponibilité séparément.
+
+Pour les postes de cadre, l’Apec rapporte **environ 12 semaines en moyenne** pour le dernier recrutement déclaré par 1 150 entreprises privées d’au moins dix salariés ayant recruté un cadre en 2025. Utilisez ce repère pour les cadres, puis affinez votre calendrier avec des postes comparables. [Apec – Pratiques de recrutement de cadres 2026, p. 3](https://corporate.apec.fr/home/nos-etudes/toutes-nos-etudes/pratiques-de-recrutement-de-cadres-2026.html)
 
 ## Quels chiffres utiliser pour fixer un délai ?
 
 | Source | Ce qu’elle mesure | Comment l’utiliser |
 |---|---|---|
 | Apec, édition 2026 | Durée moyenne du dernier recrutement de cadre déclaré par les entreprises interrogées | Donner un ordre de grandeur pour les recrutements de cadres. Comparer à périmètre et méthode aussi proches que possible. |
-| SmartRecruiters, benchmark France 2025 | Médiane de 39 jours pour le délai de recrutement dans les données françaises de l’éditeur | Se comparer à un échantillon de marché couvrant plusieurs types de postes. |
 | France Travail, BMO 2026 | Intentions d’embauche et difficultés anticipées par les établissements, par métier et bassin d’emploi | Choisir le canal à tester et prévoir une marge pour le sourcing. Le taux de difficultés anticipées s’exprime en pourcentage de projets. |
 | Historique de votre PME | Dates d’ouverture, d’acceptation et d’arrivée sur des postes comparables | Établir le calendrier de l’entreprise et repérer l’étape à raccourcir. |
 
-Le benchmark SmartRecruiters s’appuie sur 18,3 millions de candidatures en France dans les données de l’éditeur. Les **39 jours** de médiane et les **12 semaines** d’ordre de grandeur de l’Apec portent sur des populations, des périodes observées et des mesures différentes. Choisissez le repère qui répond à votre question. [SmartRecruiters – France Benchmark Recruiting Metrics 2025](https://www.smartrecruiters.com/resources/article/france-benchmark-recruiting-metrics/)
-
-L’enquête BMO 2026 de France Travail s’appuie sur près de 416 000 réponses. Cherchez d’abord votre métier dans le bassin d’emploi du poste. Pour un développement logiciel en hybride, élargissez ensuite la recherche aux bassins compatibles avec la présence demandée. Utilisez les difficultés déclarées pour décider où consacrer du temps au sourcing. [France Travail – Besoins en Main-d’Œuvre 2026](https://statistiques.francetravail.org/bmo)
+L’enquête BMO 2026 de France Travail s’appuie sur près de 416 000 réponses. Cherchez d’abord votre métier dans le bassin d’emploi du poste. Pour un poste de développeur en mode hybride, élargissez ensuite la recherche aux bassins compatibles avec la présence demandée. Utilisez les difficultés déclarées pour décider où consacrer du temps au sourcing. [France Travail – Besoins en Main-d’Œuvre 2026](https://statistiques.francetravail.org/bmo)
 
 ## Comment calculer le délai de recrutement ?
 
@@ -40,11 +40,13 @@ Choisissez une population comparable, indiquez le nombre de recrutements et publ
 
 ## Combien de temps prévoir pour un recrutement IT ?
 
-Le volet technologie du benchmark SmartRecruiters 2025 donne une médiane observée de **48 jours**. Le périmètre couvre les postes de tout type proposés par les entreprises technologiques de l’échantillon mondial. Pour prévoir le délai d’un recrutement IT en France, utilisez donc votre historique pour des métiers et des zones similaires, puis complétez-le avec les données locales de tension du marché. [SmartRecruiters – Technology Benchmark Recruiting Metrics 2025](https://www.smartrecruiters.com/resources/article/technology-benchmark-recruiting-metrics/)
-
-Commencez par trois informations du brief qui changent la recherche. Par exemple, un développeur backend doit-il reprendre une astreinte dès son arrivée ? La présence au bureau est-elle nécessaire deux jours par semaine ? Qui peut évaluer la compétence technique pendant la période d’entretiens ? Ce sont des paramètres à cadrer avant de choisir vos canaux et de bloquer des créneaux.
+Pour estimer le délai, partez de recrutements similaires dans le même bassin d’emploi. Trois questions peuvent changer le calendrier. Par exemple, un développeur backend doit-il reprendre une astreinte dès son arrivée ? La présence au bureau est-elle nécessaire deux jours par semaine ? Qui peut évaluer la compétence technique pendant la période d’entretiens ? Ce sont des paramètres à cadrer avant de choisir vos canaux et de bloquer des créneaux.
 
 **Exemple de planning à construire avec votre équipe.** Si les recherches comparables ont nécessité trois semaines pour constituer la shortlist, prévoyez ces trois semaines au calendrier. Ajoutez le temps d’entretien et de décision à partir des disponibilités réelles, puis estimez le préavis après avoir posé la question aux candidats. Fixez une date de revue du sourcing et un seuil de candidatures répondant aux critères du poste. Vous pourrez alors revoir la fourchette, le lieu ou le canal avant d’avoir épuisé tout le délai.
+
+Dans l’exemple du développeur, l’équipe valide le poste le 11 janvier et reçoit la candidature le 18. Elle répond le 20 janvier pour proposer un entretien. Le candidat a attendu **deux jours** et **neuf jours** se sont écoulés depuis la validation du poste. Pour repérer où gagner du temps, relevez ces trois dates dans votre propre suivi.
+
+Si la première semaine se perd avant la mise en ligne, [préparez l’offre avec le manager](/blog/rediger-offre-emploi-2027). Si l’annonce attire peu de profils pertinents, [comparez les sites d’emploi](/blog/comparatif-sites-emploi-2027). Pour un poste d’encadrement, [fixez aussi les étapes de décision avec la direction](/blog/recruter-cadre-pme).
 
 Raisonnez de la même façon pour un autre métier. Pour un poste commercial, vérifiez que le manager qui évalue la mise en situation sera disponible. Pour un poste comptable, confrontez votre planning aux semaines de clôture et aux disponibilités des personnes qui doivent interviewer. [Préparer le brief avec le manager](/blog/intake-meeting-recruteur-manager)
 
@@ -69,3 +71,9 @@ Copiez une ligne par poste dans un tableur. Conservez plusieurs lignes lorsque l
 | Développeur backend – exemple | 11/01/2027 | 18/01/2027 | 01/02/2027 | 01/03/2027 | Qualification technique et créneaux d’entretien |
 
 Pour décider si le planning tient, ajoutez la date à laquelle le renfort est attendu et nommez la personne qui peut agir sur le blocage. Lors de la revue de mars, confrontez ces dates au [budget recrutement 2027](/blog/budget-recrutement-2027) et aux [KPI de recrutement pour PME](/blog/tableau-bord-recrutement-pme).
+
+## Que faire si la date d’arrivée change ?
+
+Si le candidat de l’exemple confirme une disponibilité le 15 mars, le délai de recrutement reste de 21 jours. L’équipe doit désormais couvrir **63 jours** après l’ouverture. Décidez quelles tâches confier temporairement à un collègue et actualisez le [plan du premier trimestre](/blog/plan-recrutement-premier-trimestre).
+
+Si le retard vient de la sélection, [repérez dans la démonstration de Seeklon comment suivre les candidatures par étape](/product#demo-video) et identifiez les dossiers qui attendent votre décision.
