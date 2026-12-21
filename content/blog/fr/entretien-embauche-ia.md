@@ -1,15 +1,17 @@
 ---
-title: "Préparer un entretien d’embauche avec l’IA, côté recruteur"
+title: "Entretien d’embauche avec l’IA en 2027 — guide du recruteur"
 date: "2026-02-15"
 publishDate: "2026-12-21"
 updatedDate: "2026-12-21"
 category: "Conseils Recrutement"
-excerpt: "Transformez une ligne de CV en question d’entretien. Exemple de guide avec des questions communes, des relances individuelles et des points à vérifier."
+excerpt: "Pour vos entretiens de recrutement en 2027, transformez une ligne de CV en questions précises et repérez les suppositions de l’IA avant de rencontrer le candidat."
 coverImage: "/logo.png"
 draft: false
 ---
 
 Un CV mentionne « coordination des livraisons ». La personne a-t-elle négocié les délais avec les transporteurs, mis à jour un tableau ou prévenu les clients ? L’IA peut proposer des questions à partir de cette ligne et de la fiche de poste. À vous de vérifier la formulation et de laisser la personne expliquer ce qu’elle a fait.
+
+Avant vos premiers entretiens de 2027, faites un essai sur un CV fictif. Pour chaque question que l’IA suggère, soulignez le passage du CV ou de l’offre qui la justifie. Si vous ne trouvez rien, reformulez la question ou écartez-la.
 
 ## Que préparer avant de lire les CV ?
 

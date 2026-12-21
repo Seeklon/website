@@ -1,10 +1,10 @@
 ---
-title: "Entretien structuré ou non structuré ? Exemple et grille"
+title: "Entretien structuré ou non structuré en 2027 ?"
 date: "2026-05-18"
 publishDate: "2026-12-21"
 updatedDate: "2026-12-21"
 category: "Technologie RH"
-excerpt: "Préparez un entretien structuré avec trois questions, des critères observables et une grille à copier. Exemple de comparaison de deux candidats en PME."
+excerpt: "Préparez vos entretiens de 2027 avec trois questions communes et une grille à copier. Comparez les réponses de deux candidats à un poste de support client."
 coverImage: "/logo.png"
 draft: false
 ---
@@ -13,7 +13,7 @@ Un **entretien structuré** pose aux candidats les mêmes questions principales 
 
 ## Quelle différence dans la pratique ?
 
-Vous recrutez une personne pour le support client. Le premier candidat parle longuement de sa maîtrise d’un logiciel. Le deuxième décrit un conflit entre deux clients pressés. À la fin des deux échanges, vous ignorez toujours comment le premier arbitre une urgence et comment le second documente son travail.
+En janvier 2027, vous devez départager deux candidats pour un poste au support client. Le premier candidat parle longuement de sa maîtrise d’un logiciel. Le deuxième décrit un conflit entre deux clients pressés. À la fin des deux échanges, vous ignorez toujours comment le premier arbitre une urgence et comment le second documente son travail.
 
 | Entretien non structuré | Entretien structuré |
 | --- | --- |

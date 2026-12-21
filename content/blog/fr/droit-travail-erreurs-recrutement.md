@@ -1,17 +1,17 @@
 ---
-title: "Droit du travail et recrutement en France, 10 erreurs à éviter"
+title: "Recrutement et droit du travail en 2027 — 10 erreurs à éviter"
 date: "2026-05-25"
 publishDate: "2026-12-21"
 updatedDate: "2026-12-21"
 category: "Conseils Recrutement"
-excerpt: "Dix contrôles pour les PME en France, de la rédaction de l’annonce à l’embauche. Questions d’entretien, conservation des CV, tests et période d’essai."
+excerpt: "Préparez vos embauches de 2027 en France. Vérifiez les critères de l’annonce, les questions d’entretien, la conservation des CV et la période d’essai."
 coverImage: "/logo.png"
 draft: false
 ---
 
 Peut-on demander si une personne est disponible le samedi ? Oui, si le poste impose cette présence. Demandez quels horaires elle peut assurer et laissez sa situation familiale en dehors de l’entretien. Le même principe guide la sélection des CV et la prise de notes. Chaque information demandée doit avoir un lien direct et nécessaire avec le poste ou l’évaluation des aptitudes.
 
-Ce guide concerne le secteur privé en France. Pour un métier réglementé ou un contrat particulier, vérifiez les règles propres au poste et la convention collective applicable.
+Vous préparez une embauche en 2027 dans le secteur privé en France ? Consultez les règles en vigueur quand vous publiez l’offre, puis à la signature du contrat. Tenez compte de la convention collective applicable et des dispositions propres au métier ou au contrat.
 
 ## Avant de publier une offre
 

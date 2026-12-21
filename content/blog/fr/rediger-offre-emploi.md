@@ -4,7 +4,7 @@ date: "2026-02-09"
 publishDate: "2026-12-21"
 updatedDate: "2026-12-21"
 category: "Conseils Recrutement"
-excerpt: "Sept étapes pour retravailler une annonce existante. Exemples de titres, de missions et de fourchettes de salaire, puis une liste de vérification."
+excerpt: "Améliorez une annonce existante en sept étapes avec ce guide de 2026. Pour un nouveau poste, retrouvez aussi le modèle d’offre d’emploi 2027."
 coverImage: "/logo.png"
 draft: false
 ---
@@ -12,6 +12,8 @@ draft: false
 Pour améliorer une offre d’emploi, faites-la lire à une personne qui ne connaît pas le poste. Demandez-lui ce qu’elle ferait le premier mois, où elle travaillerait et comment elle pourrait postuler. Les hésitations indiquent les passages à reprendre.
 
 Cette édition 2026 présente sept corrections possibles sur une annonce existante. Les montants et les conditions ci-dessous illustrent la rédaction. Remplacez-les par les éléments validés chez vous.
+
+Vous créez un poste ? Le [modèle d’offre d’emploi 2027](/blog/rediger-offre-emploi-2027) propose une trame à remplir et un exemple de CDI à adapter.
 
 ## 1. Choisir un titre précis
 

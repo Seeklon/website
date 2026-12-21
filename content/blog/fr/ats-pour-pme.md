@@ -1,10 +1,10 @@
 ---
-title: "ATS pour PME ou Excel pour gérer ses candidatures ?"
+title: "ATS pour PME ou Excel en 2027 ? Comparatif sur deux postes"
 date: "2026-04-06"
 publishDate: "2026-12-21"
 updatedDate: "2026-12-21"
 category: "Conseils Recrutement"
-excerpt: "Recruter sans service RH, du premier CV à la décision. Testez votre suivi sur trois dossiers et passez d’Excel à un ATS sans perdre les relances."
+excerpt: "Pour vos recrutements de 2027, testez Excel et un ATS sur trois candidatures fictives. Comparez les accès, les relances et le coût pour deux postes."
 coverImage: "/logo.png"
 draft: false
 ---
@@ -39,7 +39,7 @@ Pour chaque essai, indiquez ce que l’outil permet, ce qui demande une option e
 
 ## Comment comparer deux logiciels sur les mêmes postes ?
 
-Prenons une PME de 35 salariés qui ouvre deux postes en même temps, un en support et un en vente. Une personne coordonne les recrutements. Chaque manager doit pouvoir consulter uniquement les candidatures de son équipe.
+En janvier 2027, une PME fictive de 35 salariés prévoit d’ouvrir deux postes en même temps, un en support et un en vente. Une personne coordonne les recrutements. Chaque manager doit pouvoir consulter uniquement les candidatures de son équipe.
 
 D’après les pages des éditeurs consultées le 21 décembre 2026, [Taleez](https://taleez.com/tarifs) annonce des recrutements et des utilisateurs illimités et adapte son devis à l’effectif et aux besoins de diffusion. [Flatchr](https://www.flatchr.io/faq) décrit la multidiffusion des annonces, le suivi des canaux et l’export des données d’analyse. Pour vérifier ce que couvre chaque devis, soumettez le même exercice aux deux éditeurs.
 
