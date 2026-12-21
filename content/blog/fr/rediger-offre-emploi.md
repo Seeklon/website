@@ -1,7 +1,7 @@
 ---
 title: "Rédiger une offre d’emploi attractive en 2026 en 7 étapes"
 date: "2026-02-09"
-publishDate: "2026-02-09"
+publishDate: "2026-12-21"
 updatedDate: "2026-12-21"
 category: "Conseils Recrutement"
 excerpt: "Sept étapes pour retravailler une annonce existante. Exemples de titres, de missions et de fourchettes de salaire, puis une liste de vérification."

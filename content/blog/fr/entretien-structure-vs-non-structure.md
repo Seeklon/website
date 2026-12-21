@@ -1,7 +1,7 @@
 ---
 title: "Entretien structuré ou non structuré ? Exemple et grille"
 date: "2026-05-18"
-publishDate: "2026-05-18"
+publishDate: "2026-12-21"
 updatedDate: "2026-12-21"
 category: "Technologie RH"
 excerpt: "Préparez un entretien structuré avec trois questions, des critères observables et une grille à copier. Exemple de comparaison de deux candidats en PME."

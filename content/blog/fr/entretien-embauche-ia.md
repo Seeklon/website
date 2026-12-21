@@ -1,7 +1,7 @@
 ---
 title: "Préparer un entretien d’embauche avec l’IA, côté recruteur"
 date: "2026-02-15"
-publishDate: "2026-02-23"
+publishDate: "2026-12-21"
 updatedDate: "2026-12-21"
 category: "Conseils Recrutement"
 excerpt: "Transformez une ligne de CV en question d’entretien. Exemple de guide avec des questions communes, des relances individuelles et des points à vérifier."
