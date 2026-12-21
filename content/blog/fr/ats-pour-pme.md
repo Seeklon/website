@@ -1,7 +1,7 @@
 ---
 title: "ATS pour PME ou Excel pour gérer ses candidatures ?"
 date: "2026-04-06"
-publishDate: "2026-04-06"
+publishDate: "2026-12-21"
 updatedDate: "2026-12-21"
 category: "Conseils Recrutement"
 excerpt: "Recruter sans service RH, du premier CV à la décision. Testez votre suivi sur trois dossiers et passez d’Excel à un ATS sans perdre les relances."

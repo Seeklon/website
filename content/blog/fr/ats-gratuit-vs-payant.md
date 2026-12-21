@@ -1,7 +1,7 @@
 ---
 title: "ATS gratuit ou payant ? Calcul du coût sur 12 mois"
 date: "2026-06-15"
-publishDate: "2026-06-15"
+publishDate: "2026-12-21"
 updatedDate: "2026-12-21"
 category: "Technologie RH"
 excerpt: "Comparez le coût de deux logiciels de recrutement en intégrant les options, le paramétrage et votre temps. Exemple pour une PME et seuil de rentabilité."

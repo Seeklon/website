@@ -1,6 +1,7 @@
 ---
 title: "Comment rédiger une offre d’emploi en 2027 avec un modèle complet"
 date: "2026-12-09"
+publishDate: "2026-12-21"
 updatedDate: "2026-12-21"
 edition: "2027"
 previousEditionSlug: "rediger-offre-emploi"

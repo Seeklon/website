@@ -1,7 +1,7 @@
 ---
 title: "How to improve a job advert in 7 steps for 2026"
 date: "2026-02-09"
-publishDate: "2026-02-09"
+publishDate: "2026-12-21"
 updatedDate: "2026-12-21"
 category: "Recruitment Tips"
 excerpt: "Revise an existing job advert in seven steps. See examples of job titles, responsibilities and salary ranges, then use a final publishing checklist."

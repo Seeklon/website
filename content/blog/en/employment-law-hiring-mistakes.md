@@ -1,7 +1,7 @@
 ---
 title: "10 employment law mistakes to avoid when hiring in Great Britain"
 date: "2026-05-25"
-publishDate: "2026-05-25"
+publishDate: "2026-12-21"
 updatedDate: "2026-12-21"
 category: "Recruitment Tips"
 excerpt: "A checklist for employers in England, Scotland and Wales covering fair job adverts, interview adjustments, CV retention, job offers and right-to-work checks."

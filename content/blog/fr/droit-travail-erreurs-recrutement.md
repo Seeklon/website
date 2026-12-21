@@ -1,7 +1,7 @@
 ---
 title: "Droit du travail et recrutement en France, 10 erreurs à éviter"
 date: "2026-05-25"
-publishDate: "2026-05-25"
+publishDate: "2026-12-21"
 updatedDate: "2026-12-21"
 category: "Conseils Recrutement"
 excerpt: "Dix contrôles pour les PME en France, de la rédaction de l’annonce à l’embauche. Questions d’entretien, conservation des CV, tests et période d’essai."

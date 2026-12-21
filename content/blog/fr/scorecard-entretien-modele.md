@@ -2,7 +2,7 @@
 title: "Scorecard d’entretien : modèle prêt à l’emploi pour comparer les candidats objectivement"
 date: "2026-08-24"
 updatedDate: "2026-12-21"
-publishDate: "2026-08-24"
+publishDate: "2026-12-21"
 category: "Conseils Recrutement"
 excerpt: "Comparer les candidats au feeling crée des biais et des erreurs. Une scorecard simple rend vos entretiens plus objectifs et plus utiles."
 coverImage: "/logo.png"

@@ -1,7 +1,7 @@
 ---
 title: "How recruiters can prepare interview questions with AI"
 date: "2026-02-15"
-publishDate: "2026-02-23"
+publishDate: "2026-12-21"
 updatedDate: "2026-12-21"
 category: "Recruitment Tips"
 excerpt: "Turn a line on a CV into a useful interview question. See how to combine common questions with individual follow-ups and check suggestions from AI."
