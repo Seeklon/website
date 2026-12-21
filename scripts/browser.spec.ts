@@ -1,11 +1,14 @@
-/** Run against a local, already-running Next.js server with npx playwright test scripts/browser.spec.ts --workers=1. */
+/** Run against a local, already-running Next.js server with npx playwright test scripts/browser.spec.ts --workers=1.
+ *  BROWSER_BASE=https://www.seeklon.com runs the same checks against production. */
 import { test, expect } from '@playwright/test'
 import { paths, sections } from '../components/recruitment/pages'
 import { roles } from '../lib/recruitment/catalog'
 
-const base = 'http://localhost:' + (process.env.BROWSER_PORT || '3000')
+const base = process.env.BROWSER_BASE || 'http://localhost:' + (process.env.BROWSER_PORT || '3000')
 test.use({
   baseURL: base, locale: 'fr-FR',
+  // Classe ces appels en tests internes dans la mesure d’usage, y compris en production.
+  extraHTTPHeaders: { 'x-seeklon-test': '1' },
   launchOptions: { executablePath: process.env.CHROMIUM_PATH },
 })
 
@@ -72,6 +75,7 @@ test('Titres, données structurées, canonicals, liens et sitemap', async ({ req
   const sitemap = await (await request.get('/sitemap.xml')).text()
   const titles = new Set<string>()
   const descriptions = new Set<string>()
+  const blog = new Set<string>()
   const routes = [...Object.keys(sections).map(section => '/' + section), ...roles.flatMap(r =>
     ['/metiers/' + r.slug, '/modeles-offres-emploi/' + r.slug])]
   const valid = new Set([...routes, '/mcp', '/documentation/mcp'])
@@ -94,7 +98,17 @@ test('Titres, données structurées, canonicals, liens et sitemap', async ({ req
     expect(sitemap.includes('<loc>' + origin + path + '</loc>'), path).toBe(paths.includes(path))
     for (const match of Array.from(html.matchAll(/<a [^>]*href="(\/[^"?#]*)/g))) {
       if (match[1].split('/')[1] in sections) expect(valid.has(match[1]), path + ' → ' + match[1]).toBe(true)
+      if (match[1].startsWith('/blog/')) blog.add(match[1])
     }
+  }
+  // Liens vers les articles de référence du blog et fichiers machines hors index.
+  expect(blog.size).toBeGreaterThanOrEqual(6)
+  for (const href of Array.from(blog)) expect((await request.get(href)).status(), href).toBe(200)
+  for (const file of ['/api/metiers', '/api/metiers/comptable', '/openapi.json', '/llms.txt', '/.well-known/mcp/server.json']) {
+    const response = await request.get(file)
+    expect(response.status(), file).toBe(200)
+    expect(response.headers()['x-robots-tag'], file).toBe('noindex')
+    expect(sitemap.includes(origin + file + '<'), file).toBe(false)
   }
   expect((await request.get('/metiers/metier-inexistant')).status()).toBe(404)
   expect((await request.get('/en/metiers')).status()).toBe(404)

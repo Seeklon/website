@@ -1,6 +1,6 @@
 # Chantier local du 21 décembre 2026
 
-Branche tmp/recruitment-mcp, origine main 53050ef vérifiée. Aucune publication autorisée.
+Branche tmp/recruitment-mcp, origine main 53050ef vérifiée. Publication en production autorisée par Thomas et effectuée le 21 décembre 2026 (commit a12f8e3).
 Point d’entrée Agentic, core, task-router, profil et index Seeklon consultés. Aucun dossier privé requis.
 
 ## Audit
@@ -26,3 +26,8 @@ Fait :
 - documentation : README, intégration app, mesure, distribution, qualité, coûts, priorités, échantillon de contrôle.
 
 Reste : tests réels dans ChatGPT et Claude, relecture des 35 fiches non indexées, intégration côté application, extension du corpus.
+
+## Mise en production et audit SEO du 21 décembre 2026
+
+- Mise en production sur www.seeklon.com, vérifiée par 24 adresses, 80 appels MCP avec le client officiel, la limite de débit et les scénarios navigateur.
+- Audit de cannibalisation avec le blog et entre pages générées. Une seule page indexée par requête principale. Les modèles par métier, `/fiches-de-poste`, `/modeles-offres-emploi` et `/modeles-emails-recrutement` passent en `noindex, follow` et renvoient vers l’article de référence du blog. Le sitemap passe de 38 à 20 URL de recrutement. Fichiers machines en `X-Robots-Tag: noindex`. Détails dans `SEO.md`.

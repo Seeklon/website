@@ -1,6 +1,6 @@
 # Base métier, générateur et serveur MCP Seeklon
 
-Documentation technique du chantier « Recruitment Intelligence ». État local, non déployé.
+Documentation technique du chantier « Recruitment Intelligence ». En production sur www.seeklon.com depuis le 21 décembre 2026. Règles d’indexation dans `SEO.md`.
 
 ## Architecture
 
@@ -35,7 +35,7 @@ python3 scripts/sources.py # régénère references.json et directory.json depui
 1. Ajouter l’entrée dans `editorial.ts` (trois contextes réellement différents, une question de mise en situation, un métier connexe existant).
 2. Ajouter la ligne `slug,rome,pcs,target,training` dans `scripts/sources-map.csv` puis relancer `scripts/sources.py`.
 3. Lancer `npm run test:recruitment`. Le test de quasi-doublons refuse un contexte trop proche d’un autre.
-4. La fiche est servie par le MCP et le générateur, mais reste hors index (`noindex`, hors sitemap) tant qu’elle n’est pas ajoutée à `sample` dans `components/recruitment/pages.ts` après relecture humaine.
+4. La fiche est servie par le MCP et le générateur, mais reste hors index (`noindex`, hors sitemap) tant qu’elle n’est pas ajoutée à `sample` dans `components/recruitment/pages.ts` après relecture humaine. Seule la fiche `/metiers/<métier>` entre alors dans le sitemap. La page de modèles du métier reste hors index (voir `SEO.md`).
 
 ## Contrat MCP
 

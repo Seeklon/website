@@ -45,4 +45,4 @@ Limites constatées :
 
 ## Indexation
 
-Seules les 15 fiches du lot de contrôle et leurs pages de modèles sont indexables (38 URL ajoutées au sitemap). Les 35 autres fiches sont servies avec `noindex, follow` jusqu’à relecture humaine. Les pages anglaises de ces sections renvoient 404.
+Seules les 15 fiches `/metiers/<métier>` du lot de contrôle sont indexables, avec quatre rubriques (`/outils-recrutement`, `/metiers`, `/questions-entretien`, `/salaires`) et `/documentation/mcp`, soit 20 URL dans le sitemap. Les pages de modèles par métier, les rubriques qui recoupent un article du blog et les 35 autres fiches sont servies avec `noindex, follow`. Les pages anglaises de ces sections renvoient 404. Règles et justification dans `SEO.md`.

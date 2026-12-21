@@ -6,7 +6,7 @@ import { pageMetadata } from '@/lib/metadata'
 import { romeSource } from '@/lib/recruitment/sources'
 import { SITE_URL } from '@/lib/site'
 import { emails, guide, offer, requirements, roles, type Role } from '@/lib/recruitment/catalog'
-import { eligible, sections, updated, type Section, type Detail } from './pages'
+import { guides, paths, sections, updated, type Section, type Detail } from './pages'
 
 const link = 'text-azure-deep underline decoration-azure/40 underline-offset-4 hover:decoration-current'
 const heading = 'mb-4 mt-9 text-[26px] font-medium leading-tight tracking-tight'
@@ -17,16 +17,29 @@ const roleBySlug = new Map(roles.map(r => [r.slug, r]))
 function info(section: Section, role?: Role) {
   const path = '/' + section + (role ? '/' + role.slug : '')
   const [title, description] = !role ? sections[section] : section === 'metiers'
-    ? [role.title + ' · Fiche métier', 'Missions et entretien pour le métier « ' + role.title + ' ». Comment évaluer les compétences pour ' + role.mission + ' ?']
+    ? [role.title + ' : fiche de poste, missions et compétences', 'Missions et entretien pour le métier « ' + role.title + ' ». Comment évaluer les compétences pour ' + role.mission + ' ?']
     : [role.title + ' · Trois modèles d’offre', 'Rédigez une offre pour le poste « ' + role.title + ' ». Trois exemples à personnaliser avec votre contexte, vos conditions de travail et vos critères.']
   return { path, title, description }
 }
 
+// Une page est indexable si et seulement si elle figure dans le sitemap (pages.ts).
 export function metadataFor(section: Section, role?: Role) {
+  const page = info(section, role)
   return {
-    ...pageMetadata({ ...info(section, role), locale: 'fr', languages: ['fr'], type: role ? 'article' : 'website' }),
-    ...(role && !eligible(role) ? { robots: { index: false, follow: true } } : {}),
+    ...pageMetadata({ ...page, locale: 'fr', languages: ['fr'], type: role ? 'article' : 'website' }),
+    ...(!paths.includes(page.path) ? { robots: { index: false, follow: true } } : {}),
   }
+}
+
+function Guides({ section }: { section: Section }) {
+  const items = guides[section]
+  if (!items) return null
+  return <div className="mt-9">
+    <h2 className="mb-3 text-xl font-medium">À lire sur le blog Seeklon</h2>
+    <ul className="list-disc space-y-2 pl-5">
+      {items.map(([slug, label]) => <li key={slug}><Link className={link} href={'/blog/' + slug}>{label}</Link></li>)}
+    </ul>
+  </div>
 }
 
 function Sources({ items }: { items: Role[] }) {
@@ -173,6 +186,7 @@ export function ResourcePage({ locale, section, role, children }: { locale: stri
       {!role && <p className="mt-5 max-w-3xl text-lg leading-relaxed text-ink-soft">{description}</p>}
       <div className="mt-8 rounded-[24px] border border-white bg-white/90 p-5 text-[17px] leading-relaxed md:p-10">
         {children ?? (role ? (section === 'metiers' ? <Profile role={role} /> : <Templates role={role} />) : <Directory section={section} />)}
+        {!(role && section === 'metiers') && <Guides section={section} />}
         {related && <p className="mt-5">Métier connexe · <Link className={link} href={'/metiers/' + related.slug}>{related.title}</Link></p>}
         <Sources items={role ? [role] : section === 'modeles-emails-recrutement' ? [] : roles} />
       </div>

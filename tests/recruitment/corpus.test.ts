@@ -3,7 +3,7 @@ import test from 'node:test'
 import fs from 'node:fs'
 import { roles, emails, offer, guide, search, normalize } from '../../lib/recruitment/catalog'
 import { profile } from '../../lib/recruitment/mcp'
-import { eligible, paths } from '../../components/recruitment/pages'
+import { eligible, guides, paths, sections, unindexed } from '../../components/recruitment/pages'
 import { control } from './control'
 
 
@@ -80,4 +80,18 @@ test('Indexation limitée aux pages qualifiées', () => {
   assert.equal(indexed.length, 15)
   assert.ok(!paths.includes('/mcp'))
   assert.equal(new Set(paths).size, paths.length)
+  // Une seule page indexée par métier : la fiche. Les rubriques qui recoupent un article
+  // du blog restent hors index.
+  assert.equal(paths.filter(p => p.startsWith('/modeles-offres-emploi')).length, 0)
+  for (const section of Array.from(unindexed)) assert.ok(!paths.includes('/' + section), section)
+  assert.equal(paths.length, Object.keys(sections).length - unindexed.size + indexed.length + 1)
+})
+
+test('Chaque rubrique en recoupement renvoie vers un article publié du blog', () => {
+  for (const section of Array.from(unindexed)) assert.ok(guides[section]?.length, section)
+  for (const [section, items] of Object.entries(guides)) for (const [slug] of items!) {
+    const file = 'content/blog/fr/' + slug + '.md'
+    assert.ok(fs.existsSync(file), section + ' → ' + slug)
+    assert.match(fs.readFileSync(file, 'utf8'), /^draft: false$/m, slug)
+  }
 })
