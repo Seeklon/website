@@ -1,164 +1,64 @@
 ---
-title: "How to write an attractive job posting: the complete 2026 guide"
+title: "How to improve a job advert in 7 steps for 2026"
 date: "2026-02-09"
 publishDate: "2026-02-09"
+updatedDate: "2026-12-21"
 category: "Recruitment Tips"
-excerpt: "A well-written job posting gets 3x more qualified applications. Discover the 7 key elements to attract top talent in 2026."
+excerpt: "Revise an existing job advert in seven steps. See examples of job titles, responsibilities and salary ranges, then use a final publishing checklist."
 coverImage: "/logo.png"
 draft: false
 ---
 
-In a job market where qualified candidates have choices, your job posting is your first sales pitch. Studies show that **76% of candidates** drop out if the posting is poorly written or incomplete.
+Give your job advert to someone unfamiliar with the role. Ask what they would do in their first month, where they would work and how they would apply. Any hesitation tells you which parts to revise.
 
-Yet most job postings look the same: an endless list of tasks, unrealistic requirements, and the famous "salary depending on profile" that drives away the best candidates.
+This 2026 guide covers seven edits to an existing advert. The pay and working arrangements are examples. Replace them with terms your team has approved.
 
-Here's the complete guide to writing a job posting that actually attracts the talent you're looking for.
+## 1. Choose a specific job title
 
-## 1. Job title: specific and searchable
+An internal label like “Project Alpha Lead” leaves readers guessing about the job. Try “Retail software implementation manager”. If you are deciding between titles, ask colleagues doing similar work which term they would search for.
 
-### Common mistakes
+Check the title and requirements against [Acas guidance on advertising a job](https://www.acas.org.uk/recruitment/how-to-advertise-a-job). Enter the location and contract type in the job board’s dedicated fields too.
 
-- Overly creative titles: "Code Ninja" or "Sales Rockstar" may be catchy but aren't what people search for on job boards
-- Too vague: "Project Officer" doesn't help candidates picture the role
-- Internal jargon: "Alpha Project Lead" only means something to your team
+## 2. Open with the reason for hiring
 
-### Best practice
+“We are growing our team” leaves one question unanswered. Why now? Tell the reader what lies ahead.
 
-Use the title candidates actually type into job search. You can check with tools like Google Trends or Indeed Hiring Insights.
+> Three shops will introduce our new till software this spring. You will plan the rollout with shop managers and train staff on site.
 
-**Optimized examples:**
-- "Full Stack JavaScript Developer – React/Node.js"
-- "B2B SaaS Sales – Enterprise"
-- "Digital Marketing Manager – E-commerce"
+## 3. Show what each responsibility involves
 
-## 2. The hook: grab attention in 3 lines
+| Wording to clarify | What the person will do |
+| --- | --- |
+| Manage the project | Agree launch dates with all three shops and notify the support team |
+| Support users | Run a training session and collect feedback on problems staff encounter |
+| Follow up | Check open issues after each launch and tell shop managers when they are resolved |
 
-The first lines of your posting determine whether the candidate keeps reading. Skip the classic corporate intro.
+## 4. Explain the pay range
 
-### What to avoid
+State the base salary, pay period, working hours and any conditions attached to variable pay. If you give a range, explain how you decide where an offer falls.
 
-> "A market leader for 20 years, our innovative company is seeking to support its growth..."
+> The full-time base salary is £38,000 to £44,000 a year. The starting salary depends on your ability to lead rollouts across several sites independently.
 
-### What works
+## 5. Separate essentials from skills you teach
 
-> "Want to build the product that will transform how SMBs recruit? Join a team of 15 in fast growth, where every developer has a direct impact on the product."
+For each requirement, ask what the person would struggle to do on their first day without that skill. Here, they need to organise site visits and explain procedures to staff. They can learn the till software during induction.
 
-The hook should answer one simple question: **why is this role exciting?**
+## 6. Describe a working week
 
-## 3. The mission: impact over tasks
+Include the usual place of work, travel, shift patterns and any scope for working from home. “During rollouts you will spend two days a week in shops, with travel expenses covered” gives applicants a practical detail to consider.
 
-### The task-list trap
+## 7. Explain how to apply and when to expect a reply
 
-A list of 15 daily task bullet points is counterproductive. It makes the role feel repetitive and discourages ambitious candidates.
+State which documents you need and how to submit them. Outline the stages and give a timescale your team can meet.
 
-### The impact approach
+> Upload your CV using the application form. After a twenty-minute phone call, you will meet the project lead to plan a sample rollout. You will hear from us within a week of the meeting.
 
-Describe **why** the role exists and **what impact** the person will have on the company.
+## Pre-publication checklist
 
-**Example 1 – Community Manager**
-- ❌ *Task approach*: "Manage social media"
-- ✅ *Impact approach*: "Build and grow a community of 50,000 followers"
+- [ ] The job title and location are visible at first glance.
+- [ ] The contract, hours and pay match the approved terms.
+- [ ] The selection criteria reflect actual duties.
+- [ ] The application link opens the correct vacancy on mobile.
+- [ ] Someone is responsible for replies and for taking down the advert when it closes.
 
-**Example 2 – Sales**
-- ❌ *Task approach*: "Do cold calling"
-- ✅ *Impact approach*: "Open the SMB market by signing 30 new clients per quarter"
-
-**Example 3 – Developer**
-- ❌ *Task approach*: "Develop features"
-- ✅ *Impact approach*: "Design the technical architecture that will support 100x our growth"
-
-## 4. Salary: transparency pays off
-
-### The numbers
-
-According to Glassdoor:
-- **85%** of candidates consider salary a top criterion
-- Postings that show a salary range get **30% more applications**
-- **67%** of candidates don't apply if salary isn't mentioned
-
-### How to present compensation
-
-If you can't give an exact figure, offer a realistic range:
-
-> "Compensation: $50,000 – $65,000 per year depending on experience, + variable up to $10K"
-
-Also mention benefits: health insurance, meal vouchers, remote work, PTO, profit-sharing, etc.
-
-## 5. Skills: separate must-haves from nice-to-haves
-
-### The "unicorn profile" mistake
-
-Requiring 10 "essential" skills has two negative effects:
-1. You discourage capable candidates who don't tick every box
-2. You attract candidates who overstate their skills
-
-### The right structure
-
-**Essential (3–5 criteria max):**
-- At least 3 years of experience in web development
-- Proficiency in React and Node.js
-- Fluent English
-
-**Nice to have (bonus, not blocking):**
-- Experience in a startup environment
-- Knowledge of TypeScript
-- Open source contributions
-
-## 6. The company: show your culture, not just your logo
-
-### What candidates really want to know
-
-- How does day-to-day work look? (Methods, tools, rituals)
-- What's the remote work policy?
-- How does onboarding work?
-- What are the growth opportunities?
-
-### Differentiators to mention
-
-- **Flexibility**: "Full remote OK" or "3 days remote per week"
-- **Team**: "You'll join a team of 5 senior developers"
-- **Tech stack**: for tech roles, detail the tools you use
-- **Growth**: "We've doubled headcount in 1 year"
-
-## 7. The recruitment process: set expectations
-
-A candidate who knows the steps can picture the journey. Describe it simply:
-
-> **Our process:**
-> 1. 20-minute phone call with our HR team
-> 2. 1-hour technical interview with the Lead Developer
-> 3. Meeting with the team and CEO (1 hour)
-> 4. Response within 48 hours after the last interview
-
-## Bonus: SEO keywords for your posting
-
-To get your posting well indexed on job boards (Indeed, LinkedIn, etc.), naturally include:
-
-- The exact job title
-- Location (city + region)
-- Contract type (full-time, contract, freelance)
-- Experience level (junior, mid-level, senior)
-- Key technologies or skills for the role
-
-## Pre-publish checklist
-
-Before publishing, check:
-
-- [ ] The title is clear and searchable
-- [ ] The hook grabs attention in under 3 lines
-- [ ] Missions describe impact, not tasks
-- [ ] Salary or a range is mentioned
-- [ ] Skills are prioritized (essential vs nice-to-have)
-- [ ] Company culture is described concretely
-- [ ] The recruitment process is explained
-- [ ] The posting is free of discriminatory criteria
-
-## The tool that saves you time
-
-Writing an effective job posting takes time. That's why Seeklon includes an **AI writing assistant** that helps you structure your posting around these best practices.
-
-In minutes, you get a professional posting, optimized for job boards, and ready to be published on LinkedIn, Indeed, Monster, and all major job sites.
-
----
-
-*Want to write job postings that attract the best profiles? [Try Seeklon for free](/contact) and discover our AI writing assistant.*
+In Seeklon, [draft the advert from your notes](/product). Review the terms with the hiring manager before you [publish and update the advert across job boards](/blog/multidiffusion-offres).

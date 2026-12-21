@@ -1,154 +1,60 @@
-﻿---
-title: "Entretien structuré vs non structuré : ce que disent les études (et pourquoi ça change tout)"
+---
+title: "Entretien structuré ou non structuré ? Exemple et grille"
 date: "2026-05-18"
-publishdate: "2026-05-18"
+publishDate: "2026-05-18"
+updatedDate: "2026-12-21"
 category: "Technologie RH"
-excerpt: "Les recherches sont formelles : l'entretien non structuré prédit mal la performance. Découvrez ce que la science dit sur les entretiens et comment structurer les vôtres efficacement."
+excerpt: "Préparez un entretien structuré avec trois questions, des critères observables et une grille à copier. Exemple de comparaison de deux candidats en PME."
 coverImage: "/logo.png"
 draft: false
 ---
 
-# Entretien structuré vs non structuré : ce que disent les études (et pourquoi ça change tout)
+Un **entretien structuré** pose aux candidats les mêmes questions principales dans le même ordre et évalue les réponses avec des critères définis à l’avance. Dans un **entretien non structuré**, les questions suivent la conversation. Pour comparer deux personnes sur un poste, gardez une partie commune et réservez du temps pour leurs questions.
 
-Vous avez déjà passé un entretien où le recruteur parlait plus que vous ? Ou reçu un candidat "par feeling" — et regretté votre choix 3 mois plus tard ? Ces situations sont communes. Et elles ont une explication scientifique.
+## Quelle différence dans la pratique ?
 
-Depuis les années 1980, des dizaines de méta-analyses ont étudié la capacité des différentes méthodes d'évaluation à prédire la performance future au travail. Leurs conclusions sont claires — et souvent surprenantes.
+Vous recrutez une personne pour le support client. Le premier candidat parle longuement de sa maîtrise d’un logiciel. Le deuxième décrit un conflit entre deux clients pressés. À la fin des deux échanges, vous ignorez toujours comment le premier arbitre une urgence et comment le second documente son travail.
 
-Cet article présente ce que la recherche dit sur les entretiens de recrutement, et comment appliquer ces connaissances concrètement dans votre PME.
+| Entretien non structuré | Entretien structuré |
+| --- | --- |
+| Le parcours de chaque personne guide les questions | Les tâches du poste guident les questions |
+| Les exemples varient selon les sujets abordés | Chaque personne traite les mêmes situations |
+| Le débrief commence par une impression générale | Le débrief commence par les faits relevés pour chaque critère |
 
----
+La [fiche méthodologique de l’Office of Personnel Management américain](https://www.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/) décrit les questions communes et les échelles d’évaluation. La qualité de la grille dépend des tâches choisies et de la façon dont les évaluateurs appliquent leurs critères.
 
-## Définitions : de quoi parle-t-on ?
+## Trois questions pour un poste de support
 
-### L'entretien non structuré
+1. **Priorisation.** « Un client ne peut plus facturer. Un autre attend un rapport promis pour midi. Que vérifiez-vous avant de décider par quoi commencer ? »
+2. **Communication.** « Racontez une situation où vous avez dû annoncer un retard. Qu’avez-vous dit au client et que s’est-il passé ensuite ? »
+3. **Transmission.** « Vous partez en congé et l’incident de facturation reste ouvert. Quelle note laissez-vous à la personne qui prend le relais ? »
 
-C'est l'entretien "classique" tel qu'il est pratiqué dans la majorité des PME. Le recruteur pose les questions qui lui viennent, adapte la conversation selon les réponses, suit son intuition. Il n'y a pas de grille commune, pas de questions standardisées, pas de grille d'évaluation.
+Pour une expérience passée, demandez la situation, la tâche, l’action menée personnellement et le résultat. Cette séquence est souvent appelée STAR. Si la personne dit « on a prévenu le client », une relance utile serait « Quelle partie du message avez-vous rédigée ? ».
 
-**En pratique** : "Parlez-moi de vous", "Pourquoi voulez-vous travailler ici ?" — des questions ouvertes qui donnent des réponses difficiles à comparer d'un candidat à l'autre.
+## Une grille pour comparer les réponses
 
-### L'entretien structuré
+Avant l’entretien, accordez-vous sur les indices que vous recherchez. Voici une grille fictive à adapter aux responsabilités réelles.
 
-L'entretien structuré repose sur trois principes :
-1. **Les mêmes questions** sont posées à tous les candidats, dans le même ordre
-2. **Les réponses sont évaluées** sur une grille prédéfinie (critères objectifs)
-3. **Les questions sont dérivées de l'analyse du poste** — elles évaluent des compétences spécifiquement requises
+| Critère | Point à éclaircir | Réponse attendue | Élément supplémentaire |
+| --- | --- | --- | --- |
+| Priorisation | Choisit sans demander l’impact | Vérifie les personnes bloquées et les échéances | Propose une solution temporaire |
+| Communication | Parle d’un retard sans citer le message | Explique le retard et fixe un prochain contact | Vérifie que le nouveau délai convient |
+| Transmission | Mentionne seulement le numéro du dossier | Précise le problème, les actions et la suite | Nomme le relais et le seuil d’escalade |
 
-Il existe deux variantes principales :
-- **L'entretien comportemental** (ou STAR) : "Décrivez une situation où vous avez dû gérer un conflit dans votre équipe."
-- **L'entretien situationnel** : "Que feriez-vous si un client important vous demandait une fonctionnalité impossible à livrer en délai ?"
+Une information manquante appelle une question. Si vous avez oublié de la poser, signalez-le dans vos notes. Pour un support réutilisable, copiez cette fiche une fois par critère ou adaptez la [grille d’évaluation d’entretien](/blog/scorecard-entretien-modele).
 
----
+```text
+Critère et question commune :
+Fait observé ou extrait de la réponse :
+Niveau retenu et justification :
+Information manquante :
+Relance à prévoir :
+```
 
-## Ce que disent les études
+## Deux candidats et une décision à prendre
 
-La méta-analyse de référence en la matière est celle de **Schmidt & Hunter (1998)**, publiée dans Psychological Bulletin, qui a analysé 85 ans de recherches sur la prédictivité des méthodes de sélection. Elle a été mise à jour et confirmée plusieurs fois depuis.
+Dans cet exemple, A vérifie le nombre de clients bloqués et prévoit une mise à jour à midi, mais laisse une note sans prochaine action. B rédige une transmission complète, mais commence par le rapport sans vérifier l’impact de la panne. Pour un poste qui implique de tenir seul la permanence, l’équipe avait retenu la capacité à évaluer une urgence comme prérequis.
 
-Voici les conclusions principales :
+Chaque évaluateur écrit ses observations avant le débrief. Si un doute subsiste, proposez aux deux personnes le même court exercice de priorisation. Un total de points pourrait masquer une difficulté sur ce prérequis.
 
-| Méthode d'évaluation | Corrélation avec la performance | Interprétation |
-|---|---|---|
-| Tests de compétences cognitives | 0,51 | Forte prédictivité |
-| Entretien structuré | 0,51 | Forte prédictivité |
-| Entretien structuré + test cognitif | 0,63 | Très forte |
-| Entretien non structuré | 0,38 | Prédictivité modérée |
-| Ancienneté dans le poste | 0,18 | Faible |
-| Âge | 0,01 | Quasi nulle |
-
-> **Conclusion majeure** : l'entretien structuré prédit la performance aussi bien qu'un test de compétences cognitives — et bien mieux que l'entretien non structuré.
-
-En termes concrets, la différence de validité prédictive entre un entretien structuré et non structuré est d'environ **34 %**. C'est considérable quand on sait que chaque recrutement raté coûte des dizaines de milliers d'euros.
-
----
-
-## Pourquoi l'entretien non structuré prédit si mal
-
-Il y a plusieurs mécanismes à l'œuvre.
-
-### Le biais de similarité
-
-On apprécie les gens qui nous ressemblent. Un recruteur aura naturellement tendance à évaluer positivement un candidat qui partage son style de communication, son parcours ou ses références. Cela n'a rien à voir avec les compétences réelles du candidat.
-
-### L'effet de halo
-
-Une première impression forte — positive ou négative — colore l'ensemble de l'évaluation. Un candidat charismatique en début d'entretien bénéficiera d'une évaluation plus indulgente sur ses lacunes, et vice-versa.
-
-### La construction de narration
-
-Sans grille d'évaluation, les recruteurs construisent mentalement une "histoire" sur le candidat dès les premières minutes. Le reste de l'entretien consiste souvent, inconsciemment, à confirmer cette impression initiale plutôt qu'à la tester.
-
-### La comparaison impossible
-
-Sans questions communes, il est très difficile de comparer deux candidats sur des critères objectifs. La décision finale repose alors largement sur l'impression générale — qui est par définition subjective et biaisée.
-
----
-
-## Comment structurer vos entretiens : guide pratique
-
-Passer à l'entretien structuré ne demande pas de révolutionner votre processus. Voici les étapes concrètes.
-
-### Étape 1 : Identifiez les compétences clés du poste
-
-Avant de préparer vos questions, listez les 4 à 6 compétences non négociables pour le poste. Exemple pour un commercial B2B :
-
-1. Capacité à gérer un cycle de vente long
-2. Résilience face au rejet
-3. Organisation et autonomie
-4. Écoute active et compréhension des besoins clients
-5. Collaboration avec l'équipe interne
-
-### Étape 2 : Rédigez 1 à 2 questions par compétence
-
-Utilisez le format STAR (Situation, Tâche, Action, Résultat) pour les questions comportementales :
-
-- "Décrivez une situation où vous avez relancé un prospect qui avait dit non plusieurs fois. Qu'avez-vous fait ? Quel a été le résultat ?"
-- "Parlez-moi d'une période où vous étiez très autonome dans votre travail. Comment vous êtes-vous organisé(e) ?"
-
-### Étape 3 : Créez une grille d'évaluation
-
-Pour chaque question, définissez ce qu'est une réponse faible, moyenne et forte. Exemple simplifié :
-
-| Compétence | Réponse faible | Réponse forte |
-|---|---|---|
-| Résilience | Vague, pas d'exemple concret | Situation précise, rebond documenté, leçon tirée |
-| Autonomie | Décrit un contexte très encadré | Montre des prises de décision proactives sans supervision |
-
-### Étape 4 : Faites évaluer les candidats par plusieurs personnes
-
-Deux évaluateurs indépendants réduisent significativement les biais individuels. Ils complètent leur grille séparément, puis comparent leurs scores.
-
-### Étape 5 : Documentez vos décisions
-
-Conservez les grilles remplies pour chaque candidat. Cela vous protège légalement (contre les accusations de discrimination) et vous aide à améliorer votre processus au fil du temps.
-
----
-
-## Les limites de la structure pure
-
-La recherche recommande la structure — mais elle ne dit pas que l'entretien doit ressembler à un interrogatoire administratif.
-
-Un entretien trop rigide, sans place pour la conversation naturelle, peut :
-- Générer du stress artificiellement et fausser l'évaluation
-- Réduire votre attractivité en tant qu'employeur (l'entretien est aussi une vitrine)
-- Passer à côté d'informations importantes qui émergent dans la conversation libre
-
-La meilleure approche est **hybride** : un cadre structuré (questions communes, grille d'évaluation) associé à des moments de conversation plus libre, notamment pour présenter l'entreprise et répondre aux questions du candidat.
-
----
-
-## Le rôle des outils modernes
-
-L'une des barrières à l'entretien structuré en PME est le temps qu'il faut pour préparer les grilles et les questions adaptées à chaque poste.
-
-Des outils comme Seeklon génèrent automatiquement des guides d'entretien personnalisés basés sur l'analyse sémantique de la fiche de poste — avec des questions comportementales pertinentes et des critères d'évaluation prédéfinis. Ce qui prenait 2 heures de préparation se fait en quelques minutes.
-
----
-
-## Conclusion : recruter avec méthode, c'est recruter mieux
-
-L'entretien de recrutement est l'un des investissements de temps les plus importants d'un processus RH. Le structurer n'est pas une contrainte bureaucratique — c'est une façon de maximiser la valeur de cet investissement.
-
-Les études sont formelles depuis des décennies : la structure améliore la prédictivité, réduit les biais, et produit de meilleures décisions. Et dans un contexte où chaque recrutement compte, une meilleure décision vaut beaucoup.
-
-> La vraie question n'est pas "est-ce qu'un entretien structuré prend plus de temps ?" Elle est : "combien coûte un entretien non structuré qui produit le mauvais recrutement ?"
-
-Vous voulez des guides d'entretien générés automatiquement pour chaque poste que vous ouvrez ? [Découvrez Seeklon](/contact) et voyez comment l'analyse IA transforme votre préparation d'entretien en quelques clics.
+Pour préparer les relances propres à chaque dossier, [consultez le guide d’entretien de Seeklon](/product). Gardez vos questions communes pour la partie comparative.
