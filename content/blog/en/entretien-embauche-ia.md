@@ -1,15 +1,17 @@
 ---
-title: "How recruiters can prepare interview questions with AI"
+title: "How recruiters can prepare interview questions with AI in 2027"
 date: "2026-02-15"
 publishDate: "2026-12-21"
 updatedDate: "2026-12-21"
 category: "Recruitment Tips"
-excerpt: "Turn a line on a CV into a useful interview question. See how to combine common questions with individual follow-ups and check suggestions from AI."
+excerpt: "Planning interviews for 2027? Turn a CV entry into a question, spot assumptions in AI suggestions and prepare follow-ups for each candidate."
 coverImage: "/logo.png"
 draft: false
 ---
 
 A CV says “coordinated deliveries”. Did the applicant negotiate dates with carriers, update a spreadsheet or keep customers informed? AI can suggest questions based on the CV and the job description. Check the wording and let the applicant explain what they did.
+
+Before your first interviews of 2027, try a fictional CV. For each question the AI suggests, highlight the line in the CV or job description that supports it. If you can’t find one, rephrase the question or leave it out.
 
 ## What should you prepare before reading CVs?
 

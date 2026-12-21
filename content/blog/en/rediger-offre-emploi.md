@@ -4,7 +4,7 @@ date: "2026-02-09"
 publishDate: "2026-12-21"
 updatedDate: "2026-12-21"
 category: "Recruitment Tips"
-excerpt: "Revise an existing job advert in seven steps. See examples of job titles, responsibilities and salary ranges, then use a final publishing checklist."
+excerpt: "Use this 2026 guide to improve an existing job advert in seven steps. For a new vacancy, follow the 2027 job posting template and worked example."
 coverImage: "/logo.png"
 draft: false
 ---
@@ -12,6 +12,8 @@ draft: false
 Give your job advert to someone unfamiliar with the role. Ask what they would do in their first month, where they would work and how they would apply. Any hesitation tells you which parts to revise.
 
 This 2026 guide covers seven edits to an existing advert. The pay and working arrangements are examples. Replace them with terms your team has approved.
+
+Writing a new advert? Start with the [2027 job posting template](/blog/rediger-offre-emploi-2027) or adapt the example for a UK role.
 
 ## 1. Choose a specific job title
 

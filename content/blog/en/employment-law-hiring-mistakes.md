@@ -1,17 +1,17 @@
 ---
-title: "10 employment law mistakes to avoid when hiring in Great Britain"
+title: "10 employment law mistakes to avoid when hiring in 2027"
 date: "2026-05-25"
 publishDate: "2026-12-21"
 updatedDate: "2026-12-21"
 category: "Recruitment Tips"
-excerpt: "A checklist for employers in England, Scotland and Wales covering fair job adverts, interview adjustments, CV retention, job offers and right-to-work checks."
+excerpt: "Hiring in Great Britain in 2027? Check job adverts, interview adjustments, CV retention, job offers and right-to-work procedures."
 coverImage: "/logo.png"
 draft: false
 ---
 
 Can you ask applicants if they can work on Saturdays? If the job requires a Saturday shift, explain the rota and ask whether they can cover it. Leave childcare arrangements and family plans out of the conversation.
 
-This guide covers hiring in England, Scotland and Wales. Northern Ireland has its own employment and equality framework. Check the rules that apply to your vacancy, particularly for regulated roles.
+If you plan to hire in England, Scotland or Wales in 2027, check the rules for the role when you advertise and again before you make an offer. Regulated roles may have additional requirements. Northern Ireland has its own employment and equality framework.
 
 ## Advertising and shortlisting
 

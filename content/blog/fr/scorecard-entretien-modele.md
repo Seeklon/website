@@ -1,19 +1,21 @@
 ---
-title: "Scorecard d’entretien : modèle prêt à l’emploi pour comparer les candidats objectivement"
+title: "Scorecard d’entretien 2027 — modèle de grille à copier"
 date: "2026-08-24"
 updatedDate: "2026-12-21"
 publishDate: "2026-12-21"
 category: "Conseils Recrutement"
-excerpt: "Comparer les candidats au feeling crée des biais et des erreurs. Une scorecard simple rend vos entretiens plus objectifs et plus utiles."
+excerpt: "Utilisez ce modèle de scorecard pour vos entretiens de 2027. Trois critères, trois niveaux et un exemple de réponse pour comparer les candidats en équipe."
 coverImage: "/logo.png"
 draft: false
 ---
 
-# Scorecard d’entretien : modèle prêt à l’emploi pour comparer les candidats objectivement
+# Scorecard d’entretien 2027 — modèle de grille à copier
 
 Après plusieurs entretiens, il devient difficile de comparer objectivement les candidats. Le dernier rencontré semble plus présent dans votre mémoire. Le plus à l’aise à l’oral paraît plus compétent. Le manager se souvient d’une impression, mais pas toujours des faits.
 
 La scorecard d’entretien sert à éviter ce piège. Elle transforme l’entretien en [évaluation structurée](/blog/entretien-structure-vs-non-structure), sans le rendre froid ou mécanique.
+
+Avant vos premiers entretiens de 2027, demandez à deux managers de noter séparément la réponse proposée en fin de guide. Si leurs notes diffèrent, précisez ensemble ce qui justifie chaque niveau.
 
 ---
 

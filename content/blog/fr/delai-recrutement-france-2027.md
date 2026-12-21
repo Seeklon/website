@@ -6,12 +6,12 @@ previousEditionSlug: "benchmark-delai-recrutement-france"
 publishDate: "2026-12-21"
 updatedDate: "2026-12-21"
 category: "Conseils Recrutement"
-excerpt: "Combien de temps pour recruter un cadre ou un développeur en France ? Repères Apec, calcul en jours, date d’arrivée et modèle de suivi pour une PME."
+excerpt: "Combien de temps prévoir pour recruter en France en 2027 ? Des repères de l’Apec pour les cadres et un calendrier détaillé pour embaucher un développeur."
 coverImage: "/logo.png"
 draft: false
 ---
 
-Un poste ouvert le 11 janvier, accepté le 1er février et occupé le 1er mars représente **21 jours pour recruter et 49 jours avant l’arrivée**. Ce calendrier fictif illustre pourquoi une PME doit prévoir le temps de recherche et le délai de disponibilité séparément.
+Un poste ouvert le 11 janvier 2027, accepté le 1er février et occupé le 1er mars représente **21 jours pour recruter et 49 jours avant l’arrivée**. Ce calendrier fictif illustre pourquoi une PME doit prévoir le temps de recherche et le délai de disponibilité séparément.
 
 Pour les postes de cadre, l’Apec rapporte **environ 12 semaines en moyenne** pour le dernier recrutement déclaré par 1 150 entreprises privées d’au moins dix salariés ayant recruté un cadre en 2025. Utilisez ce repère pour les cadres, puis affinez votre calendrier avec des postes comparables. [Apec – Pratiques de recrutement de cadres 2026, p. 3](https://corporate.apec.fr/home/nos-etudes/toutes-nos-etudes/pratiques-de-recrutement-de-cadres-2026.html)
 

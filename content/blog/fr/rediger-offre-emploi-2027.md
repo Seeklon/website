@@ -6,7 +6,7 @@ updatedDate: "2026-12-21"
 edition: "2027"
 previousEditionSlug: "rediger-offre-emploi"
 category: "Conseils Recrutement"
-excerpt: "Rédigez une offre d’emploi précise et attractive avec une trame, un exemple de CDI entièrement rédigé et une checklist avant diffusion."
+excerpt: "Rédigez une offre d’emploi pour 2027 avec une trame à compléter, un exemple de CDI et une liste de vérifications avant diffusion."
 coverImage: "/logo.png"
 draft: false
 ---
