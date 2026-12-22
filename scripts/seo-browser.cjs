@@ -23,7 +23,7 @@ const port = Number(process.env.PORT || 3000),
         if (u.startsWith(base)) return r.continue()
         if (u.includes('googletagmanager')) {
           ga++
-          return r.fulfill({ contentType: 'text/javascript', body: '/* test */' })
+          return r.fulfill({ contentType: 'text/javascript', body: "window.offAtStart = window['ga-disable-G-TEST123456']" })
         }
         if (u.startsWith(signup + '?')) {
           app++
@@ -93,6 +93,8 @@ const port = Number(process.env.PORT || 3000),
       await p.waitForURL('**/product*')
       await p.waitForTimeout(600)
       const events = () => p.evaluate(() => window.dataLayer?.map((x) => [x[0], x[1], x[2]]))
+      // Google's script must start switched off, or it counts the arrival page a second time.
+      assert.equal(await p.evaluate(() => window.offAtStart), true)
       let data = await events()
 
       assert(!JSON.stringify(data).includes('privateTest'))

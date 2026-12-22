@@ -28,6 +28,7 @@ export default function CookieConsentAnalytics() {
   const [consent, setConsent] = useState<StoredConsent | null>(null)
   const [isManagerOpen, setIsManagerOpen] = useState(false)
   const [isLoaded, setIsLoaded] = useState(false)
+  const [isGaReady, setIsGaReady] = useState(false)
   const managerButtonRef = useRef<HTMLButtonElement>(null)
   const managerPanelRef = useRef<HTMLDivElement>(null)
   // Last page reported, so withdrawing then accepting again on the same page does not
@@ -48,11 +49,17 @@ export default function CookieConsentAnalytics() {
     return () => window.removeEventListener('storage', refresh)
   }, [])
 
+  // Google's script sends its own view of the arrival page while it starts, whatever
+  // `send_page_view` says. Measurement stays off until it has started, so that page is
+  // counted once, by reportPageView.
   useEffect(() => {
     if (!GA_MEASUREMENT_ID || !isLoaded) return
-    const accepted = consent?.status === CONSENT_ACCEPTED
-    window[`ga-disable-${GA_MEASUREMENT_ID}`] = !accepted
-    if (!accepted) {
+    window[`ga-disable-${GA_MEASUREMENT_ID}`] = consent?.status !== CONSENT_ACCEPTED || !isGaReady
+  }, [consent?.status, isLoaded, isGaReady])
+
+  useEffect(() => {
+    if (!GA_MEASUREMENT_ID || !isLoaded) return
+    if (consent?.status !== CONSENT_ACCEPTED) {
       window.gtag?.('consent', 'update', { analytics_storage: 'denied' })
       if (consent?.status === CONSENT_DECLINED) deleteWebsiteAnalyticsCookies()
       return
@@ -81,11 +88,11 @@ export default function CookieConsentAnalytics() {
       useDocumentReferrer.current = false
       if (consent?.status !== CONSENT_ACCEPTED) lastPageViewRef.current = null
     }
-    if (!isLoaded || consent?.status !== CONSENT_ACCEPTED || !window.gtag) return
+    if (!isLoaded || !isGaReady || consent?.status !== CONSENT_ACCEPTED || !window.gtag) return
     const path = analyticsPath()
     reportPageView(path, lastPageViewRef.current, useDocumentReferrer.current)
     lastPageViewRef.current = path
-  }, [consent?.status, isLoaded, pathname])
+  }, [consent?.status, isLoaded, isGaReady, pathname])
 
   useEffect(() => {
     if (!isManagerOpen) return
@@ -122,6 +129,7 @@ export default function CookieConsentAnalytics() {
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
           strategy="afterInteractive"
+          onReady={() => { window.setTimeout(() => setIsGaReady(true), 0) }}
         />
       )}
 

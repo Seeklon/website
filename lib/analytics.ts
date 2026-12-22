@@ -77,11 +77,12 @@ export function writeConsent(status: ConsentStatus): StoredConsent {
 }
 
 /**
- * True when an event may be sent: an ID is set, the visitor accepted, and gtag exists.
- * `window.gtag` alone is not enough: it stays defined after a withdrawal.
+ * True when an event may be sent: an ID is set, the visitor accepted, and Google's script
+ * has started. `window.gtag` alone is not enough: it stays defined after a withdrawal.
  */
 export function canTrack(): boolean {
-  return Boolean(GA_MEASUREMENT_ID) && readConsent()?.status === CONSENT_ACCEPTED && typeof window.gtag === 'function'
+  return Boolean(GA_MEASUREMENT_ID) && readConsent()?.status === CONSENT_ACCEPTED
+    && typeof window.gtag === 'function' && !window[`ga-disable-${GA_MEASUREMENT_ID}`]
 }
 
 function deleteCookie(name: string, domain?: string) {
