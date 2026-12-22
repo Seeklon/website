@@ -1,7 +1,7 @@
 ---
-title: "Hiring for a cadre role in France as a small business"
+title: "How to hire for a cadre role in France as an SME in 2027"
 date: "2026-12-09"
-updatedDate: "2026-12-16"
+updatedDate: "2026-12-22"
 category: "Recruitment Tips"
 excerpt: "Choose between Apec, direct outreach and an agency for a French cadre vacancy. Use an operations manager brief, outreach email and interview exercise."
 coverImage: "/logo.png"

@@ -5,3 +5,8 @@ node_modules
 .DS_Store
 tsconfig.tsbuildinfo
 .orca/
+
+# Chantier recrutement
+scripts/sources-tmp/
+test-results/
+playwright-report/

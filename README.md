@@ -236,8 +236,9 @@ Voir [la documentation de la carte](docs/carte-thomas.md) pour les assets, les v
 Les appels à l'action principaux conduisent à `https://app.seeklon.com/register`.
 « Connexion » ouvre `https://app.seeklon.com/login`. Les demandes de démo passent par
 Contact. La vidéo est sur la page Produit et accessible depuis le parcours de l'accueil.
-Les destinations sans UTM internes sont centralisées dans
-`lib/app-links.ts`. Voir [le parcours de conversion](docs/conversion-funnel.md).
+Les destinations et leurs étiquettes UTM sont centralisées dans `lib/app-links.ts`. Les
+UTM servent uniquement vers l'application, jamais entre deux pages du site. Voir
+[le parcours de conversion](docs/conversion-funnel.md).
 
 ---
 

@@ -10,6 +10,7 @@ import {
   CONSENT_ACCEPTED,
   CONSENT_STORAGE_KEY,
   analyticsPath,
+  arrivalCampaign,
   referralOrigin,
   reportPageView,
   CONSENT_DECLINED,
@@ -39,6 +40,8 @@ export default function CookieConsentAnalytics() {
     const refresh = (event: StorageEvent) => {
       if (!event.key || event.key === CONSENT_STORAGE_KEY) setConsent(readConsent())
     }
+    // Before any navigation drops the arrival address.
+    arrivalCampaign()
     setConsent(readConsent())
     setIsLoaded(true)
     window.addEventListener('storage', refresh)

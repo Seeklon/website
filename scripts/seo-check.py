@@ -16,6 +16,10 @@ from xml.etree import ElementTree
 origin = os.getenv("NEXT_PUBLIC_SITE_URL", "https://www.seeklon.com").rstrip("/")
 port = int(os.getenv("PORT", "3000"))
 errors = defaultdict(list)
+# Sections published in French only (components/recruitment/pages.ts), with a sourced date.
+french_only = re.compile(r"/(metiers|outils-recrutement|modeles-offres-emploi|fiches-de-poste|salaires"
+                         r"|questions-entretien|modeles-emails-recrutement|documentation)(/|$)")
+signup = "https://app.seeklon.com/register"
 
 
 def check(condition, rule, detail):
@@ -84,7 +88,8 @@ class Page(HTMLParser):
             data = json.loads(text)
             for item in data if isinstance(data, list) else [data]:
                 assert item["@context"] == "https://schema.org"
-                self.schema[item["@type"]] = item
+                for node in item.get("@graph", [item]):
+                    self.schema[node["@type"]] = node
 
 
 def sitemap(name):
@@ -160,6 +165,9 @@ for path, modified in urls.items():
         check(source.get(path) == [data.get("datePublished"), expected, data.get("headline")], "editorial data", path)
         check(modified and modified[:10] == expected and expected <= date.today().isoformat(), "lastmod", path)
         check("BreadcrumbList" in page.schema, "BreadcrumbList", path)
+    elif french_only.match(route):
+        check(lang == "fr" and modified and modified[:10] <= date.today().isoformat(), "recruitment page", path)
+        check("BreadcrumbList" in page.schema, "BreadcrumbList", path)
     else:
         check(not modified, "unsourced lastmod", path)
     en = "/en" + en.rstrip("/")
@@ -174,15 +182,20 @@ for path, modified in urls.items():
         switches = [a.get("href") for a in tags["a"] if a.get("hreflang") == key]
         check(switches and all(href == value for href in switches), "language picker", (path, key))
     if route == "/":
-        check("Organization" in page.schema, "Organization", path)
+        check({"Organization", "WebSite"} <= page.schema.keys(), "home schema", path)
+        check(page.title.startswith("Seeklon") and page.title.count("Seeklon") == 1, "home title", page.title)
     if route == "/product":
         check({"VideoObject", "SoftwareApplication", "BreadcrumbList"} <= page.schema.keys(), "product schema", path)
     links = {a.get("href", "") for a in tags["a"]}
-    check("https://app.seeklon.com/register" in links, "signup", path)
+    check(any(href.startswith(signup) for href in links), "signup", path)
     for href in links:
         url = urlsplit(urljoin(origin + path, href))
-        if url.hostname in ("www.seeklon.com", "app.seeklon.com"):
-            check("utm_" not in url.query, "internal UTM", path)
+        # Labels name the button that leads to the application. Between pages of the site they
+        # would overwrite the source of the visit.
+        if href.startswith(signup):
+            check(re.search(rf"utm_source=seeklon_website&.*utm_content=[a-z_-]+_{lang}$", url.query), "signup UTM", (path, href))
+        else:
+            check("utm_" not in url.query or url.hostname not in ("www.seeklon.com", "app.seeklon.com"), "internal UTM", path)
         if url.netloc != urlsplit(origin).netloc:
             continue
         dest = url.path or "/"
@@ -199,8 +212,16 @@ for card in ("/carte/thomas", "/carte/robin"):
     page = Page(html)
     check(status == 200 and page.tags["html"][0].get("lang") == "fr", "card", card)
     check(any(a.get("rel") == "canonical" and a.get("href") == origin + card for a in page.tags["link"]), "card canonical", card)
+# Some recruitment pages stay reachable but out of the index (docs/recruitment/SEO.md).
+unlisted = {}
 for path, edges in graph.items():
     for dest, fragment in edges:
+        if dest not in pages and french_only.match(dest):
+            if dest not in unlisted:
+                status, _, html = get(dest)
+                unlisted[dest] = status == 200 and 'content="noindex' in html
+            check(unlisted[dest], "unlisted page", (path, dest))
+            continue
         check(dest in pages or dest in ("/carte/thomas", "/carte/robin"), "link", (path, dest))
         if dest in pages and fragment:
             check(fragment in pages[dest].ids, "anchor", (path, dest, fragment))

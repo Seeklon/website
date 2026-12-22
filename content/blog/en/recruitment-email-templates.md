@@ -2,257 +2,335 @@
 title: "12 recruitment email templates to copy and customise"
 date: "2026-05-11"
 publishDate: "2026-05-11"
-updatedDate: "2026-12-16"
+updatedDate: "2026-12-22"
 category: "Recruitment Tips"
 excerpt: "Copy 12 recruitment emails with subject lines for interview invitations, candidate follow-ups, rejection with feedback, job offers and more."
 coverImage: "/logo.png"
 draft: false
 ---
 
-Pick a situation from the contents and copy the email, including its subject line. Replace the details in brackets, check the recipient and say who will follow up.
+In a recruitment process, every email matters. Not because candidates judge your company on the literary quality of your messages — but because the speed, clarity and consideration you show them says everything about how you treat your people.
 
-## Application acknowledgement
+According to a CareerArc 2025 study, **60% of candidates share their recruitment experience** with others, whether positive or negative. A well-written rejection can turn an unsuccessful candidate into a brand advocate. Silence can turn a promising candidate into a detractor.
 
-Send once the application has arrived. Choose a date you can meet.
+These 12 templates cover every common situation. Personalise them, adapt the tone to your company culture, and incorporate them into your process for greater consistency and professionalism.
 
-```text
-Subject: Application received for [job title] at [company]
+---
 
-Hi [first name],
+## The Fundamentals of a Good Recruitment Email
 
-Thank you for applying for the [job title] role. We’ve received your application.
+Before the templates, here are the 4 rules every recruitment email should follow:
 
-I’ll let you know by [date] whether we can offer you an interview. If you need to add anything to your application, you can reply to this email.
+- **Speed**: respond within 48 to 72 hours after each stage, except in exceptional circumstances
+- **Personalisation**: include at minimum the candidate's first name and the job title
+- **Clarity**: state clearly what's happening and what the next step is
+- **Respect**: even a rejection can be warm and useful
 
-Best wishes,
-[full name]
-[role] – [company]
-```
+---
 
-## Rejection after CV screening
+## Template 1 — Application Acknowledgement
 
-Use after reviewing the application and deciding against an interview.
-
-```text
-Subject: Update on your application for [job title]
-
-Hi [first name],
-
-Thank you for taking the time to apply to [company]. We’ve reviewed your application for [job title] and have decided not to invite you to interview on this occasion.
-
-I wish you all the best with your job search.
-
-Best wishes,
-[full name]
-[role] – [company]
-```
-
-## First interview invitation
-
-Include the format, duration and time zone.
+**When to use**: Automatically, as soon as an application is received.
 
 ```text
-Subject: First interview for [job title] at [company]
+Subject: Your application for the [Job Title] role – [Company Name]
 
-Hi [first name],
+Hi [First name],
 
-We were interested in your experience with [specific task]. Could we arrange a 30-minute [phone or video] call to discuss it and answer your questions about the role?
+Thank you for applying for the [Job Title] position at [Company Name].
 
-Would any of these times work for you? All times are in [time zone].
-- [date and time]
-- [date and time]
-- [date and time]
+Our team will review your application carefully over the coming days. We'll be in touch within [X working days], regardless of the outcome.
 
-If another time would suit you better, please suggest one. I’ll send a confirmation with joining details.
+In the meantime, feel free to visit our website [link] to learn more about our team and culture.
 
-Best wishes,
-[full name]
-[role] – [company]
+Best regards,
+[First name Last name]
+[Title] – [Company Name]
 ```
 
-## In-person interview invitation
+## Template 2 — Rejection After CV Screening (No Interview)
 
-Give the candidate enough information to plan their visit.
+**When to use**: After reviewing applications, for profiles not selected for an interview.
 
 ```text
-Subject: Interview for [job title] at our [location] office on [date]
+Subject: Update on your application – [Job Title]
 
-Hi [first name],
+Hi [First name],
 
-Following our call on [date], we’d like to invite you to an interview at our office.
+Thank you for your interest in [Company Name] and for the time you invested in your application for the [Job Title] role.
 
-- Date, time and duration: [details]
-- Address and directions: [building, floor, reception]
-- You’ll meet: [names and roles]
-- What we’ll cover: [topics or task to prepare]
-- Contact on the day: [work phone number]
+After reviewing your profile, we won't be moving forward with your application on this occasion. The volume and level of applications was high, and we're proceeding with candidates whose background most closely matches our current needs.
 
-Could you confirm whether you can attend? Please let me know if you’d like us to make any adjustments for the interview.
+We'll keep your details on file and would be happy to reach out if a relevant opportunity arises in the future.
 
-Best wishes,
-[full name]
-[role] – [company]
+Thank you again, and best of luck with your search.
+
+Kind regards,
+[First name Last name]
+[Title] – [Company Name]
 ```
 
-## Rejection after interview
+## Template 3 — Invitation to a First Interview (Phone or Video)
 
-Use when you have reached a decision and want to send a short update.
+**When to use**: To propose an initial 20–30 minute screening conversation.
 
 ```text
-Subject: Our interview for [job title]
+Subject: Your application – [Job Title] | Invitation to connect
 
-Hi [first name],
+Hi [First name],
 
-Thank you for meeting us on [date] and sharing your experience of [specific topic]. We’ve decided to move forward with another candidate for this role.
+Your application for the [Job Title] role caught our attention. Your background in [candidate's key area] looks particularly relevant to what we're looking for.
 
-I wanted to let you know as soon as we made the decision. I wish you every success with your search.
+We'd love to set up an initial phone / video call of around 30 minutes to tell you more about the role and to get to know you better.
 
-Best wishes,
-[full name]
-[role] – [company]
+Would any of the following slots work for you?
+- [Date 1] at [time]
+- [Date 2] at [time]
+- [Date 3] at [time]
+
+If none of these work, please do suggest an alternative.
+
+Looking forward to speaking with you,
+
+[First name Last name]
+[Title] – [Company Name]
 ```
 
-## Rejection with interview feedback
+## Template 4 — Invitation to an In-Person Interview
 
-Tie feedback to the role criteria and the discussion.
+**When to use**: To invite a candidate in after an initial screen.
 
 ```text
-Subject: Interview outcome and feedback for [job title]
+Subject: Interview Invitation – [Job Title]
 
-Hi [first name],
+Hi [First name],
 
-Thank you for meeting us on [date]. We’ve decided to offer the role to another candidate.
+Following our call on [date], we'd like to invite you to an in-person interview at our offices.
 
-We particularly liked [specific example and strength]. For this role, we gave most weight to [published requirement]. During [exercise or discussion], we would have liked more detail on [specific action or result].
+Interview details:
+- 📅 Date: [Day, date]
+- ⏰ Time: [time]
+- 📍 Address: [full address]
+- 👤 You'll be meeting: [First name Last name, title]
 
-I hope this feedback helps with your next interview.
+The interview will last approximately [duration]. It'll be a chance to go deeper into your experience and for you to get a feel for our team and working environment.
 
-Best wishes,
-[full name]
-[role] – [company]
+If you need to reach us on the day: [phone number].
+
+Please don't hesitate to get in touch with any questions before then.
+
+Best regards,
+[First name Last name]
+[Title] – [Company Name]
 ```
 
-## Follow-up after an invitation
+## Template 5 — Rejection After Interview (No Detailed Feedback)
 
-Check the proposed slot is still available before following up.
+**When to use**: For candidates who've been interviewed but not selected, when you prefer not to go into detail.
 
 ```text
-Subject: Are you still available to interview at [company]?
+Subject: Update following our interview – [Job Title]
 
-Hi [first name],
+Hi [First name],
 
-I’m following up on my message of [date] about the [job title] role. The position is still open.
+Thank you for taking the time to meet with us for the [Job Title] role and for the quality of the conversation we had.
 
-Would you still like to speak with us? I can offer [date and time]. A quick reply would help, even if your plans have changed or you’d prefer to withdraw.
+After careful consideration, we've decided to move forward with another candidate for this position. This decision is in no way a reflection of your capabilities — it simply reflects a closer match with our specific needs at this moment in time.
 
-Best wishes,
-[full name]
-[role] – [company]
+We genuinely enjoyed our conversation and will keep your profile on file for future opportunities.
+
+Thank you again, and we wish you every success.
+
+Kind regards,
+[First name Last name]
+[Title] – [Company Name]
 ```
 
-## Job offer
+## Template 6 — Rejection After Interview (With Constructive Feedback)
 
-Have the terms and legal effect checked by someone authorised to make the offer before sending.
+**When to use**: For strong candidates you want to respect with a genuinely useful response.
 
 ```text
-Subject: Job offer for [job title] at [company]
+Subject: Update following our interview – [Job Title]
 
-Hi [first name],
+Hi [First name],
 
-We’re delighted to offer you a position at [company] on the following terms.
+Thank you for the time you gave us during our interview on [date]. The conversation was engaging and we appreciated your openness and enthusiasm throughout.
 
-- Role: [exact title]
-- Contract type and duration: [details]
-- Annual salary and any variable pay: [amounts and terms]
-- Working hours and location: [hours, address, remote arrangements]
-- Proposed start date: [date]
-- Any conditions of the offer: [approved conditions]
+After deliberation, we've chosen to move forward with another candidate. Here's some honest feedback, in the hope it's useful to you:
 
-Please send your response by [date] via [method]. If you have any questions, you can reach [name] at [work contact details].
+Strengths we identified: [e.g. strong project management experience, excellent communication style]
 
-Best wishes,
-[full name]
-[role] – [company]
+What guided our decision towards another profile: [e.g. we needed deeper expertise in [X], or more direct experience in [sector/tool]]
+
+These points are specific to our current needs and don't represent an overall assessment of your professional value.
+
+We'd be happy to keep your profile on file and hope we can work together in the future.
+
+Best regards,
+[First name Last name]
+[Title] – [Company Name]
 ```
 
-## Reference request
+## Template 7 — Chasing a Candidate With No Response
 
-Explain the purpose and wait for confirmation before contacting anyone.
+**When to use**: When a candidate hasn't responded to your invitation or offer within 3 to 5 working days.
 
 ```text
-Subject: References for the [job title] role
+Subject: Following up: [Job Title] at [Company Name]
 
-Hi [first name],
+Hi [First name],
 
-We’d like to follow up on our discussion of [relevant task] with a reference check. Would you be happy for us to contact someone you worked with on this?
+I wanted to follow up regarding the [Job Title] role at [Company Name].
 
-If so, please ask for their permission first. Then send us their name, role, work contact details and a suitable time to get in touch.
+I hadn't heard back following my message on [date]. The position is still open and your profile still interests us.
+
+Are you still available and interested? Even a brief reply would help us move things forward.
 
 Best wishes,
-[full name]
-[role] – [company]
+[First name Last name]
+[Title] – [Company Name]
 ```
 
-## Welcome email before the first day
+## Template 8 — Job Offer (Verbal Offer by Email)
 
-Send once the start date is confirmed.
+**When to use**: After the final decision, before sending the formal contract.
 
 ```text
-Subject: Your first day at [company] on [date]
+Subject: Job Offer – [Job Title] at [Company Name]
 
-Hi [first name],
+Hi [First name],
 
-We’re looking forward to welcoming you on [date]. Here’s what you’ll need for your first day.
+We're delighted to let you know that we'd like to offer you the opportunity to join the [Company Name] team as [Job Title].
 
-- When and where to arrive: [time and address]
-- Who will meet you: [name and work phone number]
-- What to expect: [tour, equipment set-up, team introductions and first meeting]
-- What to bring: [required items or documents]
+Here are the details of our offer:
+- Role: [Exact title]
+- Salary: £[X] per annum [+ bonus/commission if applicable]
+- Proposed start date: [Date or "to be agreed based on your availability"]
+- Contract type: [Permanent / Fixed-term / duration]
+- Location: [Address / hybrid X days / remote]
 
-Please get in touch if you have any questions before then. See you soon!
+We'll send the formal contract within [X working days]. In the meantime, could you confirm your interest and let us know your availability?
 
-Best wishes,
-[full name]
-[role] – [company]
+We're genuinely excited about the prospect of having you join us.
+
+Best regards,
+[First name Last name]
+[Title] – [Company Name]
 ```
 
-## Employee referral acknowledgement
+## Template 9 — Professional Reference Request
 
-Confirm receipt without sharing the candidate’s progress.
+**When to use**: After the final interview, before making a formal offer.
 
 ```text
-Subject: Thanks for your referral for [job title]
+Subject: Reference Check – [Job Title]
 
-Hi [first name],
+Hi [First name],
 
-Thanks for thinking of us. I’ve received your referral for [job title].
+We're progressing positively with your application for the [Job Title] role at [Company Name].
 
-I’ll take it from here and follow up directly with the person you recommended.
+Before finalising our decision, we'd like to conduct a professional reference check, as is our standard process.
 
-Best wishes,
-[full name]
-[role] – [company]
+Could you provide the contact details of two people you've worked with in a recent professional capacity (ideally a former direct manager)?
+
+For each reference, we'll need:
+- Full name
+- Job title and company
+- Email address or phone number
+
+All conversations will remain strictly confidential.
+
+Thank you in advance.
+
+Kind regards,
+[First name Last name]
+[Title] – [Company Name]
 ```
 
-## Request for more information
+## Template 10 — Welcome Email Before First Day
 
-Ask a focused question before deciding whether to interview.
+**When to use**: 3 to 5 days before the new hire's start date.
 
 ```text
-Subject: Two questions about your [job title] application
+Subject: Welcome to [Company Name] – Everything you need to know for Monday!
 
-Hi [first name],
+Hi [First name],
 
-Thank you for your application. Could you help me clarify two points before we arrange the next step?
+We're so excited to welcome you to the team on Monday [date]! Here's everything you need to know to get off to a great start.
 
-1. Which part of [task] did you personally handle on [project]?
-2. When would you be available to start this role?
+Your first day:
+- 🕘 Arrival time: [time]
+- 📍 Address: [address]
+- 👤 Your point of contact on arrival: [First name, number]
 
-A short reply by [date] would be helpful. If you need more time, please let me know when you can get back to me.
+What to expect:
+- Office tour and team introductions
+- Workstation setup
+- Welcome meeting with [Manager's first name]
+- [Team lunch if planned]
 
-Best wishes,
-[full name]
-[role] – [company]
+What to bring:
+- Photo ID to complete paperwork
+- [Other documents if needed]
+
+Don't hesitate to reach out if you have any questions before then. See you Monday!
+
+Warmly,
+[First name Last name]
+[Title] – [Company Name]
 ```
 
-Before replying, check the latest hiring stage with your team. If you keep searching your inbox for the right CV, [see how Seeklon groups applications by vacancy](/product).
+## Template 11 — Internal Referral Acknowledgement
+
+**When to use**: To inform the employee who made the referral that it's been received.
+
+```text
+Subject: Thanks for your referral!
+
+Hi [Referrer's first name],
+
+Thanks for thinking of recommending [Candidate's first name] for the [Job Title] position.
+
+We've received their profile and will review it over the coming days. I'll keep you updated as we progress through the process.
+
+Thanks again for the recommendation — this kind of referral genuinely helps us find the right people.
+
+Speak soon,
+[First name Last name]
+HR – [Company Name]
+```
+
+## Template 12 — Request for Clarification From a Candidate
+
+**When to use**: When an application is promising but incomplete or ambiguous.
+
+```text
+Subject: Your application – [Job Title] | A few quick questions
+
+Hi [First name],
+
+Thank you for your application for the [Job Title] role at [Company Name].
+
+Your background caught our attention. Before scheduling an interview, we had a few questions to help us assess the fit more precisely:
+
+1. [Specific question 1 – e.g.: Do you have direct experience with [tool/sector]?]
+2. [Specific question 2 – e.g.: What's your availability for a start date?]
+3. [Specific question 3 – e.g.: What salary range are you targeting?]
+
+Please reply at your convenience, ideally within 48 hours.
+
+Best regards,
+[First name Last name]
+[Title] – [Company Name]
+```
+
+## Conclusion: Emails That Reflect Your Employer Brand
+
+These 12 templates aren't fixed formulas. They're starting points to adapt to your tone, your culture and your relationship with each candidate.
+
+What matters is consistency: responding to everyone, within reasonable timeframes, with the respect that every person deserves for taking the time to apply.
+
+In a market where candidates have options, how you communicate during recruitment is your first employer brand touchpoint. Make it count.
+
+Still searching your inbox for the right CV before you reply? [See how Seeklon groups applications by vacancy](/product), with the current stage on every profile.

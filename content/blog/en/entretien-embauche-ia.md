@@ -1,97 +1,46 @@
 ---
-title: "Preparing for a job interview: how AI helps recruiters"
+title: "How recruiters can prepare interview questions with AI in 2027"
 date: "2026-02-15"
-publishDate: "2026-02-23"
+publishDate: "2026-12-21"
+updatedDate: "2026-12-21"
 category: "Recruitment Tips"
-excerpt: "AI isn't just for sorting CVs. Discover how automatically generated interview guides improve the quality of your hiring."
+excerpt: "Planning interviews for 2027? Turn a CV entry into a question, spot assumptions in AI suggestions and prepare follow-ups for each candidate."
 coverImage: "/logo.png"
 draft: false
 ---
 
-The job interview is the decisive moment in the recruitment process. It's where the fit between the candidate and the role is really assessed—beyond the skills listed on the CV.
+A CV says “coordinated deliveries”. Did the applicant negotiate dates with carriers, update a spreadsheet or keep customers informed? AI can suggest questions based on the CV and the job description. Check the wording and let the applicant explain what they did.
 
-Yet too many interviews are conducted without [structured preparation](/blog/structured-vs-unstructured-interviews), with generic questions that don't allow for a real evaluation of the candidate.
+Before your first interviews of 2027, try a fictional CV. For each question the AI suggests, highlight the line in the CV or job description that supports it. If you can’t find one, rephrase the question or leave it out.
 
-## The problem with unprepared interviews
+## What should you prepare before reading CVs?
 
-### Classic mistakes
+Choose situations the person will face at work. For an order management role, the team wants to find out how applicants investigate discrepancies, prioritise urgent orders and update customers.
 
-Most hiring managers fall into the same traps:
+Write one core question per criterion. Agree on what to look for in an answer before reviewing individual CVs. This [structured approach](/blog/structured-vs-unstructured-interviews) gives interviewers common reference points across different backgrounds. The [US Office of Personnel Management guide](https://www.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/) explains how to use common questions and rating scales.
 
-- **Stock questions**: "Tell me about yourself", "Where do you see yourself in 5 years?"
-- **Confirmation bias**: seeking to validate a first impression rather than evaluating objectively
-- **Missing key points**: not digging into the grey areas of the CV
-- **Lack of structure**: interviews that go in all directions
+## How do you turn a line on a CV into a follow-up?
 
-### The consequences
+Here is an example for an order management role. Each row pairs a question for all applicants with a follow-up for someone who mentioned coordinating deliveries.
 
-A poorly prepared interview leads to:
-- Costly hiring mistakes (a bad hire costs an average of €45,000)
-- A poor candidate experience
-- Decisions based on "gut feeling" rather than objective criteria
+| Criterion | Core question | Follow-up based on the CV |
+| --- | --- | --- |
+| Investigating discrepancies | Tracking shows a delivery but the customer has no parcel. What do you check? | What information could you access to track deliveries? |
+| Prioritising work | Two orders are late. How do you decide which to deal with first? | Which decisions could you make yourself? |
+| Updating customers | You can no longer meet a delivery date. What do you tell the customer? | Who communicated the new date and how? |
 
-## AI at the service of the interview
+In Seeklon, [generate an interview guide from the job description and CV](/product). Check each suggestion against the original text. A question such as “How did you negotiate the new date?” assumes the applicant negotiated it. Ask who was responsible for agreeing the date first.
 
-### How does it work?
+## Which suggestions need editing?
 
-Modern tools like Seeklon analyze:
-1. **The candidate's CV**: background, skills, experience
-2. **The job description**: essential criteria, required skills
-3. **The gap between the two**: points to validate, areas to explore
+- A question credits the applicant with responsibility the CV does not establish. Ask what part they played.
+- A question concerns personal circumstances. If the role involves particular shifts, explain the rota and ask about availability for those shifts.
+- A question introduces a new criterion for one applicant. If it is essential, decide how you will assess it for everyone.
 
-From this analysis, the AI generates a **personalized interview guide**.
+Before using a CV with a tool, check what you can use the data for, who can access it and what applicants have been told. See [GOV.UK on handling recruitment records](https://www.gov.uk/data-protection-your-business/recruitment-managing-staff-records).
 
-### What an AI interview guide contains
+## How should you use the answers?
 
-**Contextualized suggested questions**
+Separate the evidence you heard from your interpretation and any remaining questions. “Checked the delivery note and called the carrier” helps assess how the person investigated a discrepancy. If customer communication never came up, record that criterion as unassessed and follow up.
 
-> "You mention having managed a team of 3 people at [Company X]. Can you give me a concrete example of a difficult situation you had to handle with your team?"
-
-**Identified points to watch**
-
-> "The candidate indicates proficiency in Python, but their experience seems mainly in data. To validate: level in pure backend development."
-
-**Soft skills to assess**
-
-> "The role requires strong autonomy. Explore: how does the candidate organize their work without direct supervision?"
-
-## Concrete benefits
-
-### For the recruiter
-
-- **Time saved**: no need to reread the CV 10 times before the interview
-- **Structure**: a clear thread so nothing is forgotten
-- **Objectivity**: evaluation criteria defined in advance
-- **Professionalism**: a positive impression on the candidate
-
-### For the candidate
-
-- **Quality interview**: relevant questions about their background
-- **Feeling of being heard**: the recruiter knows their file
-- **Fairness**: the same evaluation framework for all candidates
-
-### For the company
-
-- **Better hires**: decisions based on data
-- **Reduced turnover**: better job-candidate fit
-- **Employer brand**: reputation as a company that hires well
-
-## Best practices for using an AI interview guide
-
-### Personalize
-
-The guide is a starting point, not a script. Adapt the questions to your style and the context of the conversation.
-
-### Take notes
-
-Use the guide to structure your notes during the interview. You'll be able to compare candidates objectively.
-
-### Keep the human at the center
-
-AI prepares, humans decide. The guide helps you ask the right questions, but your judgment counts for the final decision.
-
-## Conclusion
-
-AI doesn't replace the recruiter's intuition. It gives them the tools to run more relevant, fair, and effective interviews.
-
-In Seeklon, generate a guide from the job and CV, then review the proposed questions before the interview.
+To see whether the guide helps, track preparation time including review and keep a tally of questions you had to correct. The recruiter remains responsible for assessing the evidence and deciding who progresses.

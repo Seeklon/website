@@ -1,7 +1,7 @@
 ---
-title: "Recruter un cadre en PME avec ou sans cabinet"
+title: "Comment recruter un cadre en PME en 2027"
 date: "2026-12-09"
-updatedDate: "2026-12-16"
+updatedDate: "2026-12-22"
 category: "Conseils Recrutement"
 excerpt: "Faut-il publier sur l’Apec, contacter des cadres en direct ou mandater un cabinet ? Exemple de brief, message d’approche et cas pratique pour l’entretien."
 coverImage: "/logo.png"

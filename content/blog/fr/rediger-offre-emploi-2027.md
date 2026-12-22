@@ -1,10 +1,12 @@
 ---
 title: "Comment rédiger une offre d’emploi en 2027 avec un modèle complet"
 date: "2026-12-09"
+publishDate: "2026-12-21"
+updatedDate: "2026-12-21"
 edition: "2027"
 previousEditionSlug: "rediger-offre-emploi"
 category: "Conseils Recrutement"
-excerpt: "Rédigez une offre d’emploi précise et attractive avec une trame, un exemple de CDI entièrement rédigé et une checklist avant diffusion."
+excerpt: "Rédigez une offre d’emploi pour 2027 avec une trame à compléter, un exemple de CDI et une liste de vérifications avant diffusion."
 coverImage: "/logo.png"
 draft: false
 ---
@@ -29,6 +31,16 @@ Le modèle ci-dessous fonctionne pour un recrutement de PME préparé au premier
 Pour trouver un titre, demandez à votre manager et à deux personnes qui exercent le métier quels mots elles taperaient pour chercher le poste. Préférez « Technicien de maintenance industrielle F/H » à un intitulé interne. Renseignez la localisation et le contrat dans leurs champs dédiés quand le site de diffusion les propose.
 
 Dans la rubrique « profil », vérifiez chaque critère avec une question simple. À quelle mission correspond-il ? Si le logiciel de suivi s’apprend en arrivant, indiquez-le. Si une procédure de sécurité doit être maîtrisée dès la prise de poste, nommez-la et prévoyez de l’aborder pendant l’entretien. [Conseils de France Travail pour rédiger une offre d’emploi](https://www.francetravail.fr/employeur/vos-recrutements/des-conseils-pour-rediger-vos-an.html)
+
+## Trame de fiche de poste à compléter avec le manager
+
+Copiez ces cinq lignes dans votre document de travail. Remplacez les crochets et faites valider les engagements avant de publier.
+
+- **[Intitulé]** à [lieu], en [contrat], avec [horaires et jours de présence].
+- D’ici trois mois, vous aurez [résultat attendu] avec [équipe ou interlocuteurs].
+- Dès votre arrivée, vous devrez pouvoir [tâche indispensable]. Nous vous formerons à [compétence à acquérir].
+- La rémunération fixe est comprise entre [minimum] et [maximum] € bruts par an. [Détail du variable éventuel.]
+- Pour postuler, envoyez [pièces utiles] via [canal]. Vous recevrez une première réponse sous [délai], avant [étapes de sélection].
 
 ## Exemple complet d’offre d’emploi à adapter
 

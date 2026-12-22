@@ -1,9 +1,9 @@
 ---
-title: "Trier un grand nombre de CV avec l’IA en 2027"
+title: "Tri de CV avec l’IA en 2027 : méthode de présélection pour les recruteurs"
 date: "2026-12-09"
 edition: "2027"
 previousEditionSlug: "ia-revolution-recrutement"
-updatedDate: "2026-12-16"
+updatedDate: "2026-12-22"
 category: "Technologie RH"
 excerpt: "Répartissez un lot de CV, vérifiez les résultats de l’IA et préparez les entretiens. Exemple sur 60 candidatures et grille de présélection à copier."
 coverImage: "/logo.png"
@@ -60,6 +60,6 @@ Suivez trois résultats. Relevez le temps de **lecture, vérification comprise**
 
 Le RGPD encadre les décisions fondées exclusivement sur un traitement automatisé qui produisent un effet juridique ou affectent une personne de façon significative. L’article 22 prévoit des exceptions et des garanties. Avant le pilote, examinez avec votre interlocuteur chargé de la protection des données la base légale, l’information des candidats, la durée de conservation et la nécessité d’une analyse d’impact. Limitez les accès et vérifiez les conditions d’hébergement et de réutilisation des CV. [Guide du recrutement de la CNIL](https://www.cnil.fr/fr/le-guide-du-recrutement) · [Article 22 du RGPD](https://eur-lex.europa.eu/eli/reg/2016/679/oj/fra)
 
-L’AI Act vise, dans son annexe III, les systèmes prévus pour recruter ou sélectionner, notamment pour analyser et filtrer les candidatures ou évaluer les candidats. La qualification s’examine avec les critères de l’article 6 en fonction de l’usage réel du système. Vérifiez le calendrier applicable à la date du projet auprès de la Commission européenne. Demandez au fournisseur de documenter la finalité du produit, les limites connues et les modalités de contrôle humain. [Annexe III de l’AI Act](https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3) · [Article 6](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6) · [Calendrier officiel](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+L’AI Act vise, dans son annexe III, les systèmes prévus pour recruter ou sélectionner, notamment pour analyser et filtrer les candidatures ou évaluer les candidats. La qualification s’examine avec les critères de l’article 6 en fonction de l’usage réel du système. Le calendrier de la Commission, mis à jour après le Digital Omnibus, indique que les règles des systèmes à haut risque de l’annexe III s’appliquent à compter du 2 décembre 2027. Demandez au fournisseur de documenter la finalité du produit, les limites connues et les modalités de contrôle humain. [Annexe III de l’AI Act](https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3) · [Article 6](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6) · [Calendrier officiel](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
 
 Un premier pilote utile livre une grille approuvée, des exemples d’erreurs corrigées et une règle claire pour revenir à la lecture manuelle. Pour comparer ce que votre équipe doit centraliser avant d’ajouter une aide au tri, consultez le [guide des ATS pour PME](/blog/ats-pour-pme).

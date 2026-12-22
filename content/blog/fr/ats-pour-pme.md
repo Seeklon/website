@@ -1,10 +1,10 @@
 ---
-title: "ATS pour PME ou Excel pour gérer ses candidatures ?"
+title: "ATS pour PME ou Excel en 2027 ? Comparatif sur deux postes"
 date: "2026-04-06"
-publishDate: "2026-04-06"
-updatedDate: "2026-12-16"
+publishDate: "2026-12-21"
+updatedDate: "2026-12-21"
 category: "Conseils Recrutement"
-excerpt: "Recruter sans service RH, du premier CV à la décision. Testez votre suivi sur trois dossiers et passez d’Excel à un ATS sans perdre les relances."
+excerpt: "Pour vos recrutements de 2027, testez Excel et un ATS sur trois candidatures fictives. Comparez les accès, les relances et le coût pour deux postes."
 coverImage: "/logo.png"
 draft: false
 ---
@@ -37,6 +37,23 @@ Créez un poste de chargé de support et faites jouer ces trois situations au ma
 
 Pour chaque essai, indiquez ce que l’outil permet, ce qui demande une option et ce qui doit rester dans une procédure d’équipe. Vérifiez aussi l’export des données, les conditions de suppression et le coût si deux postes s’ouvrent en même temps. [Comparer les coûts d’un ATS gratuit et payant](/blog/ats-gratuit-vs-payant)
 
+## Comment comparer deux logiciels sur les mêmes postes ?
+
+En janvier 2027, une PME fictive de 35 salariés prévoit d’ouvrir deux postes en même temps, un en support et un en vente. Une personne coordonne les recrutements. Chaque manager doit pouvoir consulter uniquement les candidatures de son équipe.
+
+D’après les pages des éditeurs consultées le 21 décembre 2026, [Taleez](https://taleez.com/tarifs) annonce des recrutements et des utilisateurs illimités et adapte son devis à l’effectif et aux besoins de diffusion. [Flatchr](https://www.flatchr.io/faq) décrit la multidiffusion des annonces, le suivi des canaux et l’export des données d’analyse. Pour vérifier ce que couvre chaque devis, soumettez le même exercice aux deux éditeurs.
+
+| Test sur les deux postes | Ce que vous devez obtenir pour chaque solution |
+| --- | --- |
+| Ouvrir les deux offres le même jour | Le tarif pour 35 salariés, deux postes ouverts et trois utilisateurs |
+| Diffuser sur les mêmes sites | Les canaux inclus et le prix des annonces sponsorisées à part |
+| Se connecter avec le profil du responsable des ventes | Les dossiers de vente sont visibles et ceux du support restent privés |
+| Fermer un poste après un mois | La durée d’engagement et la prochaine date de résiliation possible |
+| Récupérer une candidature fictive | Un fichier exploitable avec le CV, les étapes et les notes autorisées. Un export de statistiques seul ne suffit pas |
+| Comparer le coût sur douze mois | L’abonnement, les options, la mise en service et les heures de travail de l’équipe |
+
+Reportez dans chaque colonne de votre tableur la date du devis et le résultat du test. Si un éditeur propose un forfait annuel et l’autre un tarif par poste, refaites le calcul avec une année où les deux postes restent ouverts trois mois chacun.
+
 ## Passer d’Excel à un ATS sans perdre le suivi
 
 Commencez par une seule offre. Choisissez une date de bascule et un responsable du rapprochement des dossiers. Prenons le cas fictif de deux candidatures actives et d’une troisième déjà clôturée.
@@ -55,4 +72,4 @@ Après vérification, retirez le tableur du suivi quotidien et traitez ses copie
 
 Si votre principal problème est la répartition des responsabilités, faites d’abord un essai avec le tableau des étapes. Si les informations restent dispersées, comparez les logiciels sur le passage de relais. Pour un grand volume de CV, ajoutez un [test de présélection avec contrôle humain](/blog/tri-cv-ia-2027).
 
-Pour essayer ce parcours avec votre équipe, [comparez le suivi dans Excel et dans Seeklon](/product#candidatures). Demandez à la personne qui reprendrait vos dossiers demain de vous montrer la candidature qu’elle traiterait en premier et de vous expliquer son choix.
+Pour essayer ce parcours avec votre équipe, [découvrez le suivi des candidatures dans Seeklon](/product#candidatures). Demandez à la personne qui reprendrait vos dossiers demain de vous montrer la candidature qu’elle traiterait en premier et de vous expliquer son choix.

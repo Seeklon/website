@@ -1,0 +1,51 @@
+slug,rome,pcs,target,training
+agent-securite,K2503,534A,K2502,CAP à bac. Vérifier la carte professionnelle adaptée à l’activité auprès du CNAPS.
+agent-entretien,K2205,684A,K2203,Titre professionnel ou CAP en hygiène et propreté.
+developpeur-python,M1805,388A,M1824,Informatique de niveau bac + 2 à bac + 5.
+ingenieur-ia,M1889,388A,M1853,"Master ou diplôme d’ingénieur en informatique, mathématiques appliquées ou IA."
+commercial-b2b,D1416,463D,D1402,Formation commerciale de niveau bac + 2 ou bac + 3 et connaissance du secteur.
+consultant-strategie,M1402,,M1426,Formation en management ou stratégie d’entreprise et pratique confirmée du conseil.
+technicien-maintenance,I1304,477B,I1326,Maintenance ou systèmes industriels de niveau bac à bac + 3.
+comptable,M1203,461D,M1206,Diplôme de comptabilité et de gestion (DCG) ou parcours universitaire en comptabilité.
+responsable-rh,M1503,372C,M1509,"Droit, sciences humaines ou gestion d’entreprise et expérience confirmée."
+chef-chantier,F1202,481B,F1201,Formation et expérience dans la construction.
+serveur,G1803,561B,G1801,CAP à bac en hôtellerie-restauration.
+infirmier,J1506,431F,J1510,Diplôme d’État d’infirmier. Vérifier le droit d’exercice avant la prise de poste.
+chauffeur-poids-lourd,N4101,641A,K2111,Vérifier le permis adapté au véhicule et les qualifications de conduite professionnelle (formation initiale et continue ou équivalence).
+directeur-commercial,M1715,,M1711,Commerce ou gestion d’entreprise de niveau bac + 5.
+charge-communication,E1112,375B,E1109,Communication de niveau bac + 3 à bac + 5.
+analyste-cybersecurite,M1856,,M1812,Master en cybersécurité ou diplôme d’ingénieur en sécurité des systèmes d’information.
+data-analyst,M1419,,M1414,"Informatique, mathématiques ou statistiques de niveau bac + 3 à bac + 5."
+conseiller-bancaire,C1206,467A,C1203,Banque ou assurance de niveau bac + 2 à bac + 5.
+gestionnaire-sinistres,C1107,467C,C1106,Licence en droit ou master en droit des assurances.
+controleur-gestion,M1204,372B,M1208,"Économie, gestion ou finance de niveau bac + 3 à bac + 5."
+responsable-marketing,M1705,,M1707,École de commerce ou formation en marketing de niveau bac + 5.
+assistant-administratif,M1607,543G,M1604,Formation administrative ou commerciale de niveau bac à bac + 3.
+ingenieur-methodes,H1402,387C,H1401,Diplôme d’ingénieur ou BTS technique avec expérience en production.
+conducteur-ligne,H3301,,H3304,Bac professionnel pilote de ligne de production ou BTS en maintenance des systèmes.
+electricien,F1602,633A,F1202,Électricité de niveau CAP à bac + 2. Vérifier les habilitations selon les opérations.
+preparateur-commandes,N1103,653A,N1110,"CAP, bac professionnel ou titre professionnel avec formation au poste."
+receptionniste,G1703,561E,G1706,Accueil ou hôtellerie-restauration de niveau CAP à bac + 2.
+cuisinier,G1609,636D,G1404,Hôtellerie-restauration de niveau CAP à bac selon l’expérience.
+aide-soignant,J1501,526A,J1506,Diplôme d’État d’aide-soignant. Vérifier les conditions d’exercice.
+educateur-specialise,K1207,434D,K1203,Diplôme d’État d’éducateur spécialisé (DEES) ou certification prévue par les textes applicables.
+vendeur,,553C,,
+chef-rayon,D1502,462B,D1510,Formation en commerce ou titre professionnel de responsable de rayon.
+negociateur-immobilier,C1504,376G,C1505,"Immobilier, droit ou expérience professionnelle en transaction. Vérifier le statut et les habilitations."
+ouvrier-maraicher,A1433,,A1414,Vérifier les formations à la conduite des engins effectivement utilisés.
+boulanger,D1102,636C,D1108,CAP ou brevet professionnel de boulanger.
+menuisier,H2206,632D,H2207,Menuiserie ou construction bois de niveau CAP à bac + 2.
+technicien-eolien,I1321,477B,I1304,Maintenance des systèmes éoliens. Vérifier les habilitations électriques selon l’intervention.
+formateur,K2111,423B,K2119,Sciences de l’éducation ou formation dans la spécialité enseignée.
+juriste-entreprise,K1903,372E,K1914,"Licence ou master en droit, avec spécialisation selon le domaine."
+gestionnaire-paie,M1507,461E,M1501,Formation de niveau bac + 2 à bac + 3.
+acheteur-industriel,M1101,387A,M1102,Commerce ou gestion des achats de niveau bac + 3 à bac + 5.
+plombier,F1603,632F,F1620,CAP en installation sanitaire ou titre professionnel d’installateur en thermique et sanitaire.
+mecanicien-auto,I1604,634C,I1612,"CAP, bac professionnel ou titre à finalité professionnelle de mécanicien automobile."
+cariste,N1101,652A,N1112,Formation à la conduite des chariots concernés. Vérifier l’autorisation de conduite et la pertinence du CACES.
+responsable-logistique,N1301,387B,N1304,"Formation en logistique, transport ou gestion de la chaîne logistique."
+graphiste,E1205,465A,E1129,"Design graphique, communication visuelle ou conception éditoriale."
+developpeur-web,M1855,388A,M1859,"Licence professionnelle, master ou diplôme d’ingénieur en informatique."
+administrateur-systemes,M1801,388B,M1817,Formation de niveau bac + 5 en informatique.
+charge-recrutement,M1502,372C,M1503,"Gestion des ressources humaines, gestion des entreprises ou psychologie."
+assistant-dentaire,J1312,526B,J1410,Titre d’assistant dentaire préparé en alternance.

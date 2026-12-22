@@ -1,7 +1,7 @@
 ---
-title: "Recruter en janvier 2027 et planifier le trimestre en PME"
+title: "Plan de recrutement au T1 2027 pour une PME"
 date: "2026-12-09"
-updatedDate: "2026-12-16"
+updatedDate: "2026-12-22"
 category: "Conseils Recrutement"
 excerpt: "Quand publier pour une arrivée en mars ? Plan de recrutement T1 2027 avec checklist de janvier, exemple de rétroplanning et fiche de décision à copier."
 coverImage: "/logo.png"

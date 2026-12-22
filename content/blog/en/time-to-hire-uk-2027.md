@@ -1,9 +1,9 @@
 ---
-title: "UK time to hire in 2027 and how to calculate it"
+title: "Time to hire in the UK in 2027: benchmarks and a worked example"
 date: "2026-12-09"
 edition: "2027"
 previousEditionSlug: "hiring-time-benchmark-2026"
-updatedDate: "2026-12-16"
+updatedDate: "2026-12-22"
 category: "Recruitment Tips"
 excerpt: "Compare UK hiring times with your own vacancies. Work out time to hire, time to fill and days until the new starter arrives using one January example."
 coverImage: "/logo.png"

@@ -62,7 +62,7 @@
       "title": "Recrutez",
       "accent": "plus vite.",
       "subtitle": "Même sans équipe RH.",
-      "body": "De la rédaction de l’offre au choix des questions d’entretien, l’IA de Seeklon vous guide. Vous décidez.",
+      "body": "Une offre claire, des CV organisés, des entretiens préparés. Seeklon vous guide, vous décidez.",
       "cta": "Commencez gratuitement",
       "shotCandidates": "Seeklon : candidatures reçues pour le poste de Product Designer Senior",
       "shotOffer": "Seeklon : création d’une offre",
@@ -233,7 +233,7 @@
     "signup": "Rejoindre la bêta",
     "topics": {
       "candidatures": "Comment passer le relais sur une candidature sans transférer toute votre boîte mail ?",
-      "tri-cv": "Comment vérifier ce que l’IA a retenu du CV avant de rappeler un candidat ?",
+      "tri-cv": "Comment vérifier ce que Seeklon a retenu du CV avant de rappeler un candidat ?",
       "entretien": "Quelles questions poser pour vérifier les points encore flous du CV ?",
       "offre": "Comment passer du besoin du manager à une offre que vous pouvez relire ensemble ?",
       "demo-video": "Avant de budgéter un outil, regardez les étapes que votre équipe devra réaliser pour chaque poste."
@@ -266,10 +266,10 @@
     "notice": "La lecture charge le lecteur YouTube."
   },
   "Product": {
-    "pageTitle": "Logiciel de recrutement pour PME et TPE",
-    "description": "Centralisez vos candidatures par poste, triez les CV avec l’aide de l’IA et préparez vos entretiens. Découvrez Seeklon en vidéo et testez la bêta gratuite.",
-    "titleLine1": "Le logiciel de recrutement",
-    "titleLine2": "pour PME et TPE.",
+    "pageTitle": "Logiciel de recrutement ATS – Démo et fonctionnalités",
+    "description": "Centralisez vos candidatures par poste, triez les CV et préparez vos entretiens avec Seeklon. Découvrez l’ATS en vidéo et testez la bêta gratuite.",
+    "titleLine1": "Seeklon, l’ATS qui organise",
+    "titleLine2": "vos recrutements.",
     "intro": "Vous recevez les CV et votre responsable d’équipe mène les entretiens ? Avec Seeklon, vous retrouvez les candidatures au même endroit et vous savez qui rappeler, même sans service RH.",
     "cta": "Rejoignez la bêta",
     "featuresTitle": "De l’offre au premier entretien.",
@@ -280,8 +280,8 @@
     },
     "sort": {
       "title": "Triez les CV",
-      "body": "L’IA compare chaque CV aux critères du poste. Consultez le détail du score, puis vérifiez dans le CV si la personne a déjà suivi une commande de la saisie à la livraison.",
-      "guide": "Vérifier le tri de CV avec l’IA"
+      "body": "Seeklon compare chaque CV aux critères du poste. Consultez le détail du score, puis vérifiez dans le CV si la personne a déjà suivi une commande de la saisie à la livraison.",
+      "guide": "Lire la méthode de tri des CV"
     },
     "prepare": {
       "title": "Préparez l’entretien",
@@ -319,8 +319,8 @@
         "a": "Oui. Vous publiez votre annonce sur les sites de votre choix. Lorsqu’un site accepte un lien de candidature externe, copiez celui de l’offre Seeklon pour que les candidats y déposent leur CV."
       },
       {
-        "q": "L’IA choisit-elle les personnes à rencontrer ?",
-        "a": "Vous faites ce choix. Le score indique une correspondance avec l’offre. Si le CV mentionne un autre logiciel de gestion que le vôtre, demandez à la personne quelles opérations elle sait réaliser avant de conclure."
+        "q": "Seeklon choisit-il les personnes à rencontrer ?",
+        "a": "Non, vous faites ce choix. Une IA calcule un score de correspondance avec l’offre, que vous pouvez vérifier. Si le CV mentionne un autre logiciel de gestion que le vôtre, demandez à la personne quelles opérations elle sait réaliser avant de conclure."
       },
       {
         "q": "Combien coûte la bêta ?",
@@ -341,7 +341,7 @@
     "titleBefore": "Prêt à recruter ",
     "titleAccent": "plus facilement ?",
     "title": "Prêt à recruter plus facilement ?",
-    "subtitle": "Rejoignez la Bêta et découvrez comment l'IA de Seeklon transforme votre gestion RH dès aujourd'hui.",
+    "subtitle": "Rejoignez la bêta et découvrez comment Seeklon simplifie vos recrutements dès aujourd'hui.",
     "ctaStart": "Commencer maintenant",
     "ctaLearn": "En savoir plus"
   },
@@ -525,9 +525,9 @@
   },
   "Metadata": {
     "siteTitle": "Seeklon - Tri intelligent de candidatures",
-    "siteDescription": "Simplifiez le processus de recrutement des PME grâce à notre ATS couplé à une IA de tri hiérarchisé.",
-    "homeTitle": "Recruter sans service RH avec l’aide de l’IA",
-    "homeDescription": "Vous recrutez en plus de votre métier ? Seeklon vous aide à rédiger une offre, à organiser les CV et à préparer les questions du premier entretien.",
+    "siteDescription": "Seeklon simplifie le recrutement des PME : une offre claire, des CV organisés, des entretiens préparés.",
+    "homeTitle": "Seeklon : logiciel de recrutement pour PME sans équipe RH",
+    "homeDescription": "Recrutez plus vite, même sans équipe RH : Seeklon vous aide à rédiger une offre claire, trier les CV et préparer vos entretiens. Démo gratuite.",
     "pricingTitle": "Tarifs – Bêta gratuite jusqu’au 31 janvier 2027",
     "pricingDescription": "L’accès à la bêta Seeklon est gratuit jusqu’au 31 janvier 2027. Les packs Brise, Tempête et Cyclone arrivent, sans engagement.",
     "contactTitle": "Contact – Demandez une démo",
@@ -580,7 +580,7 @@
         },
         {
           "title": "Comment",
-          "body": "Une IA explicable, des guides d’entretien et l’analyse des données. Le premier tri est simplifié, la décision reste au recruteur."
+          "body": "Avec Seeklon, des résultats expliqués, des guides d’entretien et l’analyse des données. Le premier tri est simplifié, la décision reste au recruteur."
         },
         {
           "title": "Quoi",

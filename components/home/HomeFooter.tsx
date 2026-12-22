@@ -1,4 +1,4 @@
-import { useTranslations } from 'next-intl'
+import { useLocale, useTranslations } from 'next-intl'
 import { Link } from '@/i18n/navigation'
 import { ArrowRight } from 'lucide-react'
 import SeeklonWordmark from './SeeklonWordmark'
@@ -14,6 +14,7 @@ const COLUMNS = [
 ] as const
 
 export default function HomeFooter() {
+  const locale = useLocale()
   const t = useTranslations('Home.footer')
   const conversion = useTranslations('Conversion')
 
@@ -58,6 +59,9 @@ export default function HomeFooter() {
                       <li><SignupLink placement="footer" className="inline-block py-1.5 text-[15px] underline-offset-4 hover:underline">{conversion('signup')}</SignupLink></li>
                       <li><LoginLink placement="footer" className="inline-block py-1.5 text-[15px] underline-offset-4 hover:underline">{conversion('login')}</LoginLink></li>
                     </>
+                  )}
+                  {locale === 'fr' && title === 'product' && (
+                    <li><Link href="/outils-recrutement" className="inline-block py-1.5 text-[15px] underline-offset-4 hover:underline">Outils de recrutement</Link></li>
                   )}
                   {links.map(([label, href]) => (
                     <li key={label}>

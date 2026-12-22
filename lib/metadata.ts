@@ -12,6 +12,8 @@ type Options = {
   /** Path without the locale prefix, e.g. '/pricing'. Empty for the home page. */
   path?: string
   title: string
+  /** The title already names the brand: skip the « | Seeklon » suffix. */
+  branded?: boolean
   description: string
   /** File in public/og, without extension. */
   image?: string
@@ -29,6 +31,7 @@ export function pageMetadata({
   locale,
   path = '',
   title,
+  branded = false,
   description,
   image = 'home',
   languagePaths = { fr: path, en: path },
@@ -39,7 +42,7 @@ export function pageMetadata({
   if (alternateLanguages.fr) alternateLanguages['x-default'] = alternateLanguages.fr
 
   return {
-    title,
+    title: branded ? { absolute: title } : title,
     description,
     alternates: {
       canonical: url,

@@ -4,6 +4,8 @@ import { routing } from '@/i18n/routing'
 import { SITE_URL } from '@/lib/site'
 import { productDemo } from '@/lib/product-demo'
 
+import { paths, updated } from '@/components/recruitment/pages'
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE_URL
   const routes = [
@@ -40,5 +42,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   }
 
+  for (const path of paths) {
+    entries.push({ url: baseUrl + path, lastModified: new Date(updated), changeFrequency: 'monthly', priority: 0.7 })
+  }
   return entries
 }

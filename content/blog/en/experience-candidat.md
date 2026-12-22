@@ -3,13 +3,33 @@ title: "Candidate experience: the ultimate guide to boost your employer brand"
 date: "2026-02-16"
 publishDate: "2026-02-16"
 category: "Employer Brand"
-excerpt: "From acknowledging applications to giving interview feedback, organise candidate updates with sample messages and a four-week plan."
+excerpt: "72% of candidates share a bad recruitment experience online. Discover how to turn every application into an opportunity for your employer brand."
 coverImage: "/logo.png"
-updatedDate: "2026-12-16"
 draft: false
 ---
 
-An applicant should know who will get back to them and when. Give a date for the next update even when the decision is still pending.
+You've probably been there: you apply to a job that excites you, you tailor your application, and then... nothing. Radio silence. Not even an automatic confirmation email.
+
+This phenomenon has a name: **candidate ghosting**. And it costs companies that practice it dearly.
+
+## Candidate experience: a business issue, not just HR
+
+### The figures that matter
+
+According to the 2025 candidate experience barometer (Yaggo x IFOP):
+
+- **72%** of candidates share a bad recruitment experience on social media or with their network
+- **52%** of candidates would turn down an offer from a company that treated them poorly, even for a higher salary
+- **1 in 3 candidates** is also a customer or prospect of the company
+- Average cost of a bad employer reputation: **10% extra cost per hire**
+
+### The virtuous circle of candidate experience
+
+A well-treated candidate, even if rejected, can become:
+- An **ambassador** who recommends your company
+- A **future candidate** who will apply again later
+- A **customer** who will choose your products or services
+- A **referral source** who will send you qualified profiles
 
 ## The 5 pillars of a great candidate experience
 
@@ -144,7 +164,7 @@ It's counterintuitive, but **automating certain tasks lets you be more human**. 
 
 ### Week 2: Quick wins
 - Set up automatic acknowledgments
-- Write customizable rejection email templates
+- Write [customizable rejection email templates](/blog/recruitment-email-templates)
 - Document your recruitment process
 
 ### Week 3: Optimization
@@ -157,6 +177,17 @@ It's counterintuitive, but **automating certain tasks lets you be more human**. 
 - Analyze feedback and identify improvements
 - Iterate on your processes
 
-## How to hand over in Seeklon
+## Seeklon: the tool that reconciles efficiency and humanity
 
-[Check the application and its current stage in Seeklon](/product#candidatures). Tell the colleague covering your leave which updates you promised. If the decision is still pending on Friday, they can adapt [an email template](/blog/recruitment-email-templates) and offer a realistic date for an update.
+At Seeklon, we believe technology and humanity don't have to be at odds. Our ATS was designed to:
+
+- **Speed up CV screening** so you can respond to candidates faster
+- **Centralize applications** submitted through your link in a single pipeline
+- **Automate repetitive tasks** to free up time for human touch
+- **Generate interview guides** for higher-quality conversations
+
+Result: you give every application the attention it deserves, without spending hours on it.
+
+---
+
+*Want to deliver an exceptional candidate experience while saving time? [Find each application and its current stage in Seeklon](/product#candidatures) and transform your recruitment process.*

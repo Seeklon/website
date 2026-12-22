@@ -7,6 +7,12 @@ const intlMiddleware = createMiddleware(routing)
 
 export default function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl
+  if (pathname === '/mcp') {
+    if (request.method === 'GET' && !request.headers.get('accept')?.includes('text/event-stream')) {
+      return NextResponse.rewrite(new URL('/fr/documentation/mcp', request.url))
+    }
+    return NextResponse.next()
+  }
   if (publicBusinessCards.some(({ path }) => pathname === path)) {
     return NextResponse.next()
   }

@@ -1,13 +1,28 @@
 # SEO de la vitrine, recette du 16 décembre 2026
 
-La page produit porte la recherche d’un logiciel pour PME. Elle conserve sa vidéo, son adresse et les liens déjà publiés. L’accueil présente la proposition de valeur. Les guides aident à prendre une décision précise et conduisent à l’étape correspondante du produit. Aucun nouveau slug commercial ni changement d’URL.
+## Révision du 22 décembre 2026
+
+Le lot a été fusionné avec la livraison du 21 décembre (fiches métiers, générateur, serveur MCP). Quatre choix de la première version ont changé :
+
+- **L’accueil garde la requête principale**, « logiciel recrutement pme ». Le site y est en position moyenne 12,3 du 21 septembre au 20 décembre 2026 selon Search Console, sans que l’export dise quelle page ressort. Déplacer cette intention vers `/product` au moment de sponsoriser le site ajoutait un risque sans donnée pour le justifier.
+- **`/product` vise « logiciel ATS », la démonstration et les fonctionnalités.** Son titre en ligne est conservé.
+- **Les articles repartent du texte en ligne**, auquel s’ajoutent les liens internes. Aucun guide n’est raccourci.
+- **Les UTM vers l’application sont conservés.** Voir [le contrat de mesure](conversion-funnel.md).
+
+Les textes commerciaux disent « avec Seeklon » plutôt que « avec l’IA ». Le mot « IA » reste là où il informe : articles sur le sujet, explication du score, hackathon, rôle dans l’équipe.
+
+Les chiffres des tableaux plus bas décrivent la branche du 16 décembre, avant cette fusion.
+
+## Lot du 16 décembre 2026
+
+La page produit conserve sa vidéo, son adresse et les liens déjà publiés. L’accueil présente la proposition de valeur. Les guides aident à prendre une décision précise et conduisent à l’étape correspondante du produit. Aucun nouveau slug commercial ni changement d’URL.
 
 ## Intentions et pages
 
 | Besoin | Destination principale | Pour approfondir |
 | --- | --- | --- |
-| Logiciel ou solution de recrutement pour PME, TPE, petite entreprise | `/product` | Démonstration, comparaison avec Excel, questions sur la bêta |
-| Seeklon, recruter sans service RH avec l’aide de l’IA | `/` | `/blog/ats-pour-pme` pour la méthode et les rôles |
+| Seeklon, logiciel ou solution de recrutement pour PME sans équipe RH | `/` | `/blog/ats-pour-pme` pour la méthode et les rôles |
+| Logiciel ATS, démonstration, fonctionnalités | `/product` | Vidéo, comparaison avec Excel, questions sur la bêta |
 | ATS pour PME, logiciel de gestion des candidatures | `/product#candidatures` | `/blog/ats-pour-pme` pour passer du tableur à un outil |
 | Quel logiciel choisir, coût gratuit ou payant | `/blog/ats-gratuit-vs-payant` | `/pricing` pour les conditions de Seeklon |
 | Outil de tri de CV, logiciel de recrutement IA | `/product#tri-cv` | `/blog/tri-cv-ia-2027` pour la revue des dossiers |
@@ -30,9 +45,9 @@ Le produit gère la préparation des offres, les dossiers déposés via le lien 
 | Canonical et langues | Canoniques déjà présentes, 26 pages sans équivalent déclaré malgré une adaptation | URL propre, alternates réciproques et x-default français. L’index du blog reste un repli de navigation pour un texte isolé, jamais son équivalent SEO |
 | Rendu | La lecture des headers dans le layout racine déclenchait une réponse dynamique `private, no-store`, malgré les paramètres statiques | 88 routes de la vitrine dans le manifeste de prérendu, HTML initial localisé, cache Next confirmé. Les cartes ont leur propre layout français |
 | Sitemap | 18 dates de build présentées comme modifications | Dates éditoriales vérifiées pour les articles, omission sur les autres pages. Robots et sitemap vidéo conservés |
-| Liens | Sélecteur via le préfixe transitoire /fr, suggestions parfois sans lien avec le sujet, UTM de campagne vers l’application | Liens directs, thèmes éditoriaux explicites, navigation Produit, CTA vers les sections, aucun UTM interne. « À lire ensuite » suit l’ordre du thème et 54 liens ajoutés dans le texte de 22 articles. Chaque article reçoit au moins un lien hors de l’index du blog, trois pour les éditions en cours |
+| Liens | Sélecteur via le préfixe transitoire /fr, suggestions parfois sans lien avec le sujet, UTM de campagne vers l’application | Liens directs, thèmes éditoriaux explicites, navigation Produit, CTA vers les sections, aucun UTM entre pages du site. « À lire ensuite » suit l’ordre du thème et 54 liens ajoutés dans le texte de 22 articles. Chaque article reçoit au moins un lien hors de l’index du blog, trois pour les éditions en cours |
 | Données structurées | Organization, FAQ tarifaire, VideoObject et Article existaient déjà | Logo de l’organisation, SoftwareApplication, fils d’Ariane et rattachement des articles au même éditeur. Aucun avis, tarif ou résultat enrichi garanti |
-| Inscription | Clic, tentative et succès déjà distincts, provenance réécrite par les UTM | Vues et clics après accord, passage commercial, aucun UTM interne. L’application n’est pas modifiée. Voir [le contrat de mesure](conversion-funnel.md) |
+| Inscription | Clic, tentative et succès déjà distincts, provenance réécrite par les UTM | Vues et clics après accord, passage commercial. UTM vers l’application rétablis le 22 décembre. L’application n’est pas modifiée. Voir [le contrat de mesure](conversion-funnel.md) |
 
 ## Reproduire les contrôles
 

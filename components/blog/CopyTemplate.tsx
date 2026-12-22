@@ -2,6 +2,7 @@
 
 import { useRef, useState } from 'react'
 import { useTranslations } from 'next-intl'
+import { trackEvent } from '@/lib/analytics'
 
 export default function CopyTemplate({ children }: { children: React.ReactNode }) {
   const block = useRef<HTMLPreElement>(null)
@@ -11,8 +12,11 @@ export default function CopyTemplate({ children }: { children: React.ReactNode }
   async function copy() {
     if (!block.current) return
     try {
-      await navigator.clipboard.writeText(block.current.textContent?.trim() ?? '')
+      const text = block.current.textContent?.trim() ?? ''
+      await navigator.clipboard.writeText(text)
       setStatus(t('copied'))
+      // Our own published text: its first line tells which template was copied.
+      trackEvent('template_copy', { template: text.split('\n')[0].slice(0, 90) })
     } catch {
       setStatus(t('manual'))
     }

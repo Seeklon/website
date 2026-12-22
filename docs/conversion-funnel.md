@@ -30,16 +30,33 @@ Les liens de demande de démonstration ouvrent Contact. Les packs futurs restent
 la liste d'information sur les tarifs. Le CTA explicite de la page introuvable garde sa
 destination Contact. Les formulaires et les cartes de visite conservent leur parcours.
 
-## Mesure du parcours au 16 décembre 2026
+## Mesure du parcours au 22 décembre 2026
 
 Périmètre fixé par Thomas le 16 décembre 2026 : le chantier SEO porte uniquement sur la vitrine. Les signaux `register_*` ci-dessous sont ceux qui existent déjà dans l’application, sans modification.
 
-Les deux hôtes utilisent encore des propriétés GA4 distinctes. Les liens de `lib/app-links.ts` ne contiennent plus d’UTM. Un lien interne ne doit pas créer une nouvelle campagne. Les visiteurs peuvent accepter ou refuser séparément sur les deux hôtes.
+Les deux hôtes utilisent des propriétés GA4 distinctes : `G-269CM30LS9` pour le site, `G-ESLW9PENZ4` pour l’application. Les visiteurs peuvent accepter ou refuser séparément sur les deux hôtes.
+
+### UTM
+
+Un UTM est une étiquette ajoutée à un lien pour savoir d’où vient un visiteur. Décision du 22 décembre 2026, qui remplace celle du 16 décembre : les liens d’inscription gardent leurs UTM, car ce sont eux qui relient un bouton du site à une inscription dans la propriété de l’application.
+
+- **Du site vers l’application** (`getSignupHref`, `lib/app-links.ts`) : `utm_source=seeklon_website`, `utm_medium=website`, `utm_campaign=beta` et `utm_content=<bouton>_<langue>`.
+- **Visiteur venu d’une campagne** : ses `utm_source`, `utm_medium`, `utm_campaign`, `utm_term` et `utm_id` sont transmis à l’application. `utm_content` nomme toujours le bouton cliqué.
+- **Entre deux pages du site** : jamais d’UTM. Ils écraseraient la source réelle de la visite. `npm run seo:check` les refuse.
+- **Liens donnés par le serveur MCP** : `utm_source=seeklon_mcp`, `utm_medium=ai-assistant`.
+
+`arrivalCampaign` (`lib/analytics.ts`) lit la campagne une fois, à l’arrivée. Elle reste en mémoire : une page rechargée ou ouverte dans un nouvel onglet ne la connaît plus. Les valeurs de plus de 80 caractères ou contenant `@` sont ignorées. Sans UTM, un identifiant `gclid`, `gbraid` ou `wbraid` est lu comme google/cpc et `msclkid` comme bing/cpc. L’identifiant lui-même n’est ni conservé ni transmis : le détail d’une campagne Google Ads exige donc des UTM dans l’URL finale de l’annonce.
+
+### Événements
 
 | Signal | Déclencheur | Lecture |
 | --- | --- | --- |
-| `page_view` | Vitrine, page canonique vue après accord | Chemin sans paramètres ni fragment, titre, `site_locale`, origine du référent externe, chemin précédent interne si mesuré |
+| `page_view` | Vitrine, page canonique vue après accord | Chemin sans paramètres ni fragment, titre, `site_locale`, `content_group`, origine du référent externe, chemin précédent interne si mesuré. La première vue porte aussi la campagne d’arrivée |
+| `section_change` | Passage d’une rubrique à une autre | `from_group` et `to_group`, avec les valeurs de `contentGroup` |
 | `blog_to_commercial` | Passage depuis le blog à l’accueil, au produit, aux tarifs ou au contact | `source_type` distingue index et article, `destination_page` indique l’arrivée |
+| `mcp_copy`, `mcp_file_open` | Documentation MCP : copie de l’adresse ou de la configuration, ouverture d’un fichier | `item` et `method` (bouton ou sélection), `file` |
+| `template_copy` | Copie d’un modèle d’e-mail dans un article | `template`, première ligne du modèle publié |
+| `generator_open`, `generator_generate`, `generator_copy`, `generator_resume`, `generator_export` | Générateur d’offres | `job_role`, identifiant du métier. Jamais le texte saisi |
 | `signup_click`, `login_click`, `demo_click` | Clic sur le lien correspondant | `placement` et `site_locale`. Une demande de démo mène au contact |
 | `generate_lead` | Retour positif du formulaire de contact | Contact reçu, sans présumer une démo tenue |
 | `register_page_view` | Ouverture du formulaire, si l’accord est déjà donné dans l’application | Sous-estime les arrivées, car un accord donné ensuite ne rattrape pas cette vue |
@@ -59,7 +76,7 @@ Dans l’application, `GA_MEASUREMENT_ID` est lu côté serveur en mode producti
 
 1. Sur une préproduction, utiliser le même flux Web de test sur les deux hôtes. Vérifier le domaine du cookie `_ga`, la continuité client/session et l’absence d’auto-référence. Les sous-domaines d’un même domaine peuvent partager le cookie sans décorer les liens. Conserver les deux choix de consentement et tester les quatre combinaisons.
 2. Dans DebugView et les requêtes de collecte, vérifier une seule vue par navigation et désactiver la détection automatique des vues par historique si elle double les vues manuelles. Contrôler aussi les événements automatiques de formulaire, la collecte d’URL et la suppression de données sensibles dans le flux. Tester un refus, un retrait, un retour et un échec d’inscription.
-3. Enregistrer les dimensions d’événement `site_locale`, `placement`, `source_type` et `destination_page`. Marquer seulement `register_success` comme événement clé d’inscription. Utiliser source/support de session et page de destination, avec filtre Organic Search et pays France. Une acceptation tardive peut faire perdre la première page.
+3. Enregistrer les dimensions d’événement `site_locale`, `placement`, `source_type`, `destination_page`, `from_group`, `to_group`, `item`, `method`, `file`, `template` et `job_role`. `content_group` est une dimension standard de GA4. Marquer seulement `register_success` comme événement clé d’inscription. Utiliser source/support de session et page de destination, avec filtre Organic Search et pays France. Une acceptation tardive peut faire perdre la première page.
 4. Si l’équipe conserve deux propriétés, publier deux entonnoirs distincts. Aucune jointure visiteur fiable ne peut être déduite des totaux. Pour un parcours unique, valider le flux commun et la politique de consentement avant tout changement en production. Une qualification suppose ensuite un critère métier convenu et vérifié dans l’application.
 
 ## Sources

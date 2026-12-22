@@ -22,6 +22,12 @@ const nextConfig = {
             },
         ]
     },
+    // Fichiers destinés aux machines (API REST, OpenAPI, découverte MCP, llms.txt) :
+    // lisibles par les assistants et les robots, mais hors des résultats de recherche.
+    async headers() {
+        const noindex = [{ key: 'X-Robots-Tag', value: 'noindex' }]
+        return ['/api/:path*', '/openapi.json', '/llms.txt', '/.well-known/mcp/:path*'].map((source) => ({ source, headers: noindex }))
+    },
 }
 
 const config = withNextIntl(nextConfig)

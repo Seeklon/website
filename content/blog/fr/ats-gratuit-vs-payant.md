@@ -1,10 +1,10 @@
 ---
-title: "ATS gratuit ou payant ? Calcul du coût sur 12 mois"
+title: "ATS gratuit ou payant en 2027 ? Calcul du coût sur 12 mois"
 date: "2026-06-15"
-publishDate: "2026-06-15"
-updatedDate: "2026-12-16"
+publishDate: "2026-12-21"
+updatedDate: "2026-12-21"
 category: "Technologie RH"
-excerpt: "Comparez le coût de deux logiciels de recrutement en intégrant les options, le paramétrage et votre temps. Exemple pour une PME et seuil de rentabilité."
+excerpt: "Comparez deux ATS pour votre budget 2027. Pour six embauches, combien d’heures faut-il gagner pour rentabiliser un abonnement ?"
 coverImage: "/logo.png"
 draft: false
 ---
@@ -13,7 +13,7 @@ Un ATS gratuit peut suffire si vous pouvez gérer vos postes ouverts, donner acc
 
 ## Que comprend la version gratuite ?
 
-Testez le mois où deux offres se chevauchent et où votre collègue doit vous remplacer. Demandez à chaque éditeur de confirmer ce qui est inclus pour cette situation.
+Prenez un mois de votre calendrier de recrutement 2027 où deux offres pourraient se chevaucher. Simulez une semaine où votre collègue doit vous remplacer. Demandez à chaque éditeur de confirmer ce qui est inclus pour cette situation.
 
 | Point à vérifier | Question à poser |
 | --- | --- |

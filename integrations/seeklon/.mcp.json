@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "seeklon": {
+      "type": "http",
+      "url": "https://www.seeklon.com/mcp",
+      "auth": "none"
+    }
+  }
+}

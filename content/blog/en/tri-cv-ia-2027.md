@@ -1,9 +1,9 @@
 ---
-title: "AI CV screening in 2027 for high-volume applications"
+title: "AI CV screening in 2027: a recruiter’s guide to shortlisting"
 date: "2026-12-09"
 edition: "2027"
 previousEditionSlug: "ia-revolution-recrutement"
-updatedDate: "2026-12-16"
+updatedDate: "2026-12-22"
 category: "HR Technology"
 excerpt: "Split 60 applications between two reviewers, check AI summaries against CVs and build a shortlist. Includes a screening worksheet to copy."
 coverImage: "/logo.png"
@@ -60,6 +60,6 @@ Track the time spent reviewing and correcting the results, the relevant candidat
 
 For EU hiring, Article 22 of the GDPR addresses decisions based solely on automated processing that produce legal or similarly significant effects, with limited exceptions and safeguards. Review the purpose, lawful basis, candidate information, retention and any impact assessment before submitting real applications. Check what the supplier does with those applications, who can access them and how you can remove or correct records. [GDPR, Article 22](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng) · [CNIL recruitment guide, in French](https://www.cnil.fr/fr/le-guide-du-recrutement)
 
-Annex III of the EU AI Act includes systems intended to analyse and filter job applications or evaluate candidates. Check your intended use against Article 6 and ask the provider for its classification and instructions for human oversight. Consult the European Commission’s timeline for the rules in effect when your pilot starts. For hiring outside the EU, check the rules in the jurisdiction that governs the recruitment. [EU AI Act, Annex III](https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3) · [Article 6](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6) · [Official timeline](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+Annex III of the EU AI Act includes systems intended to analyse and filter job applications or evaluate candidates. Check your intended use against Article 6 and ask the provider for its classification and instructions for human oversight. The Commission’s timeline, updated after the Digital Omnibus, gives 2 December 2027 as the application date for the Annex III high-risk rules. For hiring outside the EU, check the rules in the jurisdiction that governs the recruitment. [EU AI Act, Annex III](https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3) · [Article 6](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6) · [Official timeline](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
 
 A sound pilot gives the team a decision it can defend, based on the CV and the requirements of the job. See how to [choose an ATS for a small business](/blog/ats-for-smes) if the first step is to centralise applications and give reviewers a common place to work.

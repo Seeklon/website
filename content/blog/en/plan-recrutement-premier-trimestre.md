@@ -1,7 +1,7 @@
 ---
-title: "January 2027 hiring checklist and Q1 recruitment plan"
+title: "A Q1 2027 hiring plan for small businesses"
 date: "2026-12-09"
-updatedDate: "2026-12-16"
+updatedDate: "2026-12-22"
 category: "Recruitment Tips"
 excerpt: "Plan backwards from a March start date. Use a January checklist, a copyable opening decision and a Q1 hiring plan for small teams."
 coverImage: "/logo.png"

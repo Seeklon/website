@@ -111,12 +111,66 @@ export function deleteWebsiteAnalyticsCookies() {
   }
 }
 
+/** Sends one GA4 event, only once measurement is accepted. Never pass text typed by a visitor. */
+export function trackEvent(name: string, params: Record<string, string | number> = {}) {
+  if (canTrack()) window.gtag?.('event', name, params)
+}
+
+const CAMPAIGN_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id'] as const
+export type Campaign = Partial<Record<(typeof CAMPAIGN_KEYS)[number], string>>
+
+// Advertising click identifiers only tell which network sent the visit. Their value
+// identifies one click, so it is never kept nor forwarded.
+const PAID_CLICKS = [['gclid', 'google'], ['gbraid', 'google'], ['wbraid', 'google'], ['msclkid', 'bing']]
+// Letters, digits and the usual separators: no address (@), no markup, no long text.
+const CAMPAIGN_VALUE = new RegExp('^[\\p{L}\\p{N}][\\p{L}\\p{N} _.:|+()-]{0,79}$', 'u')
+
+let campaign: Campaign | null | undefined
+let campaignReported = false
+
+/**
+ * The labelled campaign that brought this visit, read once from the arrival URL and kept in
+ * memory only: nothing is written to the browser before consent.
+ */
+export function arrivalCampaign(): Campaign | null {
+  if (campaign !== undefined) return campaign
+  const params = new URLSearchParams(window.location.search)
+  const labels: Campaign = {}
+  for (const key of CAMPAIGN_KEYS) {
+    const value = params.get(key)?.trim()
+    if (value && CAMPAIGN_VALUE.test(value)) labels[key] = value
+  }
+  if (!labels.utm_source) {
+    const click = PAID_CLICKS.find(([id]) => params.has(id))
+    if (click) Object.assign(labels, { utm_source: click[1], utm_medium: 'cpc' })
+  }
+  campaign = labels.utm_source ? labels : null
+  return campaign
+}
+
+/** GA4 `content_group`: which part of the site a page belongs to, whatever its language. */
+export function contentGroup(path: string): string {
+  const [section, slug] = path.replace(/^\/en(?=\/|$)/, '').split('/').slice(1)
+  if (!section) return 'home'
+  if (section === 'blog') return slug ? 'article' : 'blog_index'
+  if (section === 'mcp' || section === 'documentation') return 'mcp_docs'
+  if (section === 'outils-recrutement') return 'offer_generator'
+  if (section === 'metiers') return 'job_profiles'
+  if (/^(modeles-offres-emploi|fiches-de-poste|questions-entretien|salaires|modeles-emails-recrutement)$/.test(section)) return 'hiring_resources'
+  if (/^(product|pricing|contact)$/.test(section)) return section
+  if (/^(about|legal|privacy|rgpd|carte)$/.test(section)) return 'company'
+  return section === '404' ? 'not_found' : 'other'
+}
+
 // Limit measurement to published canonical pages. Never send queries, fragments,
 // unconstrained paths from a 404, or the search terms in an external referrer.
 export function analyticsPath(): string {
   const canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]')
   const path = window.location.pathname
-  return canonical && new URL(canonical.href).pathname === path ? path : '/404'
+  const target = canonical && new URL(canonical.href).pathname
+  // Opened in a browser, the MCP server address shows its documentation.
+  if (path === '/mcp' && target) return target
+  return target === path ? path : '/404'
 }
 
 export function referralOrigin(): string {
@@ -127,18 +181,29 @@ export function referralOrigin(): string {
 export function reportPageView(path: string, previous: string | null, useDocumentReferrer: boolean) {
   if (!canTrack() || path === previous) return
   const site_locale = /^\/en(?:\/|$)/.test(path) ? 'en' : 'fr'
+  const content_group = contentGroup(path)
   const origin = window.location.origin
   const referrer = useDocumentReferrer ? referralOrigin() : ''
   const context = {
     page_location: origin + path,
     page_referrer: previous ? origin + previous : referrer,
     site_locale,
+    content_group,
   }
   window.gtag?.('set', context)
-  window.gtag?.('event', 'page_view', { ...context, page_path: path, page_title: document.title })
+
+  // GA4 reads the campaign from the address of the first page it sees, and only there.
+  const labels = campaignReported ? null : arrivalCampaign()
+  campaignReported = true
+  const page_location = labels ? `${context.page_location}?${new URLSearchParams(labels)}` : context.page_location
+  window.gtag?.('event', 'page_view', { ...context, page_location, page_path: path, page_title: document.title })
 
   // Next navigation keeps the layout. Plain HTML links start a new document.
   const source = previous ?? (referrer === origin + '/' ? new URL(document.referrer).pathname : '')
+  const from_group = source && contentGroup(source)
+  if (from_group && from_group !== content_group) {
+    window.gtag?.('event', 'section_change', { site_locale, from_group, to_group: content_group })
+  }
   if (/^\/(?:en\/)?blog(?:\/|$)/.test(source) && /^\/(?:en(?:\/|$))?(?:product|pricing|contact)?$/.test(path)) {
     window.gtag?.('event', 'blog_to_commercial', {
       site_locale,

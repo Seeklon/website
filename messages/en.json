@@ -62,7 +62,7 @@
       "title": "Hire",
       "accent": "faster.",
       "subtitle": "Even without an HR team.",
-      "body": "From drafting the job post to choosing interview questions, Seeklon’s AI guides you. You decide.",
+      "body": "A clear job post, organised CVs, prepared interviews. Seeklon guides you, you decide.",
       "cta": "Get started for free",
       "shotCandidates": "Seeklon: applications received for the Senior Product Designer role",
       "shotOffer": "Seeklon: creating a job post",
@@ -266,10 +266,10 @@
     "notice": "Video in French. Playing it loads YouTube."
   },
   "Product": {
-    "pageTitle": "Recruitment software for small businesses and SMEs",
-    "description": "Keep applications together by role, review CVs with AI and prepare interview questions. Watch Seeklon in action and try the free beta.",
-    "titleLine1": "Recruitment software",
-    "titleLine2": "for small businesses.",
+    "pageTitle": "Recruitment Software (ATS) – Demo and Features",
+    "description": "Keep applications together by role, review CVs and prepare interviews with Seeklon. Watch the ATS in action and try the free beta.",
+    "titleLine1": "Seeklon, the ATS that keeps",
+    "titleLine2": "your hiring organised.",
     "intro": "Do you receive the CVs while a team manager runs the interviews? Seeklon keeps applications in one place so you both know who to call next, even without an HR team.",
     "cta": "Join the beta",
     "featuresTitle": "From job post to first interview.",
@@ -280,8 +280,8 @@
     },
     "sort": {
       "title": "Review CVs",
-      "body": "AI compares each CV with the job criteria. Read the score breakdown, then check the original CV for experience tracking orders from entry to delivery.",
-      "guide": "Check AI screening results"
+      "body": "Seeklon compares each CV with the job criteria. Read the score breakdown, then check the original CV for experience tracking orders from entry to delivery.",
+      "guide": "Read the CV screening method"
     },
     "prepare": {
       "title": "Plan the interview",
@@ -319,8 +319,8 @@
         "a": "Yes. You publish your advert on the boards you choose. Where a board accepts an external application link, paste the link for your Seeklon job so applicants can submit their CV there."
       },
       {
-        "q": "Does AI choose who gets an interview?",
-        "a": "You decide. The score reflects how closely the CV matches the job post. If an applicant lists a different order management system, ask what they used it for before drawing conclusions."
+        "q": "Does Seeklon choose who gets an interview?",
+        "a": "No, you decide. An AI model scores how closely the CV matches the job post, and you can check the result. If an applicant lists a different order management system, ask what they used it for before drawing conclusions."
       },
       {
         "q": "How much does the beta cost?",
@@ -341,7 +341,7 @@
     "titleBefore": "Ready to recruit ",
     "titleAccent": "more easily?",
     "title": "Ready to recruit more easily?",
-    "subtitle": "Join the Beta and see how Seeklon's AI transforms your HR workflow today.",
+    "subtitle": "Join the Beta and see how Seeklon simplifies your hiring today.",
     "ctaStart": "Get started",
     "ctaLearn": "Learn more"
   },
@@ -525,9 +525,9 @@
   },
   "Metadata": {
     "siteTitle": "Seeklon - Smart candidate screening",
-    "siteDescription": "Simplify hiring for SMBs with our ATS powered by AI screening.",
-    "homeTitle": "Hire without an HR team with help from AI",
-    "homeDescription": "Hiring alongside your day job? Seeklon helps you write a job advert, organise CVs and prepare questions for the first interview.",
+    "siteDescription": "Seeklon simplifies hiring for small businesses: a clear job post, organised CVs, prepared interviews.",
+    "homeTitle": "Seeklon: hiring software for small companies without HR",
+    "homeDescription": "Hire faster, even without an HR team: Seeklon helps you write a clear job post, screen CVs and prepare your interviews. Free demo.",
     "pricingTitle": "Pricing – Free beta until 31 January 2027",
     "pricingDescription": "Seeklon beta access is free until 31 January 2027. The Breeze, Storm and Cyclone packs are coming, with no commitment.",
     "contactTitle": "Contact – Book a demo",
@@ -580,7 +580,7 @@
         },
         {
           "title": "How",
-          "body": "Explainable AI, interview guides and data analysis. The first screening gets simpler, the decision stays with the recruiter."
+          "body": "With Seeklon, explained results, interview guides and data analysis. The first screening gets simpler, the decision stays with the recruiter."
         },
         {
           "title": "What",

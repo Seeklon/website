@@ -17,6 +17,7 @@ export async function generateMetadata({ params }: Props) {
     locale,
     path: '',
     title: t('homeTitle'),
+    branded: true,
     description: t('homeDescription'),
     image: 'home',
   })
@@ -26,7 +27,7 @@ export default async function HomePage({ params }: Props) {
   const { locale } = await params
   setRequestLocale(locale)
 
-  const jsonLd = {
+  const organization = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     '@id': `${SITE_URL}/#organization`,
@@ -36,10 +37,20 @@ export default async function HomePage({ params }: Props) {
     email: 'contact@seeklon.com',
     sameAs: ['https://www.linkedin.com/company/seeklon/'],
   }
+  // Tells search engines which name to print above the site's results.
+  const website = {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': `${SITE_URL}/#website`,
+    name: 'Seeklon',
+    url: `${SITE_URL}/`,
+    inLanguage: ['fr', 'en'],
+    publisher: { '@id': `${SITE_URL}/#organization` },
+  }
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([organization, website]) }} />
       <HomeHero />
       <ProblemStatement />
       <Journey />

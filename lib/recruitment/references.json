@@ -1,0 +1,562 @@
+{
+  "agent-securite":{
+    "rome":"K2503",
+    "title":"Agent / Agente de prévention et de sécurité",
+    "description":"L’agent de prévention et de sécurité assure la protection des biens et des personnes. Surveille et contrôle l’accès des sites pour garantir la sécurité des biens et des personnes.",
+    "training":"CAP à bac. Vérifier la carte professionnelle adaptée à l’activité auprès du CNAPS.",
+    "evolution":"Responsable sécurité de site",
+    "wage":{
+      "pcs":"534A",
+      "label":"Agents civils de sécurité et de surveillance",
+      "netMonthly":"2005.28"
+    }
+  },
+  "agent-entretien":{
+    "rome":"K2205",
+    "title":"Agent / Agente de propreté de locaux",
+    "description":"Professionnel de la propreté, l’agent(e) veille chaque jour à offrir des espaces impeccables et agréables, contribuant ainsi à un environnement sain et accueillant. Assure le nettoyage et la désinfection des surfaces et locaux selon les protocoles en vigueur.",
+    "training":"Titre professionnel ou CAP en hygiène et propreté.",
+    "evolution":"Responsable de secteur en propreté de locaux",
+    "wage":{
+      "pcs":"684A",
+      "label":"Nettoyeurs",
+      "netMonthly":"1735.76"
+    }
+  },
+  "developpeur-python":{
+    "rome":"M1805",
+    "title":"Développeur / Développeuse informatique",
+    "description":"Le Développeur informatique conçoit et améliore des systèmes informatiques. Conçoit et développe des applications informatiques selon les besoins des utilisateurs.",
+    "training":"Informatique de niveau bac + 2 à bac + 5.",
+    "evolution":"Développeur / Développeuse décisionnel - Business Intelligence",
+    "wage":{
+      "pcs":"388A",
+      "label":"Ingénieurs et cadres d'étude, recherche et développement en informatique",
+      "netMonthly":"4144.52"
+    }
+  },
+  "ingenieur-ia":{
+    "rome":"M1889",
+    "title":"Ingénieur / Ingénieure en Intelligence Artificielle (IA)",
+    "description":"L’Ingénieur en Intelligence Artificielle (IA) est spécialisé dans l’innovation technologique relevant de l’Intelligence Artificielle. Transforme les données complexes en solutions intelligentes.",
+    "training":"Master ou diplôme d’ingénieur en informatique, mathématiques appliquées ou IA.",
+    "evolution":"Chef / Cheffe de projet étude et développement informatique",
+    "wage":{
+      "pcs":"388A",
+      "label":"Ingénieurs et cadres d'étude, recherche et développement en informatique",
+      "netMonthly":"4144.52"
+    }
+  },
+  "commercial-b2b":{
+    "rome":"D1416",
+    "title":"Commercial / Commerciale auprès d'une clientèle d'entreprises",
+    "description":"Un commercial auprès d’une clientèle d’entreprise (souvent appelé commercial B2B) est une personne qui vend des produits ou services à des entreprises plutôt qu’à des particuliers. Développe et entretient des relations d’affaires avec les clients existants et potentiels.",
+    "training":"Formation commerciale de niveau bac + 2 ou bac + 3 et connaissance du secteur.",
+    "evolution":"Commercial / Commerciale grands comptes et entreprises",
+    "wage":{
+      "pcs":"463D",
+      "label":"Techniciens commerciaux et technico-commerciaux, représentants en services auprès d'entreprises ou de professionnels (hors banque, assurance, informatique)",
+      "netMonthly":"3186.05"
+    }
+  },
+  "consultant-strategie":{
+    "rome":"M1402",
+    "title":"Responsable en organisation en entreprise",
+    "description":"Le Responsable en organisation en entreprise conçoit des améliorations de l’ensemble des processus managériaux et organisationnels sur un plan financier, technologique ou humain. Analyse et améliore les processus internes de l’entreprise.",
+    "training":"Formation en management ou stratégie d’entreprise et pratique confirmée du conseil.",
+    "evolution":"Chief digital officer - Responsable de la transformation digitale"
+  },
+  "technicien-maintenance":{
+    "rome":"I1304",
+    "title":"Technicien / Technicienne de maintenance industrielle",
+    "description":"Le Technicien de maintenance industrielle réalise la maintenance préventive et corrective, et contribue à la performance et de la sécurité des équipements industriels. Assure la maintenance préventive et corrective des machines et équipements industriels.",
+    "training":"Maintenance ou systèmes industriels de niveau bac à bac + 3.",
+    "evolution":"Responsable d'équipe maintenance",
+    "wage":{
+      "pcs":"477B",
+      "label":"Techniciens d'installation et de maintenance des équipements industriels (électriques, électromécaniques, mécaniques, hors informatique)",
+      "netMonthly":"2963.41"
+    }
+  },
+  "comptable":{
+    "rome":"M1203",
+    "title":"Comptable",
+    "description":"Le Comptable assure la tenue des comptes de l’entreprise jusqu’à l’établissement des comptes sociaux, en garantissant la conformité des pratiques comptables et fiscales aux normes en vigueur et réalise une analyse financière. Enregistre et centralise les données commerciales et financières dans les comptes d’une entreprise.",
+    "training":"Diplôme de comptabilité et de gestion (DCG) ou parcours universitaire en comptabilité.",
+    "evolution":"Responsable comptabilité",
+    "wage":{
+      "pcs":"461D",
+      "label":"Maîtrise et techniciens des services financiers ou comptables",
+      "netMonthly":"2712.87"
+    }
+  },
+  "responsable-rh":{
+    "rome":"M1503",
+    "title":"Directeur / Directrice des Ressources Humaines (DRH)",
+    "description":"Le Directeur des Ressources Humaines développe et applique les stratégies pour attirer, développer et retenir les talents, alignant les objectifs RH avec ceux de l’entreprise. Définit et met en œuvre la politique de gestion des ressources humaines et de gestion administrative du personnel.",
+    "training":"Droit, sciences humaines ou gestion d’entreprise et expérience confirmée.",
+    "evolution":"Responsable paie et administration du personnel",
+    "wage":{
+      "pcs":"372C",
+      "label":"Cadres spécialistes des ressources humaines et du recrutement",
+      "netMonthly":"4687.02"
+    }
+  },
+  "chef-chantier":{
+    "rome":"F1202",
+    "title":"Chef / Cheffe de chantier bâtiment",
+    "description":"Le Chef de chantier bâtiment supervise tous les aspects du chantier, de la bonne réalisation des tâches jusqu’à la constitution des équipes. Assure la préparation et le suivi technique, coordonne les différents corps de métier.",
+    "training":"Formation et expérience dans la construction.",
+    "evolution":"Conducteur / Conductrice de travaux du bâtiment",
+    "wage":{
+      "pcs":"481B",
+      "label":"Chefs de chantier (non cadres)",
+      "netMonthly":"2999.93"
+    }
+  },
+  "serveur":{
+    "rome":"G1803",
+    "title":"Serveur / Serveuse en restauration",
+    "description":"Le serveur en restauration joue un rôle clé dans l’accueil et la réalisation d’un service à table de qualité. Accueille et installe les clients à leur table avec courtoisie.",
+    "training":"CAP à bac en hôtellerie-restauration.",
+    "evolution":"Barman / Barmaid",
+    "wage":{
+      "pcs":"561B",
+      "label":"Serveurs, commis de restaurant, garçons qualifiés",
+      "netMonthly":"1972.76"
+    }
+  },
+  "infirmier":{
+    "rome":"J1506",
+    "title":"Infirmier / Infirmière en soins généraux (IDE)",
+    "description":"L’infirmier en soins généraux (IDE) dispense des soins de nature préventive, curative, ou palliative visant à promouvoir, maintenir, améliorer ou rétablir la santé du patient. Evalue une situation clinique et établit un diagnostic dans le domaine infirmier.",
+    "training":"Diplôme d’État d’infirmier. Vérifier le droit d’exercice avant la prise de poste.",
+    "evolution":"Infirmier coordonnateur / Infirmière coordonnatrice (IDEC)",
+    "wage":{
+      "pcs":"431F",
+      "label":"Infirmiers en soins généraux, salariés",
+      "netMonthly":"2746.95"
+    }
+  },
+  "chauffeur-poids-lourd":{
+    "rome":"N4101",
+    "title":"Conducteur / Conductrice de poids lourd",
+    "description":"Le conducteur de poids lourds conduit, en sécurité un véhicule du groupe lourd (véhicule porteur) nécessitant les permis C ou C1, de façon autonome et optimisée dans le contexte commercial de l’entreprise, pour acheminer d’un point d’enlèvement à un point de livraison des marchandises en courte ou longue distance. Participe à la protection de l’environnement en adoptant les principes d’écoconduite.",
+    "training":"Vérifier le permis adapté au véhicule et les qualifications de conduite professionnelle (formation initiale et continue ou équivalence).",
+    "evolution":"Formateur / Formatrice",
+    "wage":{
+      "pcs":"641A",
+      "label":"Conducteurs routiers et grands routiers",
+      "netMonthly":"2264.22"
+    }
+  },
+  "directeur-commercial":{
+    "rome":"M1715",
+    "title":"Directeur commercial / Directrice commerciale",
+    "description":"Le Directeur commercial orchestre la stratégie commerciale de l’entreprise, visant à maximiser les revenus. Définit les orientations stratégiques commerciales et les décline en objectifs opérationnels.",
+    "training":"Commerce ou gestion d’entreprise de niveau bac + 5.",
+    "evolution":"Directeur / Directrice du marketing"
+  },
+  "charge-communication":{
+    "rome":"E1112",
+    "title":"Chargé / Chargée de communication",
+    "description":"Le Chargé de communication est un acteur clé dans la stratégie de valorisation de l’image de marque d’une entreprise. Gère la relation avec les médias et autres partenaires de communication.",
+    "training":"Communication de niveau bac + 3 à bac + 5.",
+    "evolution":"Directeur / Directrice de la communication",
+    "wage":{
+      "pcs":"375B",
+      "label":"Cadres des relations publiques et de la communication",
+      "netMonthly":"4696.25"
+    }
+  },
+  "analyste-cybersecurite":{
+    "rome":"M1856",
+    "title":"Expert / Experte en cybersécurité",
+    "description":"L’Expert en cybersécurité protège les systèmes informatiques et les réseaux contre les cyberattaques garantissant l’intégrité des données. Identifie et évalue les risques, les vulnérabilités des systèmes et des réseaux.",
+    "training":"Master en cybersécurité ou diplôme d’ingénieur en sécurité des systèmes d’information.",
+    "evolution":"Responsable de la Sécurité des Systèmes d'Information (RSSI)"
+  },
+  "data-analyst":{
+    "rome":"M1419",
+    "title":"Data analyst",
+    "description":"Le Data Analyst ou analyste de données transforme les données en informations statistiques et techniques. Collecte les données analytiques pour en extraire des tendances et des prévisions pour résoudre des problèmes.",
+    "training":"Informatique, mathématiques ou statistiques de niveau bac + 3 à bac + 5.",
+    "evolution":"Ingénieur statisticien / Ingénieure statisticienne"
+  },
+  "conseiller-bancaire":{
+    "rome":"C1206",
+    "title":"Conseiller / Conseillère de clientèle bancaire",
+    "description":"Le Conseiller de clientèle bancaire accompagne les clients dans la gestion de leurs comptes et projets financiers. Accueille et conseille les clients sur les produits et services bancaires adaptés à leurs besoins.",
+    "training":"Banque ou assurance de niveau bac + 2 à bac + 5.",
+    "evolution":"Chargé / Chargée d'affaires bancaires",
+    "wage":{
+      "pcs":"467A",
+      "label":"Chargés de clientèle bancaire",
+      "netMonthly":"2807.98"
+    }
+  },
+  "gestionnaire-sinistres":{
+    "rome":"C1107",
+    "title":"Chargé / Chargée d'indemnisations en assurances",
+    "description":"Le Chargé d’indemnisations en assurances intervient dans la gestion des sinistres et le soutien aux clients. Il enquête sur l’origine des sinistres. Évalue les dossiers de sinistres pour déterminer les indemnisations appropriées selon la réglementation de l’assurance.",
+    "training":"Licence en droit ou master en droit des assurances.",
+    "evolution":"Expert / Experte risques en assurances",
+    "wage":{
+      "pcs":"467C",
+      "label":"Professions intermédiaires techniques et commerciales des assurances",
+      "netMonthly":"2758.51"
+    }
+  },
+  "controleur-gestion":{
+    "rome":"M1204",
+    "title":"Contrôleur / Contrôleuse de gestion",
+    "description":"Acteur clé dans la stratégie financière de l’entreprise, Le Contrôleur de gestion optimise la performance économique de l’organisation. Analyse les performances financières de l’entreprise et propose des axes d’amélioration.",
+    "training":"Économie, gestion ou finance de niveau bac + 3 à bac + 5.",
+    "evolution":"Directeur / Directrice du contrôle de gestion",
+    "wage":{
+      "pcs":"372B",
+      "label":"Cadres de l'organisation ou du contrôle des services administratifs et financiers",
+      "netMonthly":"5070.49"
+    }
+  },
+  "responsable-marketing":{
+    "rome":"M1705",
+    "title":"Responsable marketing",
+    "description":"Le responsable marketing est le professionnel chargé de concevoir, piloter et mettre en œuvre la stratégie marketing d’une entreprise, d’une marque ou d’un produit, afin de développer sa notoriété, d’attirer et fidéliser les clients, et de contribuer à la croissance du chiffre d’affaires. Analyse les marchés, les comportements consommateurs et la concurrence.",
+    "training":"École de commerce ou formation en marketing de niveau bac + 5.",
+    "evolution":"Responsable du développement commercial"
+  },
+  "assistant-administratif":{
+    "rome":"M1607",
+    "title":"Assistant administratif / Assistante administrative",
+    "description":"L’assistant administratif est chargé d’assurer le bon fonctionnement administratif d’un service, d’une entreprise ou d’une organisation. Organise les agendas, les réunions et les déplacements des collaborateurs ou des responsables.",
+    "training":"Formation administrative ou commerciale de niveau bac à bac + 3.",
+    "evolution":"Assistant / Assistante de direction",
+    "wage":{
+      "pcs":"543G",
+      "label":"Employés administratifs qualifiés des autres services des entreprises",
+      "netMonthly":"2264.77"
+    }
+  },
+  "ingenieur-methodes":{
+    "rome":"H1402",
+    "title":"Ingénieur / Ingénieure méthodes et process",
+    "description":"L’ingénieur méthodes et process conçoit, optimise et organise l’ensemble des solutions techniques (faisabilité, capacité, fiabilité, rentabilité) et des méthodes de production / fabrication de biens ou de produits, selon les impératifs de productivité et de qualité. Peut participer à la conception de nouveaux produits ou de leur industrialisation.",
+    "training":"Diplôme d’ingénieur ou BTS technique avec expérience en production.",
+    "evolution":"Responsable ordonnancement-lancement-planification en industrie",
+    "wage":{
+      "pcs":"387C",
+      "label":"Ingénieurs et cadres des méthodes de production",
+      "netMonthly":"4445.74"
+    }
+  },
+  "conducteur-ligne":{
+    "rome":"H3301",
+    "title":"Conducteur / Conductrice de ligne de conditionnement",
+    "description":"Le Conducteur de ligne de conditionnement joue un rôle clé dans le processus de production en assurant l’efficacité et la qualité du conditionnement des produits. Surveille et régule une ligne de conditionnement automatisée selon les impératifs de production.",
+    "training":"Bac professionnel pilote de ligne de production ou BTS en maintenance des systèmes.",
+    "evolution":"Chef / Cheffe de ligne conditionnement"
+  },
+  "electricien":{
+    "rome":"F1602",
+    "title":"Electricien / Electricienne du bâtiment",
+    "description":"L’électricien du bâtiment est chargé de la conception, de la mise en œuvre, de la maintenance et de l’optimisation d’une installation d’électricité à basse tension d’un bâtiment. Réalise des travaux d’installation et de mise en service des équipements électriques dans des bâtiments à usage domestique, tertiaire ou industriel selon les règles de sécurité.",
+    "training":"Électricité de niveau CAP à bac + 2. Vérifier les habilitations selon les opérations.",
+    "evolution":"Chef / Cheffe de chantier bâtiment",
+    "wage":{
+      "pcs":"633A",
+      "label":"Électriciens qualifiés de type artisanal (y.c. bâtiment)",
+      "netMonthly":"2162.18"
+    }
+  },
+  "preparateur-commandes":{
+    "rome":"N1103",
+    "title":"Préparateur / Préparatrice de commandes",
+    "description":"Le Préparateur de commandes, un rôle clé dans la chaîne logistique, assure l’efficacité et la précision du conditionnement de produits avant expédition vers les partenaires ou clients de l’entreprise. Prépare les commandes des clients selon les procédures de l’entreprise.",
+    "training":"CAP, bac professionnel ou titre professionnel avec formation au poste.",
+    "evolution":"Magasinier / Magasinière",
+    "wage":{
+      "pcs":"653A",
+      "label":"Magasiniers qualifiés",
+      "netMonthly":"2129.68"
+    }
+  },
+  "receptionniste":{
+    "rome":"G1703",
+    "title":"Réceptionniste",
+    "description":"Le Réceptionniste assure le premier contact avec les clients au sein de l’établissement et fournit un accueil chaleureux et professionnel. Accueille et enregistre les clients à leur arrivée.",
+    "training":"Accueil ou hôtellerie-restauration de niveau CAP à bac + 2.",
+    "evolution":"Chef / Cheffe de réception en hôtellerie",
+    "wage":{
+      "pcs":"561E",
+      "label":"Employés de l'hôtellerie : réception et hall",
+      "netMonthly":"1938.62"
+    }
+  },
+  "cuisinier":{
+    "rome":"G1609",
+    "title":"Cuisinier / Cuisinière",
+    "description":"Le Cuisinier, créateur de saveurs et d’expériences culinaires, est au cœur de l’art gastronomique. Prépare et cuisine des mets selon un plan de production culinaire, les règles d’hygiène et de sécurité alimentaires et la charte qualité de l’établissement.",
+    "training":"Hôtellerie-restauration de niveau CAP à bac selon l’expérience.",
+    "evolution":"Responsable d'établissement de restauration collective",
+    "wage":{
+      "pcs":"636D",
+      "label":"Cuisiniers et commis de cuisine",
+      "netMonthly":"2009.4"
+    }
+  },
+  "aide-soignant":{
+    "rome":"J1501",
+    "title":"Aide-soignant / Aide-soignante",
+    "description":"L’aide-soignant apporte un soutien aux patients en offrant des soins de proximité et un accompagnement personnalisé, sous la supervision de l’infirmier. Assure les soins du quotidien, de confort et de bien-être des patients.",
+    "training":"Diplôme d’État d’aide-soignant. Vérifier les conditions d’exercice.",
+    "evolution":"Infirmier / Infirmière en soins généraux (IDE)",
+    "wage":{
+      "pcs":"526A",
+      "label":"Aides-soignants",
+      "netMonthly":"2200.01"
+    }
+  },
+  "educateur-specialise":{
+    "rome":"K1207",
+    "title":"Educateur spécialisé / Educatrice spécialisée",
+    "description":"L’Educateur spécialisé est un travailleur social qui conçoit, conduit et coordonne des démarches de soutien et d’accompagnement des personnes ou groupes de personnes en situation de vulnérabilité, en créant les conditions de leur protection et du respect de leurs droits (ou de leur considération dans leurs droits). Assure un accompagnement global de la personne dans le respect de sa singularité.",
+    "training":"Diplôme d’État d’éducateur spécialisé (DEES) ou certification prévue par les textes applicables.",
+    "evolution":"Educateur technique spécialisé / Educatrice technique spécialisée",
+    "wage":{
+      "pcs":"434D",
+      "label":"Éducateurs spécialisés",
+      "netMonthly":"2241.78"
+    }
+  },
+  "vendeur":{
+    "wage":{
+      "pcs":"553C",
+      "label":"Autres vendeurs non spécialisés",
+      "netMonthly":"1985.05"
+    }
+  },
+  "chef-rayon":{
+    "rome":"D1502",
+    "title":"Chef / Cheffe de rayon produits alimentaires",
+    "description":"Le Chef de rayon produits alimentaires supervise les flux de vente des produits de son rayon pour satisfaire la clientèle. Gère l’approvisionnement et l’assortiment des produits en rayon en s’assurant de la disponibilité des stocks.",
+    "training":"Formation en commerce ou titre professionnel de responsable de rayon.",
+    "evolution":"Chef / Cheffe de secteur magasin",
+    "wage":{
+      "pcs":"462B",
+      "label":"Maîtrise de l'exploitation des magasins de vente",
+      "netMonthly":"2469.83"
+    }
+  },
+  "negociateur-immobilier":{
+    "rome":"C1504",
+    "title":"Conseiller / Conseillère immobilier",
+    "description":"Le Conseiller immobilier réalise des transactions immobilières et/ou foncières (location, vente) et conseille des clients sur les possibilités d’acquisition, de location, de vente selon la législation de l’immobilier. Peut être spécialisé dans un domaine (immobilier d’entreprise, commerce, ...).",
+    "training":"Immobilier, droit ou expérience professionnelle en transaction. Vérifier le statut et les habilitations.",
+    "evolution":"Responsable d'agence immobilière",
+    "wage":{
+      "pcs":"376G",
+      "label":"Cadres de l'immobilier",
+      "netMonthly":"4591.28"
+    }
+  },
+  "ouvrier-maraicher":{
+    "rome":"A1433",
+    "title":"Maraîcher / Maraîchère",
+    "description":"Le maraîcher est un agriculteur spécialisé dans la culture de légumes et plantes aromatiques destinés à l’alimentation. Cultive des légumes variés selon les saisons, la région, et les objectifs de production.",
+    "training":"Vérifier les formations à la conduite des engins effectivement utilisés.",
+    "evolution":"Horticulteur / Horticultrice"
+  },
+  "boulanger":{
+    "rome":"D1102",
+    "title":"Boulanger / Boulangère",
+    "description":"Le Boulanger, artisan essentiel de notre quotidien, transforme et valorise les matières premières pour régaler nos papilles. Prépare et réalise des produits de boulangerie et de viennoiserie selon les règles d’hygiène et de sécurité alimentaires.",
+    "training":"CAP ou brevet professionnel de boulanger.",
+    "evolution":"Chef boulanger / Cheffe boulangère",
+    "wage":{
+      "pcs":"636C",
+      "label":"Boulangers, pâtissiers (sauf activité industrielle)",
+      "netMonthly":"1992.24"
+    }
+  },
+  "menuisier":{
+    "rome":"H2206",
+    "title":"Menuisier / Menuisière",
+    "description":"Le Menuisier, à la fois technicien et créatif, façonne des pièces de bois et assemble des ouvrages sur mesure. Conçoit et réalise des ouvrages en bois à partir de plans pour l’aménagement intérieur et extérieur.",
+    "training":"Menuiserie ou construction bois de niveau CAP à bac + 2.",
+    "evolution":"Ebéniste",
+    "wage":{
+      "pcs":"632D",
+      "label":"Menuisiers qualifiés du bâtiment",
+      "netMonthly":"2126.44"
+    }
+  },
+  "technicien-eolien":{
+    "rome":"I1321",
+    "title":"Technicien / Technicienne de maintenance d'éoliennes",
+    "description":"Le Technicien de maintenance d’éoliennes est un maillon de la transition énergétique, garantissant le fonctionnement des installations éoliennes afin d’optimiser leur production d’énergie électrique. Assure la maintenance préventive et corrective des éoliennes pour garantir leur performance.",
+    "training":"Maintenance des systèmes éoliens. Vérifier les habilitations électriques selon l’intervention.",
+    "evolution":"Technicien / Technicienne de maintenance industrielle",
+    "wage":{
+      "pcs":"477B",
+      "label":"Techniciens d'installation et de maintenance des équipements industriels (électriques, électromécaniques, mécaniques, hors informatique)",
+      "netMonthly":"2963.41"
+    }
+  },
+  "formateur":{
+    "rome":"K2111",
+    "title":"Formateur / Formatrice",
+    "description":"Le Formateur conçoit et réalise la transmission de connaissances théoriques, pratiques et professionnelles spécialisées, généralement auprès de publics salariés ou demandeurs d’emploi. Conçoit et anime des sessions de formation adaptées aux besoins des apprenants.",
+    "training":"Sciences de l’éducation ou formation dans la spécialité enseignée.",
+    "evolution":"Consultant / Consultante en ingénierie pédagogique",
+    "wage":{
+      "pcs":"423B",
+      "label":"Formateurs et animateurs de formation continue",
+      "netMonthly":"2440.32"
+    }
+  },
+  "juriste-entreprise":{
+    "rome":"K1903",
+    "title":"Juriste",
+    "description":"Le juriste est garant des intérêts légaux et réglementaires. Conseille et assiste les clients ou l’entreprise sur des questions juridiques variées.",
+    "training":"Licence ou master en droit, avec spécialisation selon le domaine.",
+    "evolution":"Responsable de service juridique",
+    "wage":{
+      "pcs":"372E",
+      "label":"Juristes",
+      "netMonthly":"4327.41"
+    }
+  },
+  "gestionnaire-paie":{
+    "rome":"M1507",
+    "title":"Gestionnaire paie",
+    "description":"Le Gestionnaire paie, assure avec précision et rigueur la conformité des traitements salariaux au sein des entreprises. Calcule et prépare les bulletins de salaire des employés.",
+    "training":"Formation de niveau bac + 2 à bac + 3.",
+    "evolution":"Assistant / Assistante Ressources Humaines (RH)",
+    "wage":{
+      "pcs":"461E",
+      "label":"Maîtrise et techniciens administratifs des services juridiques ou du personnel",
+      "netMonthly":"2657.1"
+    }
+  },
+  "acheteur-industriel":{
+    "rome":"M1101",
+    "title":"Acheteur / Acheteuse",
+    "description":"L’ Acheteur joue un rôle clé par l’organisation et la rigueur dans l’optimisation des coûts et la qualité des produits pour les entreprises. Négocie les meilleurs tarifs avec les fournisseurs tout en assurant la qualité des produits et services.",
+    "training":"Commerce ou gestion des achats de niveau bac + 3 à bac + 5.",
+    "evolution":"Directeur / Directrice des achats",
+    "wage":{
+      "pcs":"387A",
+      "label":"Ingénieurs et cadres des achats et approvisionnements industriels",
+      "netMonthly":"4621.14"
+    }
+  },
+  "plombier":{
+    "rome":"F1603",
+    "title":"Plombier / Plombière sanitaire",
+    "description":"Le plombier sanitaire installe, répare et entretient les systèmes de plomberie dans les bâtiments, que ce soit des habitations, des locaux commerciaux, ou des établissements publics. Installe et répare les canalisations d’eau en respectant les normes de sécurité.",
+    "training":"CAP en installation sanitaire ou titre professionnel d’installateur en thermique et sanitaire.",
+    "evolution":"Installateur / Installatrice chauffage et climatisation",
+    "wage":{
+      "pcs":"632F",
+      "label":"Plombiers et chauffagistes qualifiés",
+      "netMonthly":"2201.14"
+    }
+  },
+  "mecanicien-auto":{
+    "rome":"I1604",
+    "title":"Mécanicien / Mécanicienne automobile",
+    "description":"Le Mécanicien automobile réalise l’ensemble des interventions de maintenance préventive et corrective sur les véhicules thermiques, électriques et hybrides. Réalise les opérations d’entretien périodique sur le véhicule, y compris la climatisation.",
+    "training":"CAP, bac professionnel ou titre à finalité professionnelle de mécanicien automobile.",
+    "evolution":"Technicien expert / Technicienne experte après-vente automobile",
+    "wage":{
+      "pcs":"634C",
+      "label":"Mécaniciens qualifiés en maintenance, entretien, réparation : automobile",
+      "netMonthly":"2118.59"
+    }
+  },
+  "cariste":{
+    "rome":"N1101",
+    "title":"Cariste",
+    "description":"Le cariste contribue et assure la gestion des flux de marchandises et la logistique par les opérations de déplacement de matériaux ou de produits pour une entreprise ; en fonction de la taille de l’entreprise et des missions confiées, il : Manœuvre et manipule des chariots de manutention pour charger, décharger ou déplacer des marchandises.",
+    "training":"Formation à la conduite des chariots concernés. Vérifier l’autorisation de conduite et la pertinence du CACES.",
+    "evolution":"Chef / Cheffe d'équipe logistique",
+    "wage":{
+      "pcs":"652A",
+      "label":"Ouvriers qualifiés de la manutention, conducteurs de chariots élévateurs, caristes",
+      "netMonthly":"2154.78"
+    }
+  },
+  "responsable-logistique":{
+    "rome":"N1301",
+    "title":"Responsable logistique",
+    "description":"Le Responsable logistique coordonne et optimise la gestion des flux de produits sur un site opérationnel, pour tous les mouvements d’entrée, sortie et manipulations des marchandises (incluant leurs conditionnements) et s’assure d’être en communication constante avec les autres services de l’entreprise ou acteurs de la chaîne d’approvisionnement, en lien avec la qualité de service et les enjeux de traçabilité. Planifie et coordonne les opérations de réception, de stockage et de livraison des marchandises.",
+    "training":"Formation en logistique, transport ou gestion de la chaîne logistique.",
+    "evolution":"Directeur / Directrice logistique",
+    "wage":{
+      "pcs":"387B",
+      "label":"Ingénieurs et cadres de la logistique, du planning et de l'ordonnancement",
+      "netMonthly":"4418.36"
+    }
+  },
+  "graphiste":{
+    "rome":"E1205",
+    "title":"Designer graphique",
+    "description":"Le Designer graphique conçoit et réalise des supports visuels destinés à la communication et à l’édition, imprimés ou numériques, en assurant la lisibilité, la cohérence et la qualité graphique des contenus. Conçoit et réalise des supports graphiques pour différents canaux de communication, imprimés et numériques.",
+    "training":"Design graphique, communication visuelle ou conception éditoriale.",
+    "evolution":"Directeur / Directrice artistique communication",
+    "wage":{
+      "pcs":"465A",
+      "label":"Concepteurs et assistants techniques des arts graphiques, de la mode et de la décoration salariés",
+      "netMonthly":"2586.16"
+    }
+  },
+  "developpeur-web":{
+    "rome":"M1855",
+    "title":"Développeur / Développeuse web",
+    "description":"Le Développeur est un architecte du numérique qui façonne les sites internet de demain. Conçoit et développe des architectures web selon les besoins des clients.",
+    "training":"Licence professionnelle, master ou diplôme d’ingénieur en informatique.",
+    "evolution":"Chef / Cheffe de projet maîtrise d'œuvre informatique",
+    "wage":{
+      "pcs":"388A",
+      "label":"Ingénieurs et cadres d'étude, recherche et développement en informatique",
+      "netMonthly":"4144.52"
+    }
+  },
+  "administrateur-systemes":{
+    "rome":"M1801",
+    "title":"Administrateur / Administratrice de systèmes d'information (SI)",
+    "description":"L’ Administrateur de systèmes d’information (SI) joue un rôle crucial dans la gestion et la sécurité des infrastructures informatiques d’une entreprise. Gère et maintient les systèmes d’information et l’infrastructure réseau de l’entreprise.",
+    "training":"Formation de niveau bac + 5 en informatique.",
+    "evolution":"Administrateur / Administratrice sécurité informatique",
+    "wage":{
+      "pcs":"388B",
+      "label":"Ingénieurs et cadres d'administration, maintenance, support et services aux utilisateurs en informatique",
+      "netMonthly":"4434.07"
+    }
+  },
+  "charge-recrutement":{
+    "rome":"M1502",
+    "title":"Chargé / Chargée de recrutement",
+    "description":"Le Chargé de recrutement met en œuvre la politique de recrutement selon les orientations stratégiques de la structure et les objectifs de développement. Identifie les besoins en recrutement de l’entreprise.",
+    "training":"Gestion des ressources humaines, gestion des entreprises ou psychologie.",
+    "evolution":"Directeur / Directrice des Ressources Humaines (DRH)",
+    "wage":{
+      "pcs":"372C",
+      "label":"Cadres spécialistes des ressources humaines et du recrutement",
+      "netMonthly":"4687.02"
+    }
+  },
+  "assistant-dentaire":{
+    "rome":"J1312",
+    "title":"Assistant / Assistante dentaire",
+    "description":"L’assistant dentaire joue un rôle important dans le fonctionnement quotidien d’un cabinet dentaire. Prépare les matériaux et les instruments nécessaires aux interventions.",
+    "training":"Titre d’assistant dentaire préparé en alternance.",
+    "evolution":"Prothésiste dentaire",
+    "wage":{
+      "pcs":"526B",
+      "label":"Assistants dentaires, médicaux et vétérinaires, aides de techniciens médicaux",
+      "netMonthly":"2084.02"
+    }
+  }
+}

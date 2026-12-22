@@ -1,18 +1,21 @@
 ---
-title: "Scorecard d’entretien : modèle prêt à l’emploi pour comparer les candidats objectivement"
+title: "Scorecard d’entretien 2027 — modèle de grille à copier"
 date: "2026-08-24"
-publishDate: "2026-08-24"
+updatedDate: "2026-12-21"
+publishDate: "2026-12-21"
 category: "Conseils Recrutement"
-excerpt: "Comparer les candidats au feeling crée des biais et des erreurs. Une scorecard simple rend vos entretiens plus objectifs et plus utiles."
+excerpt: "Utilisez ce modèle de scorecard pour vos entretiens de 2027. Trois critères, trois niveaux et un exemple de réponse pour comparer les candidats en équipe."
 coverImage: "/logo.png"
 draft: false
 ---
 
-# Scorecard d’entretien : modèle prêt à l’emploi pour comparer les candidats objectivement
+# Scorecard d’entretien 2027 — modèle de grille à copier
 
 Après plusieurs entretiens, il devient difficile de comparer objectivement les candidats. Le dernier rencontré semble plus présent dans votre mémoire. Le plus à l’aise à l’oral paraît plus compétent. Le manager se souvient d’une impression, mais pas toujours des faits.
 
 La scorecard d’entretien sert à éviter ce piège. Elle transforme l’entretien en [évaluation structurée](/blog/entretien-structure-vs-non-structure), sans le rendre froid ou mécanique.
+
+Avant vos premiers entretiens de 2027, demandez à deux managers de noter séparément la réponse proposée en fin de guide. Si leurs notes diffèrent, précisez ensemble ce qui justifie chaque niveau.
 
 ---
 
@@ -88,8 +91,16 @@ Le débrief devient plus factuel et moins dépendant du ressenti.
 
 ---
 
-## Conclusion
+## Grille d’entretien à copier ou à imprimer
 
-Une scorecard d’entretien n’a pas besoin d’être complexe. Elle doit simplement aider l’équipe à évaluer les bons critères, de la même façon, pour tous les candidats.
+Pour un poste de support client, posez la même question à chaque personne. « Un client ne peut plus facturer et un autre attend un rapport pour midi. Comment organisez-vous la prochaine heure ? »
 
-C’est l’un des moyens les plus simples de réduire les biais et d’améliorer la qualité de décision.
+| Critère | Ce que vous cherchez dans la réponse | Fait relevé | Niveau |
+| --- | --- | --- | --- |
+| Priorisation | Vérifie le nombre de clients bloqués et les échéances | … | … |
+| Communication | Annonce une heure de retour aux deux clients | … | … |
+| Transmission | Indique au collègue de permanence ce qui reste à faire | … | … |
+
+Notez **1** si la réponse laisse un risque concret sans solution, **2** si elle répond au besoin et **3** si elle prévoit aussi une solution de repli pertinente. Si vous n’avez pas abordé un critère, inscrivez « non évalué » et préparez une relance.
+
+Par exemple, « Je préviens les deux clients maintenant et je les rappelle à 11 h » justifie le niveau 2 en communication. Pour apprécier la priorisation, il reste à demander comment la personne a mesuré l’impact de la panne.

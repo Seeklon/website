@@ -1,10 +1,14 @@
-import { cache } from 'react'
+import * as React from 'react'
 import { nextGuides } from './article-topics'
 import pairs from './article-pairs.json'
 import fs from 'fs'
 import path from 'path'
 import matter from 'gray-matter'
 import { routing } from '@/i18n/routing'
+
+// `cache` only exists in the React bundled by Next. The MCP tests and benchmark load this
+// file with plain Node, where reading the posts again is fine.
+const cache: typeof React.cache = React.cache ?? ((fn) => fn)
 
 function getPostsDirectory(locale: string): string {
   return path.join(process.cwd(), 'content/blog', locale)

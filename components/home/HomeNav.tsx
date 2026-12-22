@@ -16,6 +16,8 @@ const LINKS = [
   { key: 'about', href: '/about' },
 ] as const
 
+const FRENCH_ONLY = /^\/(metiers|outils-recrutement|modeles-offres-emploi|fiches-de-poste|salaires|questions-entretien|modeles-emails-recrutement|mcp|documentation)(\/|$)/
+
 // Language names are written in their own language, whatever the page locale.
 const LANGUAGE_NAMES: Record<string, string> = { fr: 'Français', en: 'English' }
 
@@ -68,6 +70,8 @@ export default function HomeNav({ translations }: { translations: Record<string,
   const article = pathname.match(/^\/blog\/([^/]+)$/)?.[1]
   const translatedSlug = article && Object.hasOwn(translations, article) ? translations[article] : null
   const switchHref = (loc: string) => {
+    // These sections only exist in French: the switch leads to the English home page.
+    if (loc === 'en' && FRENCH_ONLY.test(pathname)) return '/en'
     const path = article && loc !== locale ? (translatedSlug ? `/blog/${translatedSlug}` : '/blog') : pathname
     return loc === 'en' ? (path === '/' ? '/en' : `/en${path}`) : path
   }

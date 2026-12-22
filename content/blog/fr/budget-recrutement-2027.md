@@ -3,14 +3,15 @@ title: "Budget recrutement 2027 pour PME avec modèle de calcul"
 date: "2026-12-09"
 edition: "2027"
 previousEditionSlug: "budget-recrutement-2026"
-updatedDate: "2026-12-16"
+publishDate: "2026-12-21"
+updatedDate: "2026-12-21"
 category: "Conseils Recrutement"
-excerpt: "Calculez le coût par embauche et la trésorerie à prévoir. Exemple chiffré sur six postes, comparaison avec ou sans cabinet et modèle de budget à copier."
+excerpt: "Préparez votre budget de recrutement 2027 avec un modèle de calcul à copier. Comparez le coût de six embauches avec et sans cabinet, puis planifiez les paiements."
 coverImage: "/logo.png"
 draft: false
 ---
 
-**Budget de recrutement = dépenses externes + coût du temps interne.** Dans l’exemple fictif de cette PME, six embauches représentent 18 460 € de ressources, dont 13 600 € à verser hors temps interne. Pour préparer janvier, inscrivez chaque paiement au mois où il sera dû.
+**Budget de recrutement = dépenses externes + coût du temps interne.** Dans l’exemple fictif de cette PME, six embauches représentent 18 460 € de ressources, dont 13 600 € à verser hors temps interne. Pour préparer le premier trimestre 2027, inscrivez chaque paiement au mois où il sera dû.
 
 ## Quelles dépenses prévoir par recrutement ?
 
