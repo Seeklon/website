@@ -10,6 +10,14 @@ const nextConfig = {
     },
     async redirects() {
         return [
+            // Après rattachement de seeklon.com au déploiement, conserver le 307 vers www
+            // sauf pour la preuve de domaine que le registre exige sans redirection.
+            {
+                source: '/:path((?!\\.well-known/mcp-registry-auth$).*)',
+                has: [{ type: 'host', value: 'seeklon\\.com' }],
+                destination: 'https://www.seeklon.com/:path',
+                permanent: false,
+            },
             {
                 source: '/en/demo',
                 destination: '/en/contact',
@@ -26,7 +34,14 @@ const nextConfig = {
     // lisibles par les assistants et les robots, mais hors des résultats de recherche.
     async headers() {
         const noindex = [{ key: 'X-Robots-Tag', value: 'noindex' }]
-        return ['/api/:path*', '/openapi.json', '/llms.txt', '/.well-known/mcp/:path*'].map((source) => ({ source, headers: noindex }))
+        const routes = ['/api/:path*', '/openapi.json', '/llms.txt', '/.well-known/mcp/:path*']
+        return [
+            ...routes.map((source) => ({ source, headers: noindex })),
+            {
+                source: '/.well-known/mcp-registry-auth',
+                headers: [...noindex, { key: 'Content-Type', value: 'text/plain; charset=utf-8' }],
+            },
+        ]
     },
 }
 

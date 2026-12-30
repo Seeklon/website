@@ -1,6 +1,7 @@
 /** Run against a local, already-running Next.js server with npx playwright test scripts/browser.spec.ts --workers=1.
  *  BROWSER_BASE=https://www.seeklon.com runs the same checks against production. */
 import { test, expect } from '@playwright/test'
+import { readFileSync } from 'node:fs'
 import { paths, sections } from '../components/recruitment/pages'
 import { roles } from '../lib/recruitment/catalog'
 
@@ -10,6 +11,26 @@ test.use({
   // Classe ces appels en tests internes dans la mesure d’usage, y compris en production.
   extraHTTPHeaders: { 'x-seeklon-test': '1' },
   launchOptions: { executablePath: process.env.CHROMIUM_PATH },
+})
+
+test('Registre MCP sur seeklon.com, preuve directe et redirection des autres pages', async ({ request }) => {
+  const local = ['localhost', '127.0.0.1'].includes(new URL(base).hostname)
+  test.skip(!local && new URL(base).hostname !== 'www.seeklon.com', 'Domaine de prévisualisation')
+  const origin = local ? base : 'https://seeklon.com'
+  const options = {
+    headers: { Host: 'seeklon.com', Accept: 'text/plain', 'User-Agent': 'mcp-registry/1.0' },
+    maxRedirects: 0, timeout: 10000,
+  }
+  const proof = await request.get(origin + '/.well-known/mcp-registry-auth', options)
+  expect(proof.status()).toBe(200)
+  expect(proof.headers().location).toBeUndefined()
+  expect(proof.headers()['content-type']).toMatch(/^text\/plain(?:;|$)/i)
+  expect(await proof.text()).toEqual(readFileSync('public/.well-known/mcp-registry-auth', 'utf8'))
+  for (const path of ['/', '/documentation/mcp?a=1', '/.well-known/mcp/server.json', '/.well-known/mcp-registry-auth-extra']) {
+    const response = await request.get(origin + path, options)
+    expect(response.status(), path).toBe(307)
+    expect(response.headers().location).toBe('https://www.seeklon.com' + path)
+  }
 })
 
 for (const width of [360, 768, 1440]) {

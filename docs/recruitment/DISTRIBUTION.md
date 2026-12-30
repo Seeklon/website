@@ -1,4 +1,4 @@
-# Dossier de distribution du MCP (aucune soumission effectuée)
+# Dossier de distribution du MCP
 
 ## Prérequis communs
 
@@ -17,8 +17,47 @@ Source : developers.openai.com/plugins, pages « Define tools », « Optimize me
 
 ## Registre officiel MCP
 
-- Fichier prêt : `integrations/seeklon/server.json` (schéma 2025-12-11, nom `com.seeklon/recruitment`, remote `streamable-http`).
-- Le nom en `com.seeklon/` exige une preuve de domaine (enregistrement DNS TXT ou fichier HTTP `/.well-known/mcp-registry-auth`) générée avec `mcp-publisher`. Rien n’est généré.
+Le registre publie `com.seeklon/recruitment`. La preuve [HTTP Ed25519](https://modelcontextprotocol.io/registry/authentication#http-authentication) porte sur `seeklon.com`. Le serveur [distant](https://modelcontextprotocol.io/registry/remote-servers) reste accessible en Streamable HTTP sur `https://www.seeklon.com/mcp`, sans identifiants client.
+
+### Préparer une version
+
+Utiliser Bash, curl, jq, OpenSSL 3, xxd et [mcp-publisher](https://github.com/modelcontextprotocol/registry/releases) dans le PATH. Version testée le 30 décembre 2026, 1.8.61. Vérifier la somme SHA-256 de l’archive avant extraction.
+
+1. Modifier `integrations/seeklon/server.json`. Chaque [version publiée](https://modelcontextprotocol.io/registry/versioning) est immuable. Choisir une version SemVer inédite et vérifier la cohérence avec `initialize`. Le [schéma](https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json) accepte une description standard de 100 caractères. Le texte français dans les métadonnées éditeur est facultatif pour les clients.
+2. Copier le manifeste public et vérifier les fichiers. La commande `check` valide localement puis auprès du registre sans authentification ni publication.
+
+```bash
+cp integrations/seeklon/server.json public/.well-known/mcp/server.json
+bash scripts/mcp-registry.sh check
+npm ci
+npm run test:recruitment
+npm run build
+npm start -- -H localhost -p 3000
+# Dans un second terminal à la racine du dépôt
+BROWSER_BASE=http://localhost:3000 npx playwright test scripts/browser.spec.ts -g 'Registre MCP'
+```
+
+### Déployer après validation du diff
+
+1. Déployer le correctif et vérifier d’abord `https://www.seeklon.com/.well-known/mcp-registry-auth` et le manifeste sous `www`.
+2. Dans [Vercel → Domains](https://vercel.com/docs/domains/working-with-domains/deploying-and-redirecting), relever le réglage de `seeklon.com`. Si le domaine redirige globalement vers `www`, le rattacher au même déploiement de production que `www` après autorisation. La règle Next.js assure alors le 307 vers `www` pour les pages ordinaires et exclut le chemin de preuve. Aucun TXT requis. En cas de régression, restaurer le réglage relevé avant de revenir au déploiement précédent.
+3. Vérifier le 200 direct en moins de 10 s, le type `text/plain` et le contenu de la preuve. Contrôler aussi les redirections, `initialize` et les 12 outils sans authentification.
+
+```bash
+bash scripts/mcp-registry.sh verify
+BROWSER_BASE=https://www.seeklon.com npx playwright test scripts/browser.spec.ts -g 'Registre MCP'
+```
+
+### Publier après validation explicite
+
+Conserver le PEM Ed25519 dédié à Seeklon hors Git, mode 600 dans un espace privé. Définir `SEEKLON_MCP_PEM` avec son chemin absolu. Seule la preuve publique figure dans `public/.well-known/mcp-registry-auth`. Conserver cette identité entre les versions.
+
+```bash
+bash scripts/mcp-registry.sh publish
+bash scripts/mcp-registry.sh status
+```
+
+`publish` refait les vérifications, refuse une version déjà visible, compare la clé publique, puis exécute `login http --domain seeklon.com`, `validate --online` et `publish`. Le jeton reste dans un dossier temporaire supprimé à la sortie. Seul le login confirme que le registre atteint la preuve. Si la publication est acceptée et que [l’API publique](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.seeklon%2Frecruitment) tarde à afficher le manifeste exact, actif et le plus récent, relancer uniquement `status`.
 
 ## Claude
 
