@@ -33,12 +33,17 @@ L’audit du 21 décembre 2026 a mesuré qu’environ 48 % des 5-grammes d’une
 - Recouvrement lexical avec le blog faible (Jaccard des titres ≤ 0,20, des textes ≤ 0,02). Les recoupements relevés portent sur l’intention de recherche et sont traités par le tableau ci-dessus.
 - Similarité entre fiches `/metiers/*` · moyenne 0,31, maximum 0,38.
 
+## Accès depuis le site
+
+Toutes les rubriques et la documentation MCP sont liées depuis le menu « Ressources » et le pied de page de chaque page (`lib/resources.ts`), y compris celles en `noindex, follow`. Ce maillage ne change pas les règles d’indexation ci-dessus. Le site anglais y renvoie aussi, en précisant que ces pages sont en français.
+
 ## Ajouter une page
 
 1. Identifier la requête principale et vérifier qu’aucun article du blog ni aucune page déjà indexée ne la vise.
 2. Si un article la vise, laisser la nouvelle page hors de `paths` et ajouter l’article dans `guides`.
 3. Pour une fiche métier, l’ajouter à `sample` seulement après relecture humaine.
-4. Lancer `npm run test:recruitment` et le test navigateur, puis soumettre de nouveau le sitemap dans Search Console.
+4. Pour une nouvelle rubrique, l’ajouter à `lib/resources.ts` avec ses libellés FR/EN (`Home.resources`). Un test échoue si elle manque au menu.
+5. Lancer `npm run test:recruitment` et le test navigateur, puis soumettre de nouveau le sitemap dans Search Console.
 
 ## Point préexistant hors de ce chantier
 

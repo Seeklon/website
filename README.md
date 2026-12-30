@@ -247,6 +247,7 @@ UTM servent uniquement vers l'application, jamais entre deux pages du site. Voir
 - **Header** : navigation (liens i18n), CTA « Testez le produit ».
 - **Footer** : liens (Produit, À propos, Blog, Contact, Légal, Confidentialité, Cookies), tagline, copyright.
 - **Hero** : titre, sous-titre, CTA, visuel dashboard.
+- **Ressources** : menu de `HomeNav` et colonne de `HomeFooter`, alimentés par `lib/resources.ts`. Les pages liées n’existent qu’en français.
 - **WhyAtsIA** : valeur ajoutée ATS IA (chiffres, avantages, confiance).
 - **Features** : étapes du parcours (rédaction, diffusion, tri IA, entretien).
 - **TrustBar** : compatibilité plateformes (job boards, etc.).

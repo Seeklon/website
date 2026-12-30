@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import { useLocale, useTranslations } from 'next-intl'
 import { Link } from '@/i18n/navigation'
 import { ArrowRight } from 'lucide-react'
@@ -6,6 +7,8 @@ import SignupLink from '@/components/SignupLink'
 import DemoLink from '@/components/DemoLink'
 import LoginLink from '@/components/LoginLink'
 import FranceSaaSBadge from '@/components/FranceSaaSBadge'
+import ResourceLink from './ResourceLink'
+import { resourceGroups } from '@/lib/resources'
 
 const COLUMNS = [
   { title: 'product', links: [['product', '/product'], ['journey', '/#parcours'], ['pricing', '/pricing'], ['demo', '/contact']] },
@@ -16,7 +19,24 @@ const COLUMNS = [
 export default function HomeFooter() {
   const locale = useLocale()
   const t = useTranslations('Home.footer')
+  const resources = useTranslations('Home.resources')
   const conversion = useTranslations('Conversion')
+
+  const resourcesColumn = (
+    <nav aria-labelledby="footer-resources">
+      <h3 id="footer-resources" className="text-sm font-medium">{resources('title')}</h3>
+      <ul className="mt-4 space-y-1">
+        {resourceGroups.flatMap(({ items }) => items).map((key) => (
+          <li key={key}>
+            <ResourceLink resource={key} className="inline-block py-1.5 text-[15px] underline-offset-4 hover:underline">
+              {resources(`items.${key}`)}
+            </ResourceLink>
+          </li>
+        ))}
+      </ul>
+      {locale !== 'fr' && <p className="mt-2 text-sm text-white/75">{resources('frenchOnly')}</p>}
+    </nav>
+  )
 
   // The page ends at night: the sky goes pale blue, deep blue, then this navy, which is what
   // says "footer" without a line or a box. It comes in over the first 220px so the blue
@@ -31,7 +51,7 @@ export default function HomeFooter() {
         className="pointer-events-none absolute inset-0 -z-[5] bg-[linear-gradient(180deg,rgba(7,24,64,0)_0px,rgba(7,24,64,0.55)_90px,#071840_220px,#05112E_100%)]"
       />
       <div className="mx-auto max-w-[1440px] px-6 pb-10 pt-[150px] md:px-10 md:pt-[210px] xl:px-20">
-        <div className="grid gap-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,710px)] lg:gap-10">
+        <div className="grid gap-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,820px)] lg:gap-10">
           {/* A column: as two inline links they sat side by side, and the margin between them
               did nothing. */}
           <div className="flex flex-col items-start">
@@ -47,37 +67,37 @@ export default function HomeFooter() {
             </SignupLink>
           </div>
 
-          <div className="grid grid-cols-2 gap-x-8 gap-y-12 sm:grid-cols-3">
+          <div className="grid grid-cols-2 gap-x-8 gap-y-12 sm:grid-cols-4">
             {COLUMNS.map(({ title, links }) => (
-              <nav key={title} aria-labelledby={`footer-${title}`}>
-                <h3 id={`footer-${title}`} className="text-sm font-medium">
-                  {t(title)}
-                </h3>
-                <ul className="mt-4 space-y-1">
-                  {title === 'product' && (
-                    <>
-                      <li><SignupLink placement="footer" className="inline-block py-1.5 text-[15px] underline-offset-4 hover:underline">{conversion('signup')}</SignupLink></li>
-                      <li><LoginLink placement="footer" className="inline-block py-1.5 text-[15px] underline-offset-4 hover:underline">{conversion('login')}</LoginLink></li>
-                    </>
-                  )}
-                  {locale === 'fr' && title === 'product' && (
-                    <li><Link href="/outils-recrutement" className="inline-block py-1.5 text-[15px] underline-offset-4 hover:underline">Outils de recrutement</Link></li>
-                  )}
-                  {links.map(([label, href]) => (
-                    <li key={label}>
-                      {label === 'demo' ? (
-                        <DemoLink placement="footer" className="inline-block py-1.5 text-[15px] underline-offset-4 hover:underline">
-                          {t(label)}
-                        </DemoLink>
-                      ) : (
-                        <Link href={href} className="inline-block py-1.5 text-[15px] underline-offset-4 hover:underline">
-                          {t(label)}
-                        </Link>
-                      )}
-                    </li>
-                  ))}
-                </ul>
-              </nav>
+              <Fragment key={title}>
+                <nav aria-labelledby={`footer-${title}`}>
+                  <h3 id={`footer-${title}`} className="text-sm font-medium">
+                    {t(title)}
+                  </h3>
+                  <ul className="mt-4 space-y-1">
+                    {title === 'product' && (
+                      <>
+                        <li><SignupLink placement="footer" className="inline-block py-1.5 text-[15px] underline-offset-4 hover:underline">{conversion('signup')}</SignupLink></li>
+                        <li><LoginLink placement="footer" className="inline-block py-1.5 text-[15px] underline-offset-4 hover:underline">{conversion('login')}</LoginLink></li>
+                      </>
+                    )}
+                    {links.map(([label, href]) => (
+                      <li key={label}>
+                        {label === 'demo' ? (
+                          <DemoLink placement="footer" className="inline-block py-1.5 text-[15px] underline-offset-4 hover:underline">
+                            {t(label)}
+                          </DemoLink>
+                        ) : (
+                          <Link href={href} className="inline-block py-1.5 text-[15px] underline-offset-4 hover:underline">
+                            {t(label)}
+                          </Link>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                </nav>
+                {title === 'product' && resourcesColumn}
+              </Fragment>
             ))}
           </div>
         </div>

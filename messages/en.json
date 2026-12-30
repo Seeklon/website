@@ -4,7 +4,7 @@
     "signupShort": "Get started",
     "login": "Log in",
     "demo": "Book a demo",
-    "betaNote": "Free until 31 January 2027, no commitment."
+    "betaNote": "Free until 31 March 2027, no commitment."
   },
   "CookieConsent": {
     "title": "Audience measurement",
@@ -145,8 +145,27 @@
       "line1": "You meet.",
       "line2": "You decide.",
       "body": "Seeklon prepares the job post, organises the CVs and builds your interview guide. You stay in charge.",
-      "note": "Free until 31 January 2027, no commitment.",
+      "note": "Free until 31 March 2027, no commitment.",
       "cta": "Get started for free"
+    },
+    "resources": {
+      "title": "Resources",
+      "frenchOnly": "These pages are in French.",
+      "groups": {
+        "jobs": "Jobs and interviews",
+        "tools": "Tools and templates",
+        "assistants": "AI assistants"
+      },
+      "items": {
+        "metiers": "Job descriptions by role",
+        "salaires": "Salaries by role",
+        "questions-entretien": "Interview questions",
+        "fiches-de-poste": "Writing a job description",
+        "outils-recrutement": "Job ad generator",
+        "modeles-offres-emploi": "Job ad templates",
+        "modeles-emails-recrutement": "Email templates",
+        "mcp": "MCP server"
+      }
     },
     "footer": {
       "home": "Seeklon, back to home",
@@ -199,7 +218,7 @@
       "responseTitle": "Answer within 24 hours",
       "responseBody": "From someone on the team, not from a bot.",
       "betaTitle": "Free beta",
-      "betaBody": "Beta access is free until 31 January 2027, with no commitment.",
+      "betaBody": "Beta access is free until 31 March 2027, with no commitment.",
       "placeTitle": "Paris, France",
       "placeBody": "Seeklon was born at the Bpifrance hackathon on AI and ethics.",
       "linkedin": "Follow Seeklon on LinkedIn",
@@ -248,7 +267,7 @@
       "line1": "Put this advice",
       "line2": "into practice.",
       "body": "Seeklon drafts the job post, organises applications and builds your interview guide. You keep the decision.",
-      "note": "Free until 31 January 2027, no commitment.",
+      "note": "Free until 31 March 2027, no commitment.",
       "cta": "Get started for free"
     },
     "readingTime": "{minutes} min read",
@@ -324,7 +343,7 @@
       },
       {
         "q": "How much does the beta cost?",
-        "a": "Free until 31 January 2027, no commitment."
+        "a": "Free until 31 March 2027, no commitment."
       }
     ],
     "pricing": "See the beta terms",
@@ -333,7 +352,7 @@
       "line2": "Try Seeklon.",
       "body": "Prepare your next job post and keep applications in one place.",
       "cta": "Create your account",
-      "note": "Free beta until 31 January 2027, no commitment."
+      "note": "Free beta until 31 March 2027, no commitment."
     },
     "switchGuide": "Move from Excel to an ATS"
   },
@@ -348,13 +367,13 @@
   "Pricing": {
     "hero": {
       "line1": "Free until",
-      "line2": "31 January 2027.",
-      "body": "Seeklon is in beta: access is free until 31 January 2027 for the first companies testing it with us. Pack pricing will be announced before the beta ends."
+      "line2": "31 March 2027.",
+      "body": "Seeklon is in beta: access is free until 31 March 2027 for the first companies testing it with us. Pack pricing will be announced before the beta ends."
     },
     "beta": {
       "name": "Beta access",
       "price": "€0",
-      "period": "until 31 January 2027",
+      "period": "until 31 March 2027",
       "description": "For the first companies hiring with Seeklon and helping us grow it.",
       "features": [
         "Access to Seeklon on real hiring",
@@ -498,7 +517,7 @@
       "items": [
         {
           "q": "Is the beta really free?",
-          "a": "Yes. Beta access is free until 31 January 2027, with no commitment. We will let you know before any paid pack opens."
+          "a": "Yes. Beta access is free until 31 March 2027, with no commitment. We will let you know before any paid pack opens."
         },
         {
           "q": "Is there a commitment?",
@@ -518,8 +537,8 @@
     "closing": {
       "line1": "Start now.",
       "line2": "It's free.",
-      "body": "Seeklon beta access is free until 31 January 2027. You write your job posts, sort your applications and prepare your interviews — and you keep the decision.",
-      "note": "Free until 31 January 2027, no commitment.",
+      "body": "Seeklon beta access is free until 31 March 2027. You write your job posts, sort your applications and prepare your interviews — and you keep the decision.",
+      "note": "Free until 31 March 2027, no commitment.",
       "cta": "Create your account"
     }
   },
@@ -528,8 +547,8 @@
     "siteDescription": "Seeklon simplifies hiring for small businesses: a clear job post, organised CVs, prepared interviews.",
     "homeTitle": "Seeklon: hiring software for small companies without HR",
     "homeDescription": "Hire faster, even without an HR team: Seeklon helps you write a clear job post, screen CVs and prepare your interviews. Free demo.",
-    "pricingTitle": "Pricing – Free beta until 31 January 2027",
-    "pricingDescription": "Seeklon beta access is free until 31 January 2027. The Breeze, Storm and Cyclone packs are coming, with no commitment.",
+    "pricingTitle": "Pricing – Free beta until 31 March 2027",
+    "pricingDescription": "Seeklon beta access is free until 31 March 2027. The Breeze, Storm and Cyclone packs are coming, with no commitment.",
     "contactTitle": "Contact – Book a demo",
     "contactDescription": "Write to the Seeklon team for a demo, a question about the free beta, or to be notified when the packs open. Answer within 24 hours.",
     "aboutTitle": "About – Four people, one goal",
@@ -628,7 +647,7 @@
       "line1": "You meet.",
       "line2": "You decide.",
       "body": "Seeklon prepares everything useful for your hiring. The decision stays in your hands.",
-      "note": "Free until 31 January 2027, no commitment.",
+      "note": "Free until 31 March 2027, no commitment.",
       "cta": "Get started for free"
     }
   },
