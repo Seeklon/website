@@ -2,8 +2,8 @@
 
 Décision de Thomas, 9 novembre 2026 : inscription autonome en priorité, démo en complément.
 
-Gratuité précisée par Thomas le 9 novembre 2026 : **la bêta est gratuite jusqu’au
-31 janvier 2027**. Les mentions FR/EN et la communication reprennent cette date. Cette
+Gratuité prolongée par Thomas le 30 décembre 2026 : **la bêta est gratuite jusqu’au
+31 mars 2027** (31 janvier 2027 auparavant). Les mentions FR/EN et la communication reprennent cette date. Cette
 précision ne définit ni les tarifs ultérieurs, ni une facturation automatique.
 
 ## Destinations

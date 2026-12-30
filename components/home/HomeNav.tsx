@@ -8,6 +8,9 @@ import SeeklonWordmark from './SeeklonWordmark'
 import SignupLink from '@/components/SignupLink'
 import LoginLink from '@/components/LoginLink'
 import DemoLink from '@/components/DemoLink'
+import { ChevronDown } from 'lucide-react'
+import ResourceLink from './ResourceLink'
+import { resourceGroups, resourceHref } from '@/lib/resources'
 
 const LINKS = [
   { key: 'product', href: '/product' },
@@ -24,12 +27,17 @@ const LANGUAGE_NAMES: Record<string, string> = { fr: 'Français', en: 'English' 
 export default function HomeNav({ translations }: { translations: Record<string, string> }) {
   const footer = useTranslations('Home.footer')
   const t = useTranslations('Home.nav')
+  const resources = useTranslations('Home.resources')
   const conversion = useTranslations('Conversion')
   const locale = useLocale()
   const pathname = usePathname()
   const [open, setOpen] = useState(false)
   const [lifted, setLifted] = useState(false)
+  const [resourcesOpen, setResourcesOpen] = useState(false)
   const menuId = useId()
+  const resourcesId = useId()
+  const resourcesRef = useRef<HTMLLIElement>(null)
+  const resourcesToggleRef = useRef<HTMLButtonElement>(null)
   const toggleRef = useRef<HTMLButtonElement>(null)
   const navRef = useRef<HTMLElement>(null)
 
@@ -58,6 +66,32 @@ export default function HomeNav({ translations }: { translations: Record<string,
     }
   }, [open])
 
+  // Desktop dropdown. It opens on click, not on hover, so it behaves the same with a mouse,
+  // a keyboard and a touch screen. On mobile the same links live inside the menu.
+  useEffect(() => {
+    if (!resourcesOpen) return
+    const close = () => setResourcesOpen(false)
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return
+      close()
+      resourcesToggleRef.current?.focus()
+    }
+    const onOutside = (e: Event) => {
+      if (!resourcesRef.current?.contains(e.target as Node)) close()
+    }
+    const onResize = () => window.innerWidth < 1024 && close()
+    window.addEventListener('keydown', onKey)
+    window.addEventListener('resize', onResize)
+    document.addEventListener('pointerdown', onOutside)
+    document.addEventListener('focusin', onOutside)
+    return () => {
+      window.removeEventListener('keydown', onKey)
+      window.removeEventListener('resize', onResize)
+      document.removeEventListener('pointerdown', onOutside)
+      document.removeEventListener('focusin', onOutside)
+    }
+  }, [resourcesOpen])
+
   // Past the hero the pill settles: a touch smaller, a touch heavier. It never hides, and
   // nothing moves while you read.
   useEffect(() => {
@@ -75,6 +109,35 @@ export default function HomeNav({ translations }: { translations: Record<string,
     const path = article && loc !== locale ? (translatedSlug ? `/blog/${translatedSlug}` : '/blog') : pathname
     return loc === 'en' ? (path === '/' ? '/en' : `/en${path}`) : path
   }
+
+  const inResources = FRENCH_ONLY.test(pathname)
+  const resourceList = (linkClass: string, onNavigate: () => void) =>
+    resourceGroups.map(({ key, items }) => (
+      <div key={key}>
+        <p className="px-3 text-sm text-ink-faint">{resources(`groups.${key}`)}</p>
+        <ul className="mt-1">
+          {items.map((item) => {
+            const href = resourceHref(item)
+            const current = pathname === href || (item === 'mcp' && pathname === '/mcp')
+            return (
+              <li key={item}>
+                <ResourceLink
+                  resource={item}
+                  onClick={onNavigate}
+                  aria-current={current ? 'page' : undefined}
+                  className={`flex items-center rounded-lg px-3 text-ink transition-colors duration-150 hover:bg-azure/[0.07] hover:text-azure-deep ${linkClass} ${
+                    current ? 'bg-[#EEF4FF]' : ''
+                  }`}
+                >
+                  {resources(`items.${item}`)}
+                </ResourceLink>
+              </li>
+            )
+          })}
+        </ul>
+      </div>
+    ))
+  const frenchOnly = locale !== 'fr' && <p className="px-3 text-sm text-ink-faint">{resources('frenchOnly')}</p>
 
   const localeSwitch = (
     <ul className="flex items-center gap-1 text-sm" aria-label={t('language')}>
@@ -107,7 +170,7 @@ export default function HomeNav({ translations }: { translations: Record<string,
         ref={navRef}
         aria-label={t('label')}
         data-lifted={lifted}
-        className="group/nav mx-auto max-w-[1040px] rounded-[14px] bg-white shadow-[0_14px_34px_-20px_rgba(11,11,12,0.45)] motion-safe:transition-shadow motion-safe:duration-300 motion-safe:ease-[cubic-bezier(0.16,1,0.3,1)] data-[lifted=true]:shadow-[0_18px_44px_-22px_rgba(12,109,248,0.5)]"
+        className="group/nav relative mx-auto max-w-[1040px] rounded-[14px] bg-white shadow-[0_14px_34px_-20px_rgba(11,11,12,0.45)] motion-safe:transition-shadow motion-safe:duration-300 motion-safe:ease-[cubic-bezier(0.16,1,0.3,1)] data-[lifted=true]:shadow-[0_18px_44px_-22px_rgba(12,109,248,0.5)]"
       >
         <div className="flex h-14 items-center justify-between pl-5 pr-2 motion-safe:transition-[height] motion-safe:duration-300 motion-safe:ease-[cubic-bezier(0.16,1,0.3,1)] lg:grid lg:h-[60px] lg:grid-cols-[auto_1fr_auto] lg:gap-4 lg:pl-6 lg:pr-3 lg:group-data-[lifted=true]/nav:h-[54px]">
           <Link href="/" aria-label={t('home')} className="flex h-10 items-center text-ink" onClick={() => setOpen(false)}>
@@ -131,6 +194,35 @@ export default function HomeNav({ translations }: { translations: Record<string,
                 </li>
               )
             })}
+            <li ref={resourcesRef}>
+              <button
+                ref={resourcesToggleRef}
+                type="button"
+                aria-expanded={resourcesOpen}
+                aria-controls={resourcesId}
+                onClick={() => setResourcesOpen((v) => !v)}
+                className={`flex items-center gap-1 rounded-lg px-3.5 py-2 text-[15px] leading-none transition-colors duration-150 ${
+                  inResources || resourcesOpen ? 'bg-[#EEF4FF] text-ink' : 'text-ink hover:bg-azure/[0.07] hover:text-azure-deep'
+                }`}
+              >
+                {resources('title')}
+                <ChevronDown
+                  aria-hidden="true"
+                  strokeWidth={1.8}
+                  className={`h-4 w-4 motion-safe:transition-transform motion-safe:duration-200 ${resourcesOpen ? 'rotate-180' : ''}`}
+                />
+              </button>
+              <div
+                id={resourcesId}
+                hidden={!resourcesOpen}
+                className="absolute inset-x-0 top-full mx-auto mt-2 w-[780px] rounded-[14px] bg-white p-5 shadow-[0_30px_60px_-30px_rgba(10,86,196,0.45)]"
+              >
+                <div className="grid grid-cols-3 gap-4">
+                  {resourceList('min-h-10 py-2 text-[15px] leading-tight', () => setResourcesOpen(false))}
+                </div>
+                {frenchOnly && <div className="mt-4 border-t border-[#DDDBD5] pt-3">{frenchOnly}</div>}
+              </div>
+            </li>
           </ul>
 
           <div className="hidden items-center justify-end gap-3 lg:flex">
@@ -173,7 +265,7 @@ export default function HomeNav({ translations }: { translations: Record<string,
           </button>
         </div>
 
-        <div id={menuId} hidden={!open} className="border-t border-ink/[0.06] px-3 pb-4 pt-2 lg:hidden">
+        <div id={menuId} hidden={!open} className="max-h-[calc(100dvh-5.5rem)] overflow-y-auto overscroll-contain border-t border-ink/[0.06] px-3 pb-4 pt-2 lg:hidden">
           <ul>
             {LINKS.map(({ key, href }) => (
               <li key={key}>
@@ -189,6 +281,18 @@ export default function HomeNav({ translations }: { translations: Record<string,
                 </Link>
               </li>
             ))}
+            <li>
+              <details>
+                <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between rounded-[10px] px-3 text-lg text-ink transition-colors duration-150 hover:bg-azure/[0.07] [&::-webkit-details-marker]:hidden [[open]>&>svg]:rotate-180">
+                  {resources('title')}
+                  <ChevronDown aria-hidden="true" strokeWidth={1.8} className="h-5 w-5 motion-safe:transition-transform motion-safe:duration-200" />
+                </summary>
+                <div className="space-y-4 pb-3 pt-2">
+                  {resourceList('min-h-11 text-base', () => setOpen(false))}
+                  {frenchOnly}
+                </div>
+              </details>
+            </li>
           </ul>
           <div className="mt-2 flex flex-col border-t border-ink/[0.06] pt-2">
             <LoginLink placement="nav-mobile" className="flex min-h-12 items-center rounded-[10px] px-3 text-lg hover:bg-azure/[0.07]">

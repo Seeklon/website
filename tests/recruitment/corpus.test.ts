@@ -4,6 +4,7 @@ import fs from 'node:fs'
 import { roles, emails, offer, guide, search, normalize } from '../../lib/recruitment/catalog'
 import { profile } from '../../lib/recruitment/mcp'
 import { eligible, guides, paths, sections, unindexed } from '../../components/recruitment/pages'
+import { resourceGroups } from '../../lib/resources'
 import { control } from './control'
 
 
@@ -93,5 +94,14 @@ test('Chaque rubrique en recoupement renvoie vers un article publié du blog', (
     const file = 'content/blog/fr/' + slug + '.md'
     assert.ok(fs.existsSync(file), section + ' → ' + slug)
     assert.match(fs.readFileSync(file, 'utf8'), /^draft: false$/m, slug)
+  }
+})
+
+test('Chaque rubrique figure une fois dans le menu Ressources', () => {
+  const listed = resourceGroups.flatMap(group => group.items)
+  assert.deepEqual([...listed].sort(), [...Object.keys(sections), 'mcp'].sort())
+  for (const locale of ['fr', 'en']) {
+    const { items } = JSON.parse(fs.readFileSync('messages/' + locale + '.json', 'utf8')).Home.resources
+    for (const key of listed) assert.ok(items[key], locale + ' ' + key)
   }
 })
